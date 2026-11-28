@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MushroomRunner
+  m_Controller: {fileID: 9100000, guid: 6d68e969512c41a4595ae9074b513fca, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: d508db323997a274cbe11774f054408c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 49e5af2e6758a9641ba1a846b79d2a43, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bca8fea685c23ae4896b707bb2aee313, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5dc152fafac7c8943b97b89243f22072, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 096c8e7308f5f5741bd42793111635cb, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9e032f0876074c043bb3a44754c2761a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b3df0e696593f934280b379507a24cec, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 78b01d09e7bb78543a172de85c2e44b9, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b3118069c2af70441befb97bc3be7676, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 16122f31b82b7b4408beed5ac919479b, type: 2}

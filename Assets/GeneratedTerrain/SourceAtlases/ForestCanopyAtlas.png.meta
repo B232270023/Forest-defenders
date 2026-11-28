@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: 4297d63b297059b4484a83caf52f9f34
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7583419557028901426
+    second: ForestCanopyAtlas_0
+  - first:
+      213: -7019529452680393611
+    second: ForestCanopyAtlas_1
+  - first:
+      213: -1018620477166192805
+    second: ForestCanopyAtlas_2
+  - first:
+      213: 5852372604282349204
+    second: ForestCanopyAtlas_3
+  - first:
+      213: 7010416401495287293
+    second: ForestCanopyAtlas_4
+  - first:
+      213: 5849593757826814712
+    second: ForestCanopyAtlas_5
+  - first:
+      213: -3599048940437236693
+    second: ForestCanopyAtlas_6
+  - first:
+      213: 6674582912001492479
+    second: ForestCanopyAtlas_7
+  - first:
+      213: -4972122895485682371
+    second: ForestCanopyAtlas_8
+  - first:
+      213: -7474755287655799789
+    second: ForestCanopyAtlas_9
+  - first:
+      213: -2681137748279775014
+    second: ForestCanopyAtlas_10
+  - first:
+      213: -2382936506897197531
+    second: ForestCanopyAtlas_11
+  - first:
+      213: 5396783070649780212
+    second: ForestCanopyAtlas_12
+  - first:
+      213: 5844384228396794778
+    second: ForestCanopyAtlas_13
+  - first:
+      213: -8979191631497040350
+    second: ForestCanopyAtlas_14
+  - first:
+      213: -4165953668719423932
+    second: ForestCanopyAtlas_15
+  - first:
+      213: -9082207022153096587
+    second: ForestCanopyAtlas_16
+  - first:
+      213: 1514571279377430055
+    second: ForestCanopyAtlas_17
+  - first:
+      213: -2912318173191213953
+    second: ForestCanopyAtlas_18
+  - first:
+      213: -441049225569582029
+    second: ForestCanopyAtlas_19
+  - first:
+      213: 2297202615944451576
+    second: ForestCanopyAtlas_20
+  - first:
+      213: -4044525319541226647
+    second: ForestCanopyAtlas_21
+  - first:
+      213: 3919261859093653307
+    second: ForestCanopyAtlas_22
+  - first:
+      213: 7535144452743749746
+    second: ForestCanopyAtlas_23
+  - first:
+      213: 3418447341935504768
+    second: ForestCanopyAtlas_24
+  - first:
+      213: -6634852616337598021
+    second: ForestCanopyAtlas_25
+  - first:
+      213: 1221688223241962392
+    second: ForestCanopyAtlas_26
+  - first:
+      213: 5251864488151796909
+    second: ForestCanopyAtlas_27
+  - first:
+      213: -6393723198620175872
+    second: ForestCanopyAtlas_28
+  - first:
+      213: -652115858645746250
+    second: ForestCanopyAtlas_29
+  - first:
+      213: -7635419820264789704
+    second: ForestCanopyAtlas_30
+  - first:
+      213: 5606844823677216937
+    second: ForestCanopyAtlas_31
+  - first:
+      213: -4792469284321051281
+    second: ForestCanopyAtlas_32
+  - first:
+      213: -2205564200729674187
+    second: ForestCanopyAtlas_33
+  - first:
+      213: 2858343747197127880
+    second: ForestCanopyAtlas_34
+  - first:
+      213: -7061057029473060518
+    second: ForestCanopyAtlas_35
+  - first:
+      213: -6378087104389111757
+    second: ForestCanopyAtlas_36
+  - first:
+      213: 3881795696014528000
+    second: ForestCanopyAtlas_37
+  - first:
+      213: -6889946684073724808
+    second: ForestCanopyAtlas_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 849
+        width: 332
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecdca80771842c690800000000000000
+      internalID: -7583419557028901426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_1
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 880
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cc792672f959e90800000000000000
+      internalID: -7019529452680393611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_2
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 827
+        width: 314
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57f199a2122dd1f0800000000000000
+      internalID: -1018620477166192805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_3
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 821
+        width: 318
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4962a7b50edc73150800000000000000
+      internalID: 5852372604282349204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_4
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 820
+        width: 316
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5e2ba03900a4160800000000000000
+      internalID: 7010416401495287293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_5
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 835
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f21c9fb78eed2150800000000000000
+      internalID: 5849593757826814712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_6
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 839
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b241ef7ae0c9d0ec0800000000000000
+      internalID: -3599048940437236693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_7
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 843
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5cdb58bc1e0ac50800000000000000
+      internalID: 6674582912001492479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 547
+        width: 328
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d3dfae1987ffab0800000000000000
+      internalID: -4972122895485682371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_9
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 831
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314ad483ba5544890800000000000000
+      internalID: -7474755287655799789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_10
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 587
+        width: 316
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0b4e75c6faacad0800000000000000
+      internalID: -2681137748279775014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_11
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 797
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52615105fdb1eeed0800000000000000
+      internalID: -2382936506897197531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_12
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 583
+        width: 596
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f70ceffb9935ea40800000000000000
+      internalID: 5396783070649780212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_13
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 713
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a938c78ad7c6b1150800000000000000
+      internalID: 5844384228396794778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_14
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 573
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e6572f8c0836380800000000000000
+      internalID: -8979191631497040350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 571
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e4e31e53f8f26c0800000000000000
+      internalID: -4165953668719423932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_16
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 571
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572a10c35d485f180800000000000000
+      internalID: -9082207022153096587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_17
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 577
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726fc46dd86d40510800000000000000
+      internalID: 1514571279377430055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_18
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 279
+        width: 330
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ce5063d0e5597d0800000000000000
+      internalID: -2912318173191213953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_19
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 275
+        width: 304
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334c67de01411e9f0800000000000000
+      internalID: -441049225569582029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_20
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 573
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5977cab9d41ef10800000000000000
+      internalID: 2297202615944451576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_21
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 553
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9630ca396a5fed7c0800000000000000
+      internalID: -4044525319541226647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_22
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 281
+        width: 314
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37a30d45e3046630800000000000000
+      internalID: 3919261859093653307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_23
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 562
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270eb05f4f5329860800000000000000
+      internalID: 7535144452743749746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 275
+        width: 322
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08da17beeb3c07f20800000000000000
+      internalID: 3418447341935504768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_25
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 521
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9502ac2b44ce3a0800000000000000
+      internalID: -6634852616337598021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_26
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 362
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8938d9c57fe44f010800000000000000
+      internalID: 1221688223241962392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_27
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 277
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dacc6c82dee52e840800000000000000
+      internalID: 5251864488151796909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 324
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002f11250aee447a0800000000000000
+      internalID: -6393723198620175872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_29
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 200
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd7505e41833f6f0800000000000000
+      internalID: -652115858645746250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_30
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 0
+        width: 318
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839e32ea02a890690800000000000000
+      internalID: -7635419820264789704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_31
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 15
+        width: 318
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8a40a29a38fcd40800000000000000
+      internalID: 5606844823677216937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_32
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 0
+        width: 306
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6db217d39abd7db0800000000000000
+      internalID: -4792469284321051281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_33
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 186
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e70368b034461e0800000000000000
+      internalID: -2205564200729674187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_34
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 168
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccc4a17e70eaa720800000000000000
+      internalID: 2858343747197127880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_35
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 39
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59bb73fa06120e90800000000000000
+      internalID: -7061057029473060518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_36
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 17
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3302364329b7c77a0800000000000000
+      internalID: -6378087104389111757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_37
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 9
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e069f6e98eed530800000000000000
+      internalID: 3881795696014528000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestCanopyAtlas_38
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 0
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874b76ecefdf160a0800000000000000
+      internalID: -6889946684073724808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ForestCanopyAtlas_0: -7583419557028901426
+      ForestCanopyAtlas_1: -7019529452680393611
+      ForestCanopyAtlas_10: -2681137748279775014
+      ForestCanopyAtlas_11: -2382936506897197531
+      ForestCanopyAtlas_12: 5396783070649780212
+      ForestCanopyAtlas_13: 5844384228396794778
+      ForestCanopyAtlas_14: -8979191631497040350
+      ForestCanopyAtlas_15: -4165953668719423932
+      ForestCanopyAtlas_16: -9082207022153096587
+      ForestCanopyAtlas_17: 1514571279377430055
+      ForestCanopyAtlas_18: -2912318173191213953
+      ForestCanopyAtlas_19: -441049225569582029
+      ForestCanopyAtlas_2: -1018620477166192805
+      ForestCanopyAtlas_20: 2297202615944451576
+      ForestCanopyAtlas_21: -4044525319541226647
+      ForestCanopyAtlas_22: 3919261859093653307
+      ForestCanopyAtlas_23: 7535144452743749746
+      ForestCanopyAtlas_24: 3418447341935504768
+      ForestCanopyAtlas_25: -6634852616337598021
+      ForestCanopyAtlas_26: 1221688223241962392
+      ForestCanopyAtlas_27: 5251864488151796909
+      ForestCanopyAtlas_28: -6393723198620175872
+      ForestCanopyAtlas_29: -652115858645746250
+      ForestCanopyAtlas_3: 5852372604282349204
+      ForestCanopyAtlas_30: -7635419820264789704
+      ForestCanopyAtlas_31: 5606844823677216937
+      ForestCanopyAtlas_32: -4792469284321051281
+      ForestCanopyAtlas_33: -2205564200729674187
+      ForestCanopyAtlas_34: 2858343747197127880
+      ForestCanopyAtlas_35: -7061057029473060518
+      ForestCanopyAtlas_36: -6378087104389111757
+      ForestCanopyAtlas_37: 3881795696014528000
+      ForestCanopyAtlas_38: -6889946684073724808
+      ForestCanopyAtlas_4: 7010416401495287293
+      ForestCanopyAtlas_5: 5849593757826814712
+      ForestCanopyAtlas_6: -3599048940437236693
+      ForestCanopyAtlas_7: 6674582912001492479
+      ForestCanopyAtlas_8: -4972122895485682371
+      ForestCanopyAtlas_9: -7474755287655799789
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

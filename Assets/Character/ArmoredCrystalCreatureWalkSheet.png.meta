@@ -1,0 +1,648 @@
+fileFormatVersion: 2
+guid: 917c942f31a3e0a4e90d1d9a77e3333b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1613705103107754521
+    second: ArmoredCrystalCreatureWalkSheet_0
+  - first:
+      213: -90185725918449275
+    second: ArmoredCrystalCreatureWalkSheet_1
+  - first:
+      213: 8318801855313384768
+    second: ArmoredCrystalCreatureWalkSheet_2
+  - first:
+      213: 8182516067240778900
+    second: ArmoredCrystalCreatureWalkSheet_3
+  - first:
+      213: -5817443547438484944
+    second: ArmoredCrystalCreatureWalkSheet_4
+  - first:
+      213: -8737715192250142291
+    second: ArmoredCrystalCreatureWalkSheet_5
+  - first:
+      213: 1841607697981888554
+    second: ArmoredCrystalCreatureWalkSheet_6
+  - first:
+      213: -7206696128910664806
+    second: ArmoredCrystalCreatureWalkSheet_7
+  - first:
+      213: 9181563875096750083
+    second: ArmoredCrystalCreatureWalkSheet_8
+  - first:
+      213: 5864252134861798037
+    second: ArmoredCrystalCreatureWalkSheet_9
+  - first:
+      213: 5508813201529466678
+    second: ArmoredCrystalCreatureWalkSheet_10
+  - first:
+      213: -7824807911518270152
+    second: ArmoredCrystalCreatureWalkSheet_11
+  - first:
+      213: -6717751588273210459
+    second: ArmoredCrystalCreatureWalkSheet_12
+  - first:
+      213: 7297350053186492498
+    second: ArmoredCrystalCreatureWalkSheet_13
+  - first:
+      213: -6166527528128176617
+    second: ArmoredCrystalCreatureWalkSheet_14
+  - first:
+      213: 2457438773945424072
+    second: ArmoredCrystalCreatureWalkSheet_15
+  - first:
+      213: -8894568485504698476
+    second: ArmoredCrystalCreatureWalkSheet_16
+  - first:
+      213: -3917080307721803244
+    second: ArmoredCrystalCreatureWalkSheet_17
+  - first:
+      213: -5545865798813352937
+    second: ArmoredCrystalCreatureWalkSheet_18
+  - first:
+      213: 8285526682750179341
+    second: ArmoredCrystalCreatureWalkSheet_19
+  - first:
+      213: 4944881894122885859
+    second: ArmoredCrystalCreatureWalkSheet_20
+  - first:
+      213: 1333392865031343897
+    second: ArmoredCrystalCreatureWalkSheet_21
+  - first:
+      213: -3819946870332566421
+    second: ArmoredCrystalCreatureWalkSheet_22
+  - first:
+      213: 101625498844990539
+    second: ArmoredCrystalCreatureWalkSheet_23
+  - first:
+      213: 1975013208775434732
+    second: ArmoredCrystalCreatureWalkSheet_24
+  - first:
+      213: -1080496036659936502
+    second: ArmoredCrystalCreatureWalkSheet_25
+  - first:
+      213: 7330715792705530282
+    second: ArmoredCrystalCreatureWalkSheet_26
+  - first:
+      213: 6637849489589216670
+    second: ArmoredCrystalCreatureWalkSheet_27
+  - first:
+      213: 2134555887041494952
+    second: ArmoredCrystalCreatureWalkSheet_28
+  - first:
+      213: 1489063275571498891
+    second: ArmoredCrystalCreatureWalkSheet_29
+  - first:
+      213: 3989430705220458449
+    second: ArmoredCrystalCreatureWalkSheet_30
+  - first:
+      213: -5537264347854846778
+    second: ArmoredCrystalCreatureWalkSheet_31
+  - first:
+      213: 257235708422050995
+    second: ArmoredCrystalCreatureWalkSheet_32
+  - first:
+      213: -8494021247450605560
+    second: ArmoredCrystalCreatureWalkSheet_33
+  - first:
+      213: 2909898862022428414
+    second: ArmoredCrystalCreatureWalkSheet_34
+  - first:
+      213: -8034950804390356709
+    second: ArmoredCrystalCreatureWalkSheet_35
+  - first:
+      213: -279958962716054276
+    second: ArmoredCrystalCreatureWalkSheet_36
+  - first:
+      213: 7701491761151544715
+    second: ArmoredCrystalCreatureWalkSheet_37
+  - first:
+      213: 90838088732608319
+    second: ArmoredCrystalCreatureWalkSheet_38
+  - first:
+      213: 5839931288831754415
+    second: ArmoredCrystalCreatureWalkSheet_39
+  - first:
+      213: 415057650576866075
+    second: ArmoredCrystalCreatureWalkSheet_40
+  - first:
+      213: 9073938722517709212
+    second: ArmoredCrystalCreatureWalkSheet_41
+  - first:
+      213: 5519667033169936955
+    second: ArmoredCrystalCreatureWalkSheet_42
+  - first:
+      213: -37486628992578121
+    second: ArmoredCrystalCreatureWalkSheet_43
+  - first:
+      213: 5759208051006632134
+    second: ArmoredCrystalCreatureWalkSheet_44
+  - first:
+      213: -8024151963038026497
+    second: ArmoredCrystalCreatureWalkSheet_45
+  - first:
+      213: -1237697929137249860
+    second: ArmoredCrystalCreatureWalkSheet_46
+  - first:
+      213: 1540300933890049102
+    second: ArmoredCrystalCreatureWalkSheet_47
+  - first:
+      213: 573048619577217632
+    second: ArmoredCrystalCreatureWalkSheet_48
+  - first:
+      213: 1860182309973946920
+    second: ArmoredCrystalCreatureWalkSheet_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 370.37036
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CrystalCreature_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e654cd7935ead0446b908c22eaddd1cc
+      internalID: 292702693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Down_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93d1d1caeb6452842a27fbdad5d76550
+      internalID: 636159940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Down_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 941
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77c0580b18188d24c927e5a0faeb62ea
+      internalID: -1127045591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Down_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 941
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03df85d346482554e9307ebfd0cfa023
+      internalID: 351391711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f4f2675823b4a04dac98e64927b1f0a
+      internalID: 1261951682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Left_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 628
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a09b00331c48dc646b52291944cd6f22
+      internalID: -2043683879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Left_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 628
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61c436eea86fa4b479f414f5c3b78cc8
+      internalID: 1078807627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Left_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 628
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abbe0cbc66472104f965f601b134390b
+      internalID: -1217717436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 340a40e99ddaae64dad5d4deda5e8c4f
+      internalID: -742633694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Right_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 315
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bc1665073974b244a4fc67a46341db0
+      internalID: -744716973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Right_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 315
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5161bfc5650a194783cd2ab8cf50bdc
+      internalID: -913985415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Right_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82ea44cfb0f11db4aabe379a7433ed07
+      internalID: 597794670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df421f33d2b0a274fbb7d50af102234a
+      internalID: -2108977664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Up_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 2
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af78bacc7e867364484a2f3676bcabb1
+      internalID: 1996877750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Up_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 865b59d4cf9bc5b488ae59dba3bfed3c
+      internalID: -1773109882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CrystalCreature_Up_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2
+        width: 313
+        height: 313
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9deb6d0f58146b45bab920796207305
+      internalID: 2104328664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 330bccc1f822db94bbcd80787ffdaae0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CrystalCreature_Down_0: 292702693
+      CrystalCreature_Down_1: 636159940
+      CrystalCreature_Down_2: -1127045591
+      CrystalCreature_Down_3: 351391711
+      CrystalCreature_Left_0: 1261951682
+      CrystalCreature_Left_1: -2043683879
+      CrystalCreature_Left_2: 1078807627
+      CrystalCreature_Left_3: -1217717436
+      CrystalCreature_Right_0: -742633694
+      CrystalCreature_Right_1: -744716973
+      CrystalCreature_Right_2: -913985415
+      CrystalCreature_Right_3: 597794670
+      CrystalCreature_Up_0: -2108977664
+      CrystalCreature_Up_1: 1996877750
+      CrystalCreature_Up_2: -1773109882
+      CrystalCreature_Up_3: 2104328664
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

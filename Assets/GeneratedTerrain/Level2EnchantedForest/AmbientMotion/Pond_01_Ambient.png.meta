@@ -1,0 +1,482 @@
+fileFormatVersion: 2
+guid: e824d6d501ca9684fbf654d40d4ccb78
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -663538538231084729
+    second: Pond_01_Ambient_0
+  - first:
+      213: 4036201767436065020
+    second: Pond_01_Ambient_1
+  - first:
+      213: 2011128384301979300
+    second: Pond_01_Ambient_2
+  - first:
+      213: -2389591060802860517
+    second: Pond_01_Ambient_3
+  - first:
+      213: 8290692972524579298
+    second: Pond_01_Ambient_4
+  - first:
+      213: -8223986685770626945
+    second: Pond_01_Ambient_5
+  - first:
+      213: -1285155023964467992
+    second: Pond_01_Ambient_6
+  - first:
+      213: -3554744434512876425
+    second: Pond_01_Ambient_7
+  - first:
+      213: -6111094349390920447
+    second: Pond_01_Ambient_8
+  - first:
+      213: -3475819470935776923
+    second: Pond_01_Ambient_9
+  - first:
+      213: -7408336879327151243
+    second: Pond_01_Ambient_10
+  - first:
+      213: 2700702322160751237
+    second: Pond_01_Ambient_11
+  - first:
+      213: 8657964072558557609
+    second: Pond_01_Ambient_00
+  - first:
+      213: -2300626094226964768
+    second: Pond_01_Ambient_01
+  - first:
+      213: 787124564855700086
+    second: Pond_01_Ambient_02
+  - first:
+      213: 2603125224255956245
+    second: Pond_01_Ambient_03
+  - first:
+      213: -1925446415857774884
+    second: Pond_01_Ambient_04
+  - first:
+      213: -3185153690195537054
+    second: Pond_01_Ambient_05
+  - first:
+      213: -3205785730613163611
+    second: Pond_01_Ambient_06
+  - first:
+      213: 6914943234134369081
+    second: Pond_01_Ambient_07
+  - first:
+      213: 5239892371439365943
+    second: Pond_01_Ambient_08
+  - first:
+      213: 2505386426897892469
+    second: Pond_01_Ambient_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 319.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pond_01_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a972feb374472870800000000000000
+      internalID: 8657964072558557609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 2
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee7b9ca1c88210e0800000000000000
+      internalID: -2300626094226964768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 2
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a35321f9d6cea00800000000000000
+      internalID: 787124564855700086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 2
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515a2a97998202420800000000000000
+      internalID: 2603125224255956245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 307
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde8fbcafa07745e0800000000000000
+      internalID: -1925446415857774884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 307
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263dedc289f0cc3d0800000000000000
+      internalID: -3185153690195537054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 307
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a949ccecd2c283d0800000000000000
+      internalID: -3205785730613163611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 307
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933e1980c30d6ff50800000000000000
+      internalID: 6914943234134369081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_08
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 612
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f2ce48956d7b840800000000000000
+      internalID: 5239892371439365943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_09
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 612
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57485506eabe4c220800000000000000
+      internalID: 2505386426897892469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_10
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 612
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b774bfbdc403990800000000000000
+      internalID: -7408336879327151243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01_Ambient_11
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 612
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582d67cf372da7520800000000000000
+      internalID: 2700702322160751237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pond_01_Ambient_0: -663538538231084729
+      Pond_01_Ambient_00: 8657964072558557609
+      Pond_01_Ambient_01: -2300626094226964768
+      Pond_01_Ambient_02: 787124564855700086
+      Pond_01_Ambient_03: 2603125224255956245
+      Pond_01_Ambient_04: -1925446415857774884
+      Pond_01_Ambient_05: -3185153690195537054
+      Pond_01_Ambient_06: -3205785730613163611
+      Pond_01_Ambient_07: 6914943234134369081
+      Pond_01_Ambient_08: 5239892371439365943
+      Pond_01_Ambient_09: 2505386426897892469
+      Pond_01_Ambient_1: 4036201767436065020
+      Pond_01_Ambient_10: -7408336879327151243
+      Pond_01_Ambient_11: 2700702322160751237
+      Pond_01_Ambient_2: 2011128384301979300
+      Pond_01_Ambient_3: -2389591060802860517
+      Pond_01_Ambient_4: 8290692972524579298
+      Pond_01_Ambient_5: -8223986685770626945
+      Pond_01_Ambient_6: -1285155023964467992
+      Pond_01_Ambient_7: -3554744434512876425
+      Pond_01_Ambient_8: -6111094349390920447
+      Pond_01_Ambient_9: -3475819470935776923
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

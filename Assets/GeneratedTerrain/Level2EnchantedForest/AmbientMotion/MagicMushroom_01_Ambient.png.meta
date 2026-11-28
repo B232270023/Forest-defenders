@@ -1,0 +1,530 @@
+fileFormatVersion: 2
+guid: be2c660bd1996a545a87003e86523ab1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3628769063746691933
+    second: MagicMushroom_01_Ambient_0
+  - first:
+      213: 5462830624254253783
+    second: MagicMushroom_01_Ambient_1
+  - first:
+      213: -4105981300652939364
+    second: MagicMushroom_01_Ambient_2
+  - first:
+      213: 4797208320821781888
+    second: MagicMushroom_01_Ambient_3
+  - first:
+      213: -2020927383334560030
+    second: MagicMushroom_01_Ambient_4
+  - first:
+      213: 9082058804417345769
+    second: MagicMushroom_01_Ambient_5
+  - first:
+      213: 1886677481513567442
+    second: MagicMushroom_01_Ambient_6
+  - first:
+      213: 9107997015340346849
+    second: MagicMushroom_01_Ambient_7
+  - first:
+      213: -2749697718777808675
+    second: MagicMushroom_01_Ambient_8
+  - first:
+      213: -5635467302780411080
+    second: MagicMushroom_01_Ambient_9
+  - first:
+      213: -4493507450075864241
+    second: MagicMushroom_01_Ambient_10
+  - first:
+      213: 8980681665118838211
+    second: MagicMushroom_01_Ambient_11
+  - first:
+      213: 6498263056438606261
+    second: MagicMushroom_01_Ambient_12
+  - first:
+      213: -2402346619897630951
+    second: MagicMushroom_01_Ambient_13
+  - first:
+      213: 3446110190822292341
+    second: MagicMushroom_01_Ambient_14
+  - first:
+      213: 640729893955956166
+    second: MagicMushroom_01_Ambient_15
+  - first:
+      213: -1659277047943757931
+    second: MagicMushroom_01_Ambient_16
+  - first:
+      213: -1937778086331291857
+    second: MagicMushroom_01_Ambient_17
+  - first:
+      213: 850780530513740361
+    second: MagicMushroom_01_Ambient_18
+  - first:
+      213: -2629315244447827301
+    second: MagicMushroom_01_Ambient_19
+  - first:
+      213: -1408606529231790463
+    second: MagicMushroom_01_Ambient_20
+  - first:
+      213: 8129022017888156976
+    second: MagicMushroom_01_Ambient_21
+  - first:
+      213: 3269373350278300666
+    second: MagicMushroom_01_Ambient_22
+  - first:
+      213: 8376891852159694296
+    second: MagicMushroom_01_Ambient_23
+  - first:
+      213: -3550184831852565286
+    second: MagicMushroom_01_Ambient_00
+  - first:
+      213: 4219461536948185405
+    second: MagicMushroom_01_Ambient_01
+  - first:
+      213: 8549670748448906687
+    second: MagicMushroom_01_Ambient_02
+  - first:
+      213: 4522386935873370732
+    second: MagicMushroom_01_Ambient_03
+  - first:
+      213: -1986201055388565786
+    second: MagicMushroom_01_Ambient_04
+  - first:
+      213: 8044874101208449468
+    second: MagicMushroom_01_Ambient_05
+  - first:
+      213: 4351867729581539135
+    second: MagicMushroom_01_Ambient_06
+  - first:
+      213: -3894693311350633195
+    second: MagicMushroom_01_Ambient_07
+  - first:
+      213: 4721167888162738570
+    second: MagicMushroom_01_Ambient_08
+  - first:
+      213: -2212098014997209730
+    second: MagicMushroom_01_Ambient_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 319.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adca27284b53bbec0800000000000000
+      internalID: -3550184831852565286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 2
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39683589e98e8a30800000000000000
+      internalID: 4219461536948185405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 2
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd58d36f3886a670800000000000000
+      internalID: 8549670748448906687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 2
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a799125feb2ce30800000000000000
+      internalID: 4522386935873370732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 245
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eefe09d9a89f64e0800000000000000
+      internalID: -1986201055388565786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 245
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb105491f5225af60800000000000000
+      internalID: 8044874101208449468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 245
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f713394a0f46c30800000000000000
+      internalID: 4351867729581539135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 245
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d0bdb711543f9c0800000000000000
+      internalID: -3894693311350633195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_08
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 488
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81dbe23e25f48140800000000000000
+      internalID: 4721167888162738570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_09
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 488
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d9eb7539c0d41e0800000000000000
+      internalID: -2212098014997209730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_10
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 488
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4328a228cad3a1c0800000000000000
+      internalID: -4493507450075864241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01_Ambient_11
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 488
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd954a846ac1ac70800000000000000
+      internalID: 8980681665118838211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MagicMushroom_01_Ambient_0: -3628769063746691933
+      MagicMushroom_01_Ambient_00: -3550184831852565286
+      MagicMushroom_01_Ambient_01: 4219461536948185405
+      MagicMushroom_01_Ambient_02: 8549670748448906687
+      MagicMushroom_01_Ambient_03: 4522386935873370732
+      MagicMushroom_01_Ambient_04: -1986201055388565786
+      MagicMushroom_01_Ambient_05: 8044874101208449468
+      MagicMushroom_01_Ambient_06: 4351867729581539135
+      MagicMushroom_01_Ambient_07: -3894693311350633195
+      MagicMushroom_01_Ambient_08: 4721167888162738570
+      MagicMushroom_01_Ambient_09: -2212098014997209730
+      MagicMushroom_01_Ambient_1: 5462830624254253783
+      MagicMushroom_01_Ambient_10: -4493507450075864241
+      MagicMushroom_01_Ambient_11: 8980681665118838211
+      MagicMushroom_01_Ambient_12: 6498263056438606261
+      MagicMushroom_01_Ambient_13: -2402346619897630951
+      MagicMushroom_01_Ambient_14: 3446110190822292341
+      MagicMushroom_01_Ambient_15: 640729893955956166
+      MagicMushroom_01_Ambient_16: -1659277047943757931
+      MagicMushroom_01_Ambient_17: -1937778086331291857
+      MagicMushroom_01_Ambient_18: 850780530513740361
+      MagicMushroom_01_Ambient_19: -2629315244447827301
+      MagicMushroom_01_Ambient_2: -4105981300652939364
+      MagicMushroom_01_Ambient_20: -1408606529231790463
+      MagicMushroom_01_Ambient_21: 8129022017888156976
+      MagicMushroom_01_Ambient_22: 3269373350278300666
+      MagicMushroom_01_Ambient_23: 8376891852159694296
+      MagicMushroom_01_Ambient_3: 4797208320821781888
+      MagicMushroom_01_Ambient_4: -2020927383334560030
+      MagicMushroom_01_Ambient_5: 9082058804417345769
+      MagicMushroom_01_Ambient_6: 1886677481513567442
+      MagicMushroom_01_Ambient_7: 9107997015340346849
+      MagicMushroom_01_Ambient_8: -2749697718777808675
+      MagicMushroom_01_Ambient_9: -5635467302780411080
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

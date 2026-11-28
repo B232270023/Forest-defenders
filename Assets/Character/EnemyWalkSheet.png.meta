@@ -1,0 +1,758 @@
+fileFormatVersion: 2
+guid: 0af6889bbcfd5df44a6b9bb3f1a9e53b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3884144343588633745
+    second: EnemyWalkSheet_0
+  - first:
+      213: 125758351648924180
+    second: EnemyWalkSheet_1
+  - first:
+      213: -184354025256034015
+    second: EnemyWalkSheet_2
+  - first:
+      213: 3940163578526238938
+    second: EnemyWalkSheet_3
+  - first:
+      213: 6781937982197224504
+    second: EnemyWalkSheet_4
+  - first:
+      213: -6064289921744734994
+    second: EnemyWalkSheet_5
+  - first:
+      213: 7628530027211387634
+    second: EnemyWalkSheet_6
+  - first:
+      213: 2029766661000943904
+    second: EnemyWalkSheet_7
+  - first:
+      213: -4493347992481042804
+    second: EnemyWalkSheet_8
+  - first:
+      213: 199697613565239286
+    second: EnemyWalkSheet_9
+  - first:
+      213: 2177831250012908704
+    second: EnemyWalkSheet_10
+  - first:
+      213: 8213418557702388587
+    second: EnemyWalkSheet_11
+  - first:
+      213: -7358806357598185180
+    second: EnemyWalkSheet_12
+  - first:
+      213: -8919770028399697531
+    second: EnemyWalkSheet_13
+  - first:
+      213: -1553744675233105898
+    second: EnemyWalkSheet_14
+  - first:
+      213: -5587163296026974168
+    second: EnemyWalkSheet_15
+  - first:
+      213: 1844249635519742836
+    second: EnemyWalkSheet_16
+  - first:
+      213: 9103664811080789452
+    second: EnemyWalkSheet_17
+  - first:
+      213: 4480493402227183061
+    second: EnemyWalkSheet_18
+  - first:
+      213: 4286259280608401112
+    second: EnemyWalkSheet_19
+  - first:
+      213: 5877967821547169879
+    second: EnemyWalkSheet_20
+  - first:
+      213: 6874884442272824217
+    second: EnemyWalkSheet_21
+  - first:
+      213: -3035165747498264866
+    second: EnemyWalkSheet_22
+  - first:
+      213: 813676517596675377
+    second: EnemyWalkSheet_23
+  - first:
+      213: 4151406702914463220
+    second: EnemyWalkSheet_24
+  - first:
+      213: -4213767907610616705
+    second: EnemyWalkSheet_25
+  - first:
+      213: -157827351598829513
+    second: EnemyWalkSheet_26
+  - first:
+      213: -3566126841326196947
+    second: EnemyWalkSheet_27
+  - first:
+      213: 7337637542275977568
+    second: EnemyWalkSheet_28
+  - first:
+      213: -666491903213063761
+    second: EnemyWalkSheet_29
+  - first:
+      213: 7607326234567846008
+    second: EnemyWalkSheet_30
+  - first:
+      213: -6059542130254461774
+    second: EnemyWalkSheet_31
+  - first:
+      213: -3256626336707517992
+    second: EnemyWalkSheet_32
+  - first:
+      213: 7399164416461584450
+    second: EnemyWalkSheet_33
+  - first:
+      213: 443384135881666718
+    second: EnemyWalkSheet_34
+  - first:
+      213: 7656226490286442719
+    second: EnemyWalkSheet_35
+  - first:
+      213: -7365984808040125490
+    second: EnemyWalkSheet_36
+  - first:
+      213: -2621748138993744243
+    second: EnemyWalkSheet_37
+  - first:
+      213: 5791935329741621836
+    second: EnemyWalkSheet_38
+  - first:
+      213: -4698624604471969603
+    second: EnemyWalkSheet_39
+  - first:
+      213: 1685164566544945029
+    second: EnemyWalkSheet_40
+  - first:
+      213: -4361194177468105242
+    second: EnemyWalkSheet_41
+  - first:
+      213: -6428694730390296501
+    second: EnemyWalkSheet_42
+  - first:
+      213: -8147945360838349426
+    second: EnemyWalkSheet_43
+  - first:
+      213: -6944503451675658303
+    second: EnemyWalkSheet_44
+  - first:
+      213: 3846193417867386072
+    second: EnemyWalkSheet_45
+  - first:
+      213: 1352626161118015276
+    second: EnemyWalkSheet_46
+  - first:
+      213: -3874918422754755761
+    second: EnemyWalkSheet_47
+  - first:
+      213: 3656865883924176617
+    second: EnemyWalkSheet_48
+  - first:
+      213: 2539897187482292565
+    second: EnemyWalkSheet_49
+  - first:
+      213: -2387904793404266827
+    second: EnemyWalkSheet_50
+  - first:
+      213: 2599618995106743442
+    second: EnemyWalkSheet_51
+  - first:
+      213: 6460806772611753511
+    second: EnemyWalkSheet_52
+  - first:
+      213: 8264161304480944849
+    second: Enemy_Up_0
+  - first:
+      213: -3207848219471233349
+    second: Enemy_Up_1
+  - first:
+      213: 4713156982511330490
+    second: Enemy_Up_2
+  - first:
+      213: 7069085026229318505
+    second: Enemy_Up_3
+  - first:
+      213: -4452474403117730137
+    second: Enemy_Right_0
+  - first:
+      213: -8470429089547772529
+    second: Enemy_Right_1
+  - first:
+      213: 2744520749206463773
+    second: Enemy_Right_2
+  - first:
+      213: 4909783538174392321
+    second: Enemy_Right_3
+  - first:
+      213: 2319671073044516647
+    second: Enemy_Down_0
+  - first:
+      213: 7489799749920748936
+    second: Enemy_Down_1
+  - first:
+      213: 2751670897365363906
+    second: Enemy_Down_2
+  - first:
+      213: -3670939317938919071
+    second: Enemy_Down_3
+  - first:
+      213: -3612850882161802878
+    second: Enemy_Left_0
+  - first:
+      213: -8133728240049501931
+    second: Enemy_Left_1
+  - first:
+      213: 1492764488885166436
+    second: Enemy_Left_2
+  - first:
+      213: -7719503576095453178
+    second: Enemy_Left_3
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemy_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14376996}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d29d18cbe230b270800000000000000
+      internalID: 8264161304480944849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Up_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 314
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14376996}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe3c015a0f6b73d0800000000000000
+      internalID: -3207848219471233349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Up_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 941
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1373802}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab46d31ed4f786140800000000000000
+      internalID: 4713156982511330490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Up_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 941
+        width: 314
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14376996}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9637e63b06f6a1260800000000000000
+      internalID: 7069085026229318505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 313
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1433121}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6f5aede12a532c0800000000000000
+      internalID: -4452474403117730137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Right_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 627
+        width: 314
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13694267}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d9e5e0f9df27a80800000000000000
+      internalID: -8470429089547772529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Right_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 313
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14012739}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15e32f841f761620800000000000000
+      internalID: 2744520749206463773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Right_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 627
+        width: 314
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.14012739}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108f1f46d1e032440800000000000000
+      internalID: 4909783538174392321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 314
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23003195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f41900d80213020800000000000000
+      internalID: 2319671073044516647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Down_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 314
+        width: 314
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22683705}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885f5dc903d11f760800000000000000
+      internalID: 7489799749920748936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Down_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 314
+        width: 313
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.22683705}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc2e382a16ef2620800000000000000
+      internalID: 2751670897365363906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Down_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 314
+        width: 314
+        height: 313
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23003195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1696c3ac3243e0dc0800000000000000
+      internalID: -3670939317938919071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 313
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24203822}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2810a4ea3439cddc0800000000000000
+      internalID: -3612850882161802878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Left_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 0
+        width: 314
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24203822}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519494092413f1f80800000000000000
+      internalID: -8133728240049501931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Left_2
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 313
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24203822}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4616155c46d57b410800000000000000
+      internalID: 1492764488885166436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_Left_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 0
+        width: 314
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0.24203822}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6001970b560ded490800000000000000
+      internalID: -7719503576095453178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EnemyWalkSheet_0: 3884144343588633745
+      EnemyWalkSheet_1: 125758351648924180
+      EnemyWalkSheet_10: 2177831250012908704
+      EnemyWalkSheet_11: 8213418557702388587
+      EnemyWalkSheet_12: -7358806357598185180
+      EnemyWalkSheet_13: -8919770028399697531
+      EnemyWalkSheet_14: -1553744675233105898
+      EnemyWalkSheet_15: -5587163296026974168
+      EnemyWalkSheet_16: 1844249635519742836
+      EnemyWalkSheet_17: 9103664811080789452
+      EnemyWalkSheet_18: 4480493402227183061
+      EnemyWalkSheet_19: 4286259280608401112
+      EnemyWalkSheet_2: -184354025256034015
+      EnemyWalkSheet_20: 5877967821547169879
+      EnemyWalkSheet_21: 6874884442272824217
+      EnemyWalkSheet_22: -3035165747498264866
+      EnemyWalkSheet_23: 813676517596675377
+      EnemyWalkSheet_24: 4151406702914463220
+      EnemyWalkSheet_25: -4213767907610616705
+      EnemyWalkSheet_26: -157827351598829513
+      EnemyWalkSheet_27: -3566126841326196947
+      EnemyWalkSheet_28: 7337637542275977568
+      EnemyWalkSheet_29: -666491903213063761
+      EnemyWalkSheet_3: 3940163578526238938
+      EnemyWalkSheet_30: 7607326234567846008
+      EnemyWalkSheet_31: -6059542130254461774
+      EnemyWalkSheet_32: -3256626336707517992
+      EnemyWalkSheet_33: 7399164416461584450
+      EnemyWalkSheet_34: 443384135881666718
+      EnemyWalkSheet_35: 7656226490286442719
+      EnemyWalkSheet_36: -7365984808040125490
+      EnemyWalkSheet_37: -2621748138993744243
+      EnemyWalkSheet_38: 5791935329741621836
+      EnemyWalkSheet_39: -4698624604471969603
+      EnemyWalkSheet_4: 6781937982197224504
+      EnemyWalkSheet_40: 1685164566544945029
+      EnemyWalkSheet_41: -4361194177468105242
+      EnemyWalkSheet_42: -6428694730390296501
+      EnemyWalkSheet_43: -8147945360838349426
+      EnemyWalkSheet_44: -6944503451675658303
+      EnemyWalkSheet_45: 3846193417867386072
+      EnemyWalkSheet_46: 1352626161118015276
+      EnemyWalkSheet_47: -3874918422754755761
+      EnemyWalkSheet_48: 3656865883924176617
+      EnemyWalkSheet_49: 2539897187482292565
+      EnemyWalkSheet_5: -6064289921744734994
+      EnemyWalkSheet_50: -2387904793404266827
+      EnemyWalkSheet_51: 2599618995106743442
+      EnemyWalkSheet_52: 6460806772611753511
+      EnemyWalkSheet_6: 7628530027211387634
+      EnemyWalkSheet_7: 2029766661000943904
+      EnemyWalkSheet_8: -4493347992481042804
+      EnemyWalkSheet_9: 199697613565239286
+      Enemy_Down_0: 2319671073044516647
+      Enemy_Down_1: 7489799749920748936
+      Enemy_Down_2: 2751670897365363906
+      Enemy_Down_3: -3670939317938919071
+      Enemy_Left_0: -3612850882161802878
+      Enemy_Left_1: -8133728240049501931
+      Enemy_Left_2: 1492764488885166436
+      Enemy_Left_3: -7719503576095453178
+      Enemy_Right_0: -4452474403117730137
+      Enemy_Right_1: -8470429089547772529
+      Enemy_Right_2: 2744520749206463773
+      Enemy_Right_3: 4909783538174392321
+      Enemy_Up_0: 8264161304480944849
+      Enemy_Up_1: -3207848219471233349
+      Enemy_Up_2: 4713156982511330490
+      Enemy_Up_3: 7069085026229318505
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,370 @@
+fileFormatVersion: 2
+guid: 9a8771a9c45397048ad55a0e4e661277
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -561202689353166772
+    second: GroundFoliage_01_Breeze_0
+  - first:
+      213: -8461300591364850429
+    second: GroundFoliage_01_Breeze_1
+  - first:
+      213: 4020470995915429796
+    second: GroundFoliage_01_Breeze_2
+  - first:
+      213: 5855868731477671503
+    second: GroundFoliage_01_Breeze_3
+  - first:
+      213: -6300864767170261462
+    second: GroundFoliage_01_Breeze_4
+  - first:
+      213: 7425400250195893888
+    second: GroundFoliage_01_Breeze_5
+  - first:
+      213: 243361969140311249
+    second: GroundFoliage_01_Breeze_6
+  - first:
+      213: 3830934780292680978
+    second: GroundFoliage_01_Breeze_7
+  - first:
+      213: 4300936675198012135
+    second: GroundFoliage_01_Ambient_00
+  - first:
+      213: 7255712678026259821
+    second: GroundFoliage_01_Ambient_01
+  - first:
+      213: -6490953804959782376
+    second: GroundFoliage_01_Ambient_02
+  - first:
+      213: -7661370690082034724
+    second: GroundFoliage_01_Ambient_03
+  - first:
+      213: 6675444351665902060
+    second: GroundFoliage_01_Ambient_04
+  - first:
+      213: 6349596679166528456
+    second: GroundFoliage_01_Ambient_05
+  - first:
+      213: -7538345409199098967
+    second: GroundFoliage_01_Ambient_06
+  - first:
+      213: 7446764772543746329
+    second: GroundFoliage_01_Ambient_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 160
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GroundFoliage_01_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea80a66e1fffab30800000000000000
+      internalID: 4300936675198012135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundFoliage_01_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6dad0efc3871b460800000000000000
+      internalID: 7255712678026259821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundFoliage_01_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ae6e9a7ef7be5a0800000000000000
+      internalID: -6490953804959782376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundFoliage_01_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb2215f2f75da590800000000000000
+      internalID: -7661370690082034724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundFoliage_01_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce11fe21541f3ac50800000000000000
+      internalID: 6675444351665902060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundFoliage_01_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb88b0c98c4e1850800000000000000
+      internalID: 6349596679166528456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundFoliage_01_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3bd7a4aca626790800000000000000
+      internalID: -7538345409199098967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundFoliage_01_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911dc512b19385760800000000000000
+      internalID: 7446764772543746329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GroundFoliage_01_Ambient_00: 4300936675198012135
+      GroundFoliage_01_Ambient_01: 7255712678026259821
+      GroundFoliage_01_Ambient_02: -6490953804959782376
+      GroundFoliage_01_Ambient_03: -7661370690082034724
+      GroundFoliage_01_Ambient_04: 6675444351665902060
+      GroundFoliage_01_Ambient_05: 6349596679166528456
+      GroundFoliage_01_Ambient_06: -7538345409199098967
+      GroundFoliage_01_Ambient_07: 7446764772543746329
+      GroundFoliage_01_Breeze_0: -561202689353166772
+      GroundFoliage_01_Breeze_1: -8461300591364850429
+      GroundFoliage_01_Breeze_2: 4020470995915429796
+      GroundFoliage_01_Breeze_3: 5855868731477671503
+      GroundFoliage_01_Breeze_4: -6300864767170261462
+      GroundFoliage_01_Breeze_5: 7425400250195893888
+      GroundFoliage_01_Breeze_6: 243361969140311249
+      GroundFoliage_01_Breeze_7: 3830934780292680978
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

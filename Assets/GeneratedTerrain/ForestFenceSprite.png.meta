@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: ceaebec6a4ba3d1458ed6f445bf99d56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 52431477282448160
+    second: ForestFenceSprite_0
+  - first:
+      213: -2538322354639169253
+    second: ForestFenceSprite_1
+  - first:
+      213: 2058215170460123229
+    second: ForestFenceSprite_2
+  - first:
+      213: 500299890767957358
+    second: ForestFenceSprite_3
+  - first:
+      213: 5519440599723058769
+    second: ForestFenceSprite_4
+  - first:
+      213: -7141391160818300759
+    second: ForestFenceSprite_5
+  - first:
+      213: 5075825558749921576
+    second: ForestFenceSprite_6
+  - first:
+      213: 826690940542410238
+    second: ForestFenceSprite_7
+  - first:
+      213: -2440571037162124857
+    second: ForestFenceSprite_8
+  - first:
+      213: 7837380287786939556
+    second: ForestFenceSprite_9
+  - first:
+      213: -4060629854053407043
+    second: ForestFenceSprite_10
+  - first:
+      213: 267641044598536161
+    second: ForestFenceSprite_11
+  - first:
+      213: -8901190980415516058
+    second: ForestFenceSprite_12
+  - first:
+      213: 6712303865710137864
+    second: ForestFenceSprite_13
+  - first:
+      213: -6900394127291273509
+    second: ForestFenceSprite_14
+  - first:
+      213: -6558752892528293787
+    second: ForestFenceSprite_15
+  - first:
+      213: -3290831977293583886
+    second: ForestFenceSprite_16
+  - first:
+      213: -1208211090169119644
+    second: ForestFenceSprite_17
+  - first:
+      213: 2290836870022219386
+    second: ForestFenceSprite_18
+  - first:
+      213: -8205831095914991028
+    second: ForestFenceSprite_19
+  - first:
+      213: -6002513329616744827
+    second: ForestFenceSprite_20
+  - first:
+      213: -218704499199431906
+    second: ForestFenceSprite_21
+  - first:
+      213: -2900336128964107500
+    second: ForestFenceSprite_22
+  - first:
+      213: -7821089132005622192
+    second: ForestFenceSprite_23
+  - first:
+      213: 4340491257926661145
+    second: ForestFenceSprite_24
+  - first:
+      213: 3337499635137438778
+    second: ForestFenceSprite_25
+  - first:
+      213: -8779009124716327442
+    second: ForestFenceSprite_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ForestFenceSprite_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 825
+        width: 135
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023287a96264ab000800000000000000
+      internalID: 52431477282448160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_1
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 947
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b199c4e544116ccd0800000000000000
+      internalID: -2538322354639169253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_2
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 977
+        width: 215
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50889aeacf309c10800000000000000
+      internalID: 2058215170460123229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1513
+        height: 976
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d0466991c61f600800000000000000
+      internalID: 500299890767957358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_4
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 951
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156ac517bfdf89c40800000000000000
+      internalID: 5519440599723058769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_5
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 946
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a88f41739ea4ec90800000000000000
+      internalID: -7141391160818300759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_6
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 922
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821432be374f07640800000000000000
+      internalID: 5075825558749921576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_7
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 912
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd501ac70ff87b00800000000000000
+      internalID: 826690940542410238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_8
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 867
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c948d88299512ed0800000000000000
+      internalID: -2440571037162124857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_9
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 871
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a47037f8d7f3cc60800000000000000
+      internalID: 7837380287786939556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_10
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 849
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6ecc079aeb5a7c0800000000000000
+      internalID: -4060629854053407043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_11
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 615
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e73c9eac1ad6b300800000000000000
+      internalID: 267641044598536161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_12
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 511
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6621c6eb6fd987480800000000000000
+      internalID: -8901190980415516058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_13
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 225
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80252247dc4e62d50800000000000000
+      internalID: 6712303865710137864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_14
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 239
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdeac90e910ec30a0800000000000000
+      internalID: -6900394127291273509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_15
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 127
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56809477ef0aaf4a0800000000000000
+      internalID: -6558752892528293787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_16
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 142
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f96be190cd9452d0800000000000000
+      internalID: -3290831977293583886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_17
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 143
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c38c43a629b3fe0800000000000000
+      internalID: -1208211090169119644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_18
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 119
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76ca04feffaacf10800000000000000
+      internalID: 2290836870022219386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_19
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 127
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42f12938180f1e80800000000000000
+      internalID: -8205831095914991028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_20
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 127
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e85acede9c2bca0800000000000000
+      internalID: -6002513329616744827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_21
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 63
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b207eaa6107fcf0800000000000000
+      internalID: -218704499199431906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_22
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 65
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413ecd748afefb7d0800000000000000
+      internalID: -2900336128964107500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_23
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 43
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ef2225fd8e57390800000000000000
+      internalID: -7821089132005622192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_24
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 29
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914386b5dc58c3c30800000000000000
+      internalID: 4340491257926661145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_25
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 15
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34ec5e3c3e215e20800000000000000
+      internalID: 3337499635137438778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestFenceSprite_26
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 17
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedce59d6b1ba2680800000000000000
+      internalID: -8779009124716327442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ForestFenceSprite_0: 52431477282448160
+      ForestFenceSprite_1: -2538322354639169253
+      ForestFenceSprite_10: -4060629854053407043
+      ForestFenceSprite_11: 267641044598536161
+      ForestFenceSprite_12: -8901190980415516058
+      ForestFenceSprite_13: 6712303865710137864
+      ForestFenceSprite_14: -6900394127291273509
+      ForestFenceSprite_15: -6558752892528293787
+      ForestFenceSprite_16: -3290831977293583886
+      ForestFenceSprite_17: -1208211090169119644
+      ForestFenceSprite_18: 2290836870022219386
+      ForestFenceSprite_19: -8205831095914991028
+      ForestFenceSprite_2: 2058215170460123229
+      ForestFenceSprite_20: -6002513329616744827
+      ForestFenceSprite_21: -218704499199431906
+      ForestFenceSprite_22: -2900336128964107500
+      ForestFenceSprite_23: -7821089132005622192
+      ForestFenceSprite_24: 4340491257926661145
+      ForestFenceSprite_25: 3337499635137438778
+      ForestFenceSprite_26: -8779009124716327442
+      ForestFenceSprite_3: 500299890767957358
+      ForestFenceSprite_4: 5519440599723058769
+      ForestFenceSprite_5: -7141391160818300759
+      ForestFenceSprite_6: 5075825558749921576
+      ForestFenceSprite_7: 826690940542410238
+      ForestFenceSprite_8: -2440571037162124857
+      ForestFenceSprite_9: 7837380287786939556
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

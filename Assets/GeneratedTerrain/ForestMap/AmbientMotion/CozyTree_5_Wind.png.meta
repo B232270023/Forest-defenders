@@ -1,0 +1,370 @@
+fileFormatVersion: 2
+guid: 023dfac5677aabf4d8c7438a1185b5c2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1243701511490331770
+    second: CozyTree_5_Wind_0
+  - first:
+      213: -3836464030307441579
+    second: CozyTree_5_Wind_1
+  - first:
+      213: -3533538372503615679
+    second: CozyTree_5_Wind_2
+  - first:
+      213: -51011902315314750
+    second: CozyTree_5_Wind_3
+  - first:
+      213: -971597938390882572
+    second: CozyTree_5_Wind_4
+  - first:
+      213: -4346556737930213193
+    second: CozyTree_5_Wind_5
+  - first:
+      213: -3081229251854831781
+    second: CozyTree_5_Wind_6
+  - first:
+      213: -8538090158271969482
+    second: CozyTree_5_Wind_7
+  - first:
+      213: 2546363823067268985
+    second: CozyTree_5_Ambient_00
+  - first:
+      213: -3569983685562034117
+    second: CozyTree_5_Ambient_01
+  - first:
+      213: 6272914936497511635
+    second: CozyTree_5_Ambient_02
+  - first:
+      213: 6711536330392584124
+    second: CozyTree_5_Ambient_03
+  - first:
+      213: 6436481041674515696
+    second: CozyTree_5_Ambient_04
+  - first:
+      213: -4762242236693838046
+    second: CozyTree_5_Ambient_05
+  - first:
+      213: -9116267479487479434
+    second: CozyTree_5_Ambient_06
+  - first:
+      213: -1456770256175267005
+    second: CozyTree_5_Ambient_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 85
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CozyTree_5_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 205
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97784d6e760865320800000000000000
+      internalID: 2546363823067268985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyTree_5_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 2
+        width: 205
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b389228a0ced47ec0800000000000000
+      internalID: -3569983685562034117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyTree_5_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 2
+        width: 205
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc1d2046eedd0750800000000000000
+      internalID: 6272914936497511635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyTree_5_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 2
+        width: 205
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfbd26bbba242d50800000000000000
+      internalID: 6711536330392584124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyTree_5_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 211
+        width: 205
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4bb8cc769f25950800000000000000
+      internalID: 6436481041674515696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyTree_5_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 211
+        width: 205
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227808bcaed19edb0800000000000000
+      internalID: -4762242236693838046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyTree_5_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 211
+        width: 205
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67104b707038c7180800000000000000
+      internalID: -9116267479487479434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyTree_5_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 211
+        width: 205
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34381599b2388cbe0800000000000000
+      internalID: -1456770256175267005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CozyTree_5_Ambient_00: 2546363823067268985
+      CozyTree_5_Ambient_01: -3569983685562034117
+      CozyTree_5_Ambient_02: 6272914936497511635
+      CozyTree_5_Ambient_03: 6711536330392584124
+      CozyTree_5_Ambient_04: 6436481041674515696
+      CozyTree_5_Ambient_05: -4762242236693838046
+      CozyTree_5_Ambient_06: -9116267479487479434
+      CozyTree_5_Ambient_07: -1456770256175267005
+      CozyTree_5_Wind_0: -1243701511490331770
+      CozyTree_5_Wind_1: -3836464030307441579
+      CozyTree_5_Wind_2: -3533538372503615679
+      CozyTree_5_Wind_3: -51011902315314750
+      CozyTree_5_Wind_4: -971597938390882572
+      CozyTree_5_Wind_5: -4346556737930213193
+      CozyTree_5_Wind_6: -3081229251854831781
+      CozyTree_5_Wind_7: -8538090158271969482
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

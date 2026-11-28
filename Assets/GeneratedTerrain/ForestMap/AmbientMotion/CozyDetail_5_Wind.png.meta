@@ -1,0 +1,406 @@
+fileFormatVersion: 2
+guid: 74e67d19204f5ec459c19513f97eec84
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6457797955875782058
+    second: CozyDetail_5_Wind_0
+  - first:
+      213: -8998210409346928981
+    second: CozyDetail_5_Wind_1
+  - first:
+      213: 4514770555442047364
+    second: CozyDetail_5_Wind_2
+  - first:
+      213: -3646800518127622836
+    second: CozyDetail_5_Wind_3
+  - first:
+      213: -4711980348842267680
+    second: CozyDetail_5_Wind_4
+  - first:
+      213: -6439307708838654225
+    second: CozyDetail_5_Wind_5
+  - first:
+      213: 2453397194473312074
+    second: CozyDetail_5_Wind_6
+  - first:
+      213: -4528551889095614669
+    second: CozyDetail_5_Wind_7
+  - first:
+      213: -5158285059451824343
+    second: CozyDetail_5_Wind_8
+  - first:
+      213: 7151329042533240302
+    second: CozyDetail_5_Wind_9
+  - first:
+      213: -4800077953874556593
+    second: CozyDetail_5_Wind_10
+  - first:
+      213: -1475837227048003020
+    second: CozyDetail_5_Wind_11
+  - first:
+      213: 1996309157092930062
+    second: CozyDetail_5_Wind_12
+  - first:
+      213: 1468928579933604544
+    second: CozyDetail_5_Wind_13
+  - first:
+      213: 6188851619504055972
+    second: CozyDetail_5_Wind_14
+  - first:
+      213: -5929666761022854022
+    second: CozyDetail_5_Wind_15
+  - first:
+      213: -4058505341314560428
+    second: CozyDetail_5_Wind_16
+  - first:
+      213: 3239818793589321639
+    second: CozyDetail_5_Ambient_00
+  - first:
+      213: 399069151531664742
+    second: CozyDetail_5_Ambient_01
+  - first:
+      213: 2366214896311507855
+    second: CozyDetail_5_Ambient_02
+  - first:
+      213: 1023344749312069751
+    second: CozyDetail_5_Ambient_03
+  - first:
+      213: -8327795806972476350
+    second: CozyDetail_5_Ambient_04
+  - first:
+      213: -4994101665482020464
+    second: CozyDetail_5_Ambient_05
+  - first:
+      213: -1793877478120152946
+    second: CozyDetail_5_Ambient_06
+  - first:
+      213: 3824299178837494545
+    second: CozyDetail_5_Ambient_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 85
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CozyDetail_5_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 180
+        height: 114
+      alignment: 9
+      pivot: {x: 0.49861112, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afa688070626fc20800000000000000
+      internalID: 3239818793589321639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_5_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2
+        width: 180
+        height: 114
+      alignment: 9
+      pivot: {x: 0.49861112, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6658cd96747c98500800000000000000
+      internalID: 399069151531664742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_5_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2
+        width: 180
+        height: 114
+      alignment: 9
+      pivot: {x: 0.49861112, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b92e459eb76d020800000000000000
+      internalID: 2366214896311507855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_5_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2
+        width: 180
+        height: 114
+      alignment: 9
+      pivot: {x: 0.49861112, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770d189a0a6a33e00800000000000000
+      internalID: 1023344749312069751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_5_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 180
+        height: 114
+      alignment: 9
+      pivot: {x: 0.49861112, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2440b6b06d9bd6c80800000000000000
+      internalID: -8327795806972476350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_5_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 120
+        width: 180
+        height: 114
+      alignment: 9
+      pivot: {x: 0.49861112, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099e1c0cef261bab0800000000000000
+      internalID: -4994101665482020464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_5_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 120
+        width: 180
+        height: 114
+      alignment: 9
+      pivot: {x: 0.49861112, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80231220fdda17e0800000000000000
+      internalID: -1793877478120152946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_5_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 120
+        width: 180
+        height: 114
+      alignment: 9
+      pivot: {x: 0.49861112, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b4d6557d3a21530800000000000000
+      internalID: 3824299178837494545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CozyDetail_5_Ambient_00: 3239818793589321639
+      CozyDetail_5_Ambient_01: 399069151531664742
+      CozyDetail_5_Ambient_02: 2366214896311507855
+      CozyDetail_5_Ambient_03: 1023344749312069751
+      CozyDetail_5_Ambient_04: -8327795806972476350
+      CozyDetail_5_Ambient_05: -4994101665482020464
+      CozyDetail_5_Ambient_06: -1793877478120152946
+      CozyDetail_5_Ambient_07: 3824299178837494545
+      CozyDetail_5_Wind_0: -6457797955875782058
+      CozyDetail_5_Wind_1: -8998210409346928981
+      CozyDetail_5_Wind_10: -4800077953874556593
+      CozyDetail_5_Wind_11: -1475837227048003020
+      CozyDetail_5_Wind_12: 1996309157092930062
+      CozyDetail_5_Wind_13: 1468928579933604544
+      CozyDetail_5_Wind_14: 6188851619504055972
+      CozyDetail_5_Wind_15: -5929666761022854022
+      CozyDetail_5_Wind_16: -4058505341314560428
+      CozyDetail_5_Wind_2: 4514770555442047364
+      CozyDetail_5_Wind_3: -3646800518127622836
+      CozyDetail_5_Wind_4: -4711980348842267680
+      CozyDetail_5_Wind_5: -6439307708838654225
+      CozyDetail_5_Wind_6: 2453397194473312074
+      CozyDetail_5_Wind_7: -4528551889095614669
+      CozyDetail_5_Wind_8: -5158285059451824343
+      CozyDetail_5_Wind_9: 7151329042533240302
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

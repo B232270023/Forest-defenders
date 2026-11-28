@@ -1,0 +1,550 @@
+fileFormatVersion: 2
+guid: 762c71bd913cac54f97dc8e550ec2e81
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -381159807026844317
+    second: Level2GroundDetails_0
+  - first:
+      213: -749295569152709794
+    second: Level2GroundDetails_1
+  - first:
+      213: -3224732911490769897
+    second: Level2GroundDetails_2
+  - first:
+      213: 4725498463012344062
+    second: Level2GroundDetails_3
+  - first:
+      213: -7958404159955798543
+    second: Level2GroundDetails_4
+  - first:
+      213: 7422485840078286870
+    second: Level2GroundDetails_5
+  - first:
+      213: 3039347169663567027
+    second: Level2GroundDetails_6
+  - first:
+      213: 5535098635816429621
+    second: Level2GroundDetails_7
+  - first:
+      213: 6645505635006825617
+    second: Level2GroundDetails_8
+  - first:
+      213: 9180030069346827161
+    second: Level2GroundDetails_9
+  - first:
+      213: 5206076054478700587
+    second: Level2GroundDetails_10
+  - first:
+      213: 5478465873224190724
+    second: Level2GroundDetails_11
+  - first:
+      213: 7044588672132927083
+    second: Level2GroundDetails_12
+  - first:
+      213: -4870150151898695088
+    second: Level2GroundDetails_13
+  - first:
+      213: 2467063975733646326
+    second: Level2GroundDetails_14
+  - first:
+      213: -2059919678700919648
+    second: Level2GroundDetails_15
+  - first:
+      213: 6549862034565252895
+    second: Level2GroundDetails_16
+  - first:
+      213: -8427785493268385209
+    second: Level2GroundDetails_17
+  - first:
+      213: -6685404907114094052
+    second: Level2GroundDetails_18
+  - first:
+      213: -592081720892913845
+    second: Level2GroundDetails_19
+  - first:
+      213: -5143150846038953831
+    second: Level2GroundDetails_20
+  - first:
+      213: 3752659680758015417
+    second: Level2GroundDetails_21
+  - first:
+      213: 7639710589322666470
+    second: Level2GroundDetails_22
+  - first:
+      213: -5049676109821879226
+    second: Level2GroundDetails_23
+  - first:
+      213: 771483561194169101
+    second: Level2GroundDetails_24
+  - first:
+      213: 6241394094326654957
+    second: Level2GroundDetails_25
+  - first:
+      213: -2356434594368212314
+    second: Level2GroundDetails_26
+  - first:
+      213: 2428729626738365741
+    second: Flowers_White_Small
+  - first:
+      213: -7420906811840153117
+    second: Flowers_Lavender_Small
+  - first:
+      213: 5252105861228304534
+    second: Flowers_Cyan_Small
+  - first:
+      213: -7078580485158291849
+    second: Flowers_Pink_Small
+  - first:
+      213: 7272091842827333023
+    second: Flowers_Mixed_Small
+  - first:
+      213: 1358753283066718115
+    second: Leaves_Green_Small
+  - first:
+      213: -8268433671790937993
+    second: Leaves_Autumn_Small
+  - first:
+      213: 9164456007091050865
+    second: GrassTuft_Light
+  - first:
+      213: -966821185807261838
+    second: GrassTuft_Dark
+  - first:
+      213: -5732719449856406880
+    second: GroundFoliage_01
+  - first:
+      213: 5574619609172695550
+    second: MossPatch_01
+  - first:
+      213: 4435448418456075860
+    second: VineSprig_01
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 160
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flowers_White_Small
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2515314ab494b120800000000000000
+      internalID: 2428729626738365741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Lavender_Small
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9bdf08294a30990800000000000000
+      internalID: -7420906811840153117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Cyan_Small
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6989245347a33e840800000000000000
+      internalID: 5252105861228304534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Pink_Small
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 192
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776b02c7d84d3cd90800000000000000
+      internalID: -7078580485158291849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Mixed_Small
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d2db97009abe460800000000000000
+      internalID: 7272091842827333023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leaves_Green_Small
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7669679e24bd210800000000000000
+      internalID: 1358753283066718115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leaves_Autumn_Small
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778b500326f904d80800000000000000
+      internalID: -8268433671790937993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTuft_Light
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1795b5ede20be2f70800000000000000
+      internalID: 9164456007091050865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassTuft_Dark
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fd2a201492592f0800000000000000
+      internalID: -966821185807261838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundFoliage_01
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa065a980a4170b0800000000000000
+      internalID: -5732719449856406880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MossPatch_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef95aaabff60d5d40800000000000000
+      internalID: 5574619609172695550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VineSprig_01
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e74a926d0ed8d30800000000000000
+      internalID: 4435448418456075860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Flowers_Cyan_Small: 5252105861228304534
+      Flowers_Lavender_Small: -7420906811840153117
+      Flowers_Mixed_Small: 7272091842827333023
+      Flowers_Pink_Small: -7078580485158291849
+      Flowers_White_Small: 2428729626738365741
+      GrassTuft_Dark: -966821185807261838
+      GrassTuft_Light: 9164456007091050865
+      GroundFoliage_01: -5732719449856406880
+      Leaves_Autumn_Small: -8268433671790937993
+      Leaves_Green_Small: 1358753283066718115
+      Level2GroundDetails_0: -381159807026844317
+      Level2GroundDetails_1: -749295569152709794
+      Level2GroundDetails_10: 5206076054478700587
+      Level2GroundDetails_11: 5478465873224190724
+      Level2GroundDetails_12: 7044588672132927083
+      Level2GroundDetails_13: -4870150151898695088
+      Level2GroundDetails_14: 2467063975733646326
+      Level2GroundDetails_15: -2059919678700919648
+      Level2GroundDetails_16: 6549862034565252895
+      Level2GroundDetails_17: -8427785493268385209
+      Level2GroundDetails_18: -6685404907114094052
+      Level2GroundDetails_19: -592081720892913845
+      Level2GroundDetails_2: -3224732911490769897
+      Level2GroundDetails_20: -5143150846038953831
+      Level2GroundDetails_21: 3752659680758015417
+      Level2GroundDetails_22: 7639710589322666470
+      Level2GroundDetails_23: -5049676109821879226
+      Level2GroundDetails_24: 771483561194169101
+      Level2GroundDetails_25: 6241394094326654957
+      Level2GroundDetails_26: -2356434594368212314
+      Level2GroundDetails_3: 4725498463012344062
+      Level2GroundDetails_4: -7958404159955798543
+      Level2GroundDetails_5: 7422485840078286870
+      Level2GroundDetails_6: 3039347169663567027
+      Level2GroundDetails_7: 5535098635816429621
+      Level2GroundDetails_8: 6645505635006825617
+      Level2GroundDetails_9: 9180030069346827161
+      MossPatch_01: 5574619609172695550
+      VineSprig_01: 4435448418456075860
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

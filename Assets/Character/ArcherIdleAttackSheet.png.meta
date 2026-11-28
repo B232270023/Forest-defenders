@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 12024066a4c3a924eb4bc671d761deff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8113682643766060779
+    second: ArcherIdleAttackSheet_0
+  - first:
+      213: -2302228289820471888
+    second: ArcherIdleAttackSheet_1
+  - first:
+      213: 6186535400375256986
+    second: ArcherIdleAttackSheet_2
+  - first:
+      213: 2085962940260492977
+    second: ArcherIdleAttackSheet_3
+  - first:
+      213: 1463698228557107203
+    second: ArcherIdleAttackSheet_4
+  - first:
+      213: 3205594558132288281
+    second: ArcherIdleAttackSheet_5
+  - first:
+      213: 2746855781310463730
+    second: ArcherIdleAttackSheet_6
+  - first:
+      213: 2039759918813380884
+    second: ArcherIdleAttackSheet_7
+  - first:
+      213: -3584781512696137389
+    second: ArcherIdleAttackSheet_8
+  - first:
+      213: 6008391197123484962
+    second: ArcherIdleAttackSheet_9
+  - first:
+      213: -4711523943355255612
+    second: ArcherIdleAttackSheet_10
+  - first:
+      213: 7292730063684783346
+    second: ArcherIdleAttackSheet_11
+  - first:
+      213: -5374822551983250668
+    second: ArcherIdleAttackSheet_12
+  - first:
+      213: -1888041777438364353
+    second: ArcherIdleAttackSheet_13
+  - first:
+      213: -3670237984392207634
+    second: ArcherIdleAttackSheet_14
+  - first:
+      213: 2834167752899513646
+    second: ArcherIdleAttackSheet_15
+  - first:
+      213: -3945485656491762583
+    second: ArcherIdleAttackSheet_16
+  - first:
+      213: 8227767569628273471
+    second: ArcherIdleAttackSheet_17
+  - first:
+      213: 1139879711242556447
+    second: ArcherIdleAttackSheet_18
+  - first:
+      213: 9113185494632822404
+    second: ArcherIdleAttackSheet_19
+  - first:
+      213: -3695998316461217188
+    second: ArcherIdleAttackSheet_20
+  - first:
+      213: -5755865524149053731
+    second: ArcherIdleAttackSheet_21
+  - first:
+      213: 4855074345646121049
+    second: ArcherIdleAttackSheet_22
+  - first:
+      213: 4922764311625501011
+    second: ArcherIdleAttackSheet_23
+  - first:
+      213: 6269698120807683172
+    second: ArcherIdleAttackSheet_24
+  - first:
+      213: 9034326016553543883
+    second: ArcherIdleAttackSheet_25
+  - first:
+      213: -7529350238875473783
+    second: ArcherIdleAttackSheet_26
+  - first:
+      213: 3794582563728348913
+    second: ArcherIdleAttackSheet_27
+  - first:
+      213: 6632484216658257629
+    second: ArcherIdleAttackSheet_28
+  - first:
+      213: 6571782461870287698
+    second: ArcherIdleAttackSheet_29
+  - first:
+      213: -3599415307691297282
+    second: ArcherIdleAttackSheet_30
+  - first:
+      213: -8800545600531555286
+    second: ArcherIdleAttackSheet_31
+  - first:
+      213: -3485588983528388144
+    second: ArcherIdleAttackSheet_32
+  - first:
+      213: -6222220962856895954
+    second: ArcherIdleAttackSheet_33
+  - first:
+      213: -1261887009384419594
+    second: ArcherIdleAttackSheet_34
+  - first:
+      213: 9027726708878414475
+    second: ArcherIdleAttackSheet_35
+  - first:
+      213: -1803907563011989767
+    second: ArcherIdleAttackSheet_36
+  - first:
+      213: 5525926918379516037
+    second: ArcherIdleAttackSheet_37
+  - first:
+      213: 1762214519889425661
+    second: ArcherIdleAttackSheet_38
+  - first:
+      213: 2256529427713935797
+    second: ArcherIdleAttackSheet_39
+  - first:
+      213: 8178685903648805214
+    second: ArcherIdleAttackSheet_40
+  - first:
+      213: 1762323288200683449
+    second: ArcherIdleAttackSheet_41
+  - first:
+      213: 2648972174813030783
+    second: ArcherIdleAttackSheet_42
+  - first:
+      213: 1414655867629328978
+    second: ArcherIdleAttackSheet_43
+  - first:
+      213: -2540373478251974224
+    second: ArcherIdleAttackSheet_44
+  - first:
+      213: 5433143391832568289
+    second: ArcherIdleAttackSheet_45
+  - first:
+      213: -6838022328569489423
+    second: ArcherIdleAttackSheet_46
+  - first:
+      213: -5582425193773779699
+    second: ArcherIdleAttackSheet_47
+  - first:
+      213: 4038288991595712538
+    second: ArcherIdleAttackSheet_48
+  - first:
+      213: -8785670816600619408
+    second: ArcherIdleAttackSheet_49
+  - first:
+      213: -6905812378891775705
+    second: ArcherIdleAttackSheet_50
+  - first:
+      213: -8073214966742185247
+    second: ArcherIdleAttackSheet_51
+  - first:
+      213: -482489051935293221
+    second: ArcherIdleAttackSheet_52
+  - first:
+      213: -8350916828908338416
+    second: ArcherIdleAttackSheet_53
+  - first:
+      213: -4299451942141721700
+    second: ArcherIdleAttackSheet_54
+  - first:
+      213: 6739521158406515035
+    second: ArcherIdleAttackSheet_55
+  - first:
+      213: -4204806710221647936
+    second: ArcherIdleAttackSheet_56
+  - first:
+      213: 3251431794666523751
+    second: ArcherIdleAttackSheet_57
+  - first:
+      213: -6736660698049343652
+    second: ArcherIdleAttackSheet_58
+  - first:
+      213: -8196622954445335545
+    second: ArcherIdleAttackSheet_59
+  - first:
+      213: 7825801905840604090
+    second: ArcherIdleAttackSheet_60
+  - first:
+      213: 665593466659552058
+    second: ArcherIdleAttackSheet_61
+  - first:
+      213: -7831709190409551649
+    second: ArcherIdleAttackSheet_62
+  - first:
+      213: 4752139556943116906
+    second: ArcherIdleAttackSheet_63
+  - first:
+      213: -3678316034456537246
+    second: ArcherIdleAttackSheet_64
+  - first:
+      213: -9078782307831729415
+    second: ArcherIdleAttackSheet_65
+  - first:
+      213: 984457337477623419
+    second: ArcherIdleAttackSheet_66
+  - first:
+      213: -3388332518722816500
+    second: ArcherIdleAttackSheet_67
+  - first:
+      213: 3190279775580743278
+    second: ArcherIdleAttackSheet_68
+  - first:
+      213: 7921695423386990706
+    second: ArcherIdleAttackSheet_69
+  - first:
+      213: 1588261652425594772
+    second: ArcherIdleAttackSheet_70
+  - first:
+      213: 3397811083882105211
+    second: ArcherIdleAttackSheet_71
+  - first:
+      213: 3859751191272842644
+    second: ArcherIdleAttackSheet_72
+  - first:
+      213: -2632500320545007179
+    second: ArcherIdleAttackSheet_73
+  - first:
+      213: -3399041807933290983
+    second: ArcherIdleAttackSheet_74
+  - first:
+      213: 4815060236022406110
+    second: ArcherIdleAttackSheet_75
+  - first:
+      213: 1321447607209793947
+    second: ArcherIdleAttackSheet_76
+  - first:
+      213: 6194622108307370871
+    second: ArcherIdleAttackSheet_77
+  - first:
+      213: 5895111054952691715
+    second: ArcherIdleAttackSheet_78
+  - first:
+      213: -7434286240416221951
+    second: ArcherIdleAttackSheet_79
+  - first:
+      213: -2296025756717354672
+    second: ArcherIdleAttackSheet_80
+  - first:
+      213: -3681437488090915368
+    second: ArcherIdleAttackSheet_81
+  - first:
+      213: 400506543158956658
+    second: ArcherIdleAttackSheet_82
+  - first:
+      213: 5071898336035569287
+    second: ArcherIdleAttackSheet_83
+  - first:
+      213: 1940875019505516638
+    second: ArcherIdleAttackSheet_84
+  - first:
+      213: 7257567913506708742
+    second: Archer_Idle_0
+  - first:
+      213: -7989796299022447421
+    second: Archer_Idle_1
+  - first:
+      213: 7725435616784934678
+    second: Archer_Idle_2
+  - first:
+      213: -1293103732667120055
+    second: Archer_Idle_3
+  - first:
+      213: 427913027731640163
+    second: Archer_Idle_4
+  - first:
+      213: 1698072066530328990
+    second: Archer_Blink
+  - first:
+      213: 6136108176805211945
+    second: Archer_Attack_0
+  - first:
+      213: 427712624260918572
+    second: Archer_Attack_1
+  - first:
+      213: 1737314231182387426
+    second: Archer_Attack_2
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 410
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 437
+        height: 399
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04010025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d17d9a09f08b460800000000000000
+      internalID: 7257567913506708742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 800
+        width: 437
+        height: 399
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04010025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc4909099a8e1190800000000000000
+      internalID: -7989796299022447421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 800
+        width: 438
+        height: 399
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04010025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617ed9923c2463b60800000000000000
+      internalID: 7725435616784934678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 437
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1175}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94605ac9109fd0ee0800000000000000
+      internalID: -1293103732667120055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 400
+        width: 437
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1175}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fc4bca1a040f500800000000000000
+      internalID: 427913027731640163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Blink
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 400
+        width: 438
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1175}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91cd883c83c09710800000000000000
+      internalID: 1698072066530328990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 437
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1675}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f28d550e5d72550800000000000000
+      internalID: 6136108176805211945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 0
+        width: 437
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1675}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2da50b9d5a8fe500800000000000000
+      internalID: 427712624260918572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 0
+        width: 438
+        height: 400
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1675}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e86bdca61e2c1810800000000000000
+      internalID: 1737314231182387426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ArcherIdleAttackSheet_0: 8113682643766060779
+      ArcherIdleAttackSheet_1: -2302228289820471888
+      ArcherIdleAttackSheet_10: -4711523943355255612
+      ArcherIdleAttackSheet_11: 7292730063684783346
+      ArcherIdleAttackSheet_12: -5374822551983250668
+      ArcherIdleAttackSheet_13: -1888041777438364353
+      ArcherIdleAttackSheet_14: -3670237984392207634
+      ArcherIdleAttackSheet_15: 2834167752899513646
+      ArcherIdleAttackSheet_16: -3945485656491762583
+      ArcherIdleAttackSheet_17: 8227767569628273471
+      ArcherIdleAttackSheet_18: 1139879711242556447
+      ArcherIdleAttackSheet_19: 9113185494632822404
+      ArcherIdleAttackSheet_2: 6186535400375256986
+      ArcherIdleAttackSheet_20: -3695998316461217188
+      ArcherIdleAttackSheet_21: -5755865524149053731
+      ArcherIdleAttackSheet_22: 4855074345646121049
+      ArcherIdleAttackSheet_23: 4922764311625501011
+      ArcherIdleAttackSheet_24: 6269698120807683172
+      ArcherIdleAttackSheet_25: 9034326016553543883
+      ArcherIdleAttackSheet_26: -7529350238875473783
+      ArcherIdleAttackSheet_27: 3794582563728348913
+      ArcherIdleAttackSheet_28: 6632484216658257629
+      ArcherIdleAttackSheet_29: 6571782461870287698
+      ArcherIdleAttackSheet_3: 2085962940260492977
+      ArcherIdleAttackSheet_30: -3599415307691297282
+      ArcherIdleAttackSheet_31: -8800545600531555286
+      ArcherIdleAttackSheet_32: -3485588983528388144
+      ArcherIdleAttackSheet_33: -6222220962856895954
+      ArcherIdleAttackSheet_34: -1261887009384419594
+      ArcherIdleAttackSheet_35: 9027726708878414475
+      ArcherIdleAttackSheet_36: -1803907563011989767
+      ArcherIdleAttackSheet_37: 5525926918379516037
+      ArcherIdleAttackSheet_38: 1762214519889425661
+      ArcherIdleAttackSheet_39: 2256529427713935797
+      ArcherIdleAttackSheet_4: 1463698228557107203
+      ArcherIdleAttackSheet_40: 8178685903648805214
+      ArcherIdleAttackSheet_41: 1762323288200683449
+      ArcherIdleAttackSheet_42: 2648972174813030783
+      ArcherIdleAttackSheet_43: 1414655867629328978
+      ArcherIdleAttackSheet_44: -2540373478251974224
+      ArcherIdleAttackSheet_45: 5433143391832568289
+      ArcherIdleAttackSheet_46: -6838022328569489423
+      ArcherIdleAttackSheet_47: -5582425193773779699
+      ArcherIdleAttackSheet_48: 4038288991595712538
+      ArcherIdleAttackSheet_49: -8785670816600619408
+      ArcherIdleAttackSheet_5: 3205594558132288281
+      ArcherIdleAttackSheet_50: -6905812378891775705
+      ArcherIdleAttackSheet_51: -8073214966742185247
+      ArcherIdleAttackSheet_52: -482489051935293221
+      ArcherIdleAttackSheet_53: -8350916828908338416
+      ArcherIdleAttackSheet_54: -4299451942141721700
+      ArcherIdleAttackSheet_55: 6739521158406515035
+      ArcherIdleAttackSheet_56: -4204806710221647936
+      ArcherIdleAttackSheet_57: 3251431794666523751
+      ArcherIdleAttackSheet_58: -6736660698049343652
+      ArcherIdleAttackSheet_59: -8196622954445335545
+      ArcherIdleAttackSheet_6: 2746855781310463730
+      ArcherIdleAttackSheet_60: 7825801905840604090
+      ArcherIdleAttackSheet_61: 665593466659552058
+      ArcherIdleAttackSheet_62: -7831709190409551649
+      ArcherIdleAttackSheet_63: 4752139556943116906
+      ArcherIdleAttackSheet_64: -3678316034456537246
+      ArcherIdleAttackSheet_65: -9078782307831729415
+      ArcherIdleAttackSheet_66: 984457337477623419
+      ArcherIdleAttackSheet_67: -3388332518722816500
+      ArcherIdleAttackSheet_68: 3190279775580743278
+      ArcherIdleAttackSheet_69: 7921695423386990706
+      ArcherIdleAttackSheet_7: 2039759918813380884
+      ArcherIdleAttackSheet_70: 1588261652425594772
+      ArcherIdleAttackSheet_71: 3397811083882105211
+      ArcherIdleAttackSheet_72: 3859751191272842644
+      ArcherIdleAttackSheet_73: -2632500320545007179
+      ArcherIdleAttackSheet_74: -3399041807933290983
+      ArcherIdleAttackSheet_75: 4815060236022406110
+      ArcherIdleAttackSheet_76: 1321447607209793947
+      ArcherIdleAttackSheet_77: 6194622108307370871
+      ArcherIdleAttackSheet_78: 5895111054952691715
+      ArcherIdleAttackSheet_79: -7434286240416221951
+      ArcherIdleAttackSheet_8: -3584781512696137389
+      ArcherIdleAttackSheet_80: -2296025756717354672
+      ArcherIdleAttackSheet_81: -3681437488090915368
+      ArcherIdleAttackSheet_82: 400506543158956658
+      ArcherIdleAttackSheet_83: 5071898336035569287
+      ArcherIdleAttackSheet_84: 1940875019505516638
+      ArcherIdleAttackSheet_9: 6008391197123484962
+      Archer_Attack_0: 6136108176805211945
+      Archer_Attack_1: 427712624260918572
+      Archer_Attack_2: 1737314231182387426
+      Archer_Blink: 1698072066530328990
+      Archer_Idle_0: 7257567913506708742
+      Archer_Idle_1: -7989796299022447421
+      Archer_Idle_2: 7725435616784934678
+      Archer_Idle_3: -1293103732667120055
+      Archer_Idle_4: 427913027731640163
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: d3af58d19ed050a42a404119c88593d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6102352470254303823
+    second: MagicPropsAtlas_0
+  - first:
+      213: 3862192921322273608
+    second: MagicPropsAtlas_1
+  - first:
+      213: -2754008051762638828
+    second: MagicPropsAtlas_2
+  - first:
+      213: 9027999411667380543
+    second: MagicPropsAtlas_3
+  - first:
+      213: 5407661407859389478
+    second: MagicPropsAtlas_4
+  - first:
+      213: -5199408688428105306
+    second: MagicPropsAtlas_5
+  - first:
+      213: 4061793113771503719
+    second: MagicPropsAtlas_6
+  - first:
+      213: -3532553524623061144
+    second: MagicPropsAtlas_7
+  - first:
+      213: 7194789311020898122
+    second: MagicPropsAtlas_8
+  - first:
+      213: -1289216255536747431
+    second: MagicPropsAtlas_9
+  - first:
+      213: 2354738705869140521
+    second: MagicPropsAtlas_10
+  - first:
+      213: -5333372359410099366
+    second: MagicPropsAtlas_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 319.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RuinArch_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 908
+        width: 320
+        height: 308
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6072a893a97de8b48a2f332888c6eb8f
+      internalID: -1244611340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuinArch_02
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 914
+        width: 320
+        height: 310
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8f31ee4bc21dfa4287c416494fc72a5
+      internalID: 1543978242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuinArch_03
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 914
+        width: 320
+        height: 304
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc791511c441619448fa48639bed8104
+      internalID: 2119298584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 916
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc4104d72d2c294abfa6f9fcd2de11e
+      internalID: -215038807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 598
+        width: 320
+        height: 297
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f40ac95eadb0aab48b4f5d4dd975e9bc
+      internalID: -1373928906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_02
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 615
+        width: 320
+        height: 244
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d11393a96dcc3409451077c56c5ac2
+      internalID: -1702544074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 616
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 626a0dcc889fa0e4b9624e1bd23c2635
+      internalID: -493013375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuinedColumns
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 607
+        width: 313
+        height: 299
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38294cc00acbdcb4c9229429fa187e00
+      internalID: -908736204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_01
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 348
+        width: 304
+        height: 238
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deccd6f65e71a8a498cd9e9ed628d374
+      internalID: 1960962270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 344
+        width: 320
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3a55aee76de99d4886a639c38968378
+      internalID: 734296550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_03
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 340
+        width: 320
+        height: 263
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 371c927729b98884ebb1b973cb63d831
+      internalID: 1308057467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_04
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 341
+        width: 309
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04707ba24fc577b44aff76111aff4c5a
+      internalID: 744104737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pond_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 30
+        width: 320
+        height: 301
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81ea18f267c9ff340a6e0e64712f11c4
+      internalID: 2054123790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 21
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec194e1f5c5996c4a9313dbf06781603
+      internalID: -61684370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicMushroom_01
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 39
+        width: 320
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e92974666392c2649aed8a4df8a5f18d
+      internalID: -163175407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_01
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 22
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f33505a4e68b288498fe2e71fbf5cc24
+      internalID: -1331965745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9e570a9d27830034c9ca6473ec4ab012
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crystal_01: 1960962270
+      Crystal_02: 734296550
+      Crystal_03: 1308057467
+      Crystal_04: 744104737
+      MagicMushroom_01: -163175407
+      MagicPropsAtlas_0: 6102352470254303823
+      MagicPropsAtlas_1: 3862192921322273608
+      MagicPropsAtlas_10: 2354738705869140521
+      MagicPropsAtlas_11: -5333372359410099366
+      MagicPropsAtlas_2: -2754008051762638828
+      MagicPropsAtlas_3: 9027999411667380543
+      MagicPropsAtlas_4: 5407661407859389478
+      MagicPropsAtlas_5: -5199408688428105306
+      MagicPropsAtlas_6: 4061793113771503719
+      MagicPropsAtlas_7: -3532553524623061144
+      MagicPropsAtlas_8: 7194789311020898122
+      MagicPropsAtlas_9: -1289216255536747431
+      Pond_01: 2054123790
+      RuinArch_01: -1244611340
+      RuinArch_02: 1543978242
+      RuinArch_03: 2119298584
+      RuinedColumns: -908736204
+      RunePillar_01: -215038807
+      RuneStone_01: -1373928906
+      RuneStone_02: -1702544074
+      RuneStone_03: -493013375
+      StoneWell_01: -1331965745
+      Waterfall_01: -61684370
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

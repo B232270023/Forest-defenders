@@ -1,0 +1,466 @@
+fileFormatVersion: 2
+guid: 2f25f114be8440848afb297471a37c91
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7518157002763196316
+    second: Flowers_Cyan_Small_Breeze_0
+  - first:
+      213: -5670799836730840554
+    second: Flowers_Cyan_Small_Breeze_1
+  - first:
+      213: 4476058367446245151
+    second: Flowers_Cyan_Small_Breeze_2
+  - first:
+      213: 6299917534321389707
+    second: Flowers_Cyan_Small_Breeze_3
+  - first:
+      213: 1002821115459395590
+    second: Flowers_Cyan_Small_Breeze_4
+  - first:
+      213: -7520705044465094594
+    second: Flowers_Cyan_Small_Breeze_5
+  - first:
+      213: -8299000562882698821
+    second: Flowers_Cyan_Small_Breeze_6
+  - first:
+      213: 474432139622797558
+    second: Flowers_Cyan_Small_Breeze_7
+  - first:
+      213: 2062933935683185383
+    second: Flowers_Cyan_Small_Breeze_8
+  - first:
+      213: 8663931992366481282
+    second: Flowers_Cyan_Small_Breeze_9
+  - first:
+      213: -2808552618555194234
+    second: Flowers_Cyan_Small_Breeze_10
+  - first:
+      213: 298556135991351076
+    second: Flowers_Cyan_Small_Breeze_11
+  - first:
+      213: 8328742432285244455
+    second: Flowers_Cyan_Small_Breeze_12
+  - first:
+      213: -5546577062871203802
+    second: Flowers_Cyan_Small_Breeze_13
+  - first:
+      213: 9025320728907122288
+    second: Flowers_Cyan_Small_Breeze_14
+  - first:
+      213: 8282386753467975403
+    second: Flowers_Cyan_Small_Breeze_15
+  - first:
+      213: -1309032440807207975
+    second: Flowers_Cyan_Small_Breeze_16
+  - first:
+      213: -8461682495086520288
+    second: Flowers_Cyan_Small_Breeze_17
+  - first:
+      213: 4196753587121852031
+    second: Flowers_Cyan_Small_Breeze_18
+  - first:
+      213: -4409408533974266106
+    second: Flowers_Cyan_Small_Breeze_19
+  - first:
+      213: -7213802696747447801
+    second: Flowers_Cyan_Small_Breeze_20
+  - first:
+      213: -7798503407700036967
+    second: Flowers_Cyan_Small_Breeze_21
+  - first:
+      213: -3859882354488502095
+    second: Flowers_Cyan_Small_Breeze_22
+  - first:
+      213: -6032655547249220955
+    second: Flowers_Cyan_Small_Breeze_23
+  - first:
+      213: 2913902229161618387
+    second: Flowers_Cyan_Small_Breeze_24
+  - first:
+      213: 6221409197118692718
+    second: Flowers_Cyan_Small_Breeze_25
+  - first:
+      213: 500780546371010216
+    second: Flowers_Cyan_Small_Breeze_26
+  - first:
+      213: 1724785726123559546
+    second: Flowers_Cyan_Small_Breeze_27
+  - first:
+      213: -4872475885660215261
+    second: Flowers_Cyan_Small_Breeze_28
+  - first:
+      213: -8851043571035062431
+    second: Flowers_Cyan_Small_Breeze_29
+  - first:
+      213: -6035993543990805102
+    second: Flowers_Cyan_Small_Breeze_30
+  - first:
+      213: -3961122999665085829
+    second: Flowers_Cyan_Small_Breeze_31
+  - first:
+      213: -7232058767603351174
+    second: Flowers_Cyan_Small_Ambient_00
+  - first:
+      213: 2217447661314408480
+    second: Flowers_Cyan_Small_Ambient_01
+  - first:
+      213: -1730271384015236231
+    second: Flowers_Cyan_Small_Ambient_02
+  - first:
+      213: 8963073923452109498
+    second: Flowers_Cyan_Small_Ambient_03
+  - first:
+      213: 125445400546837275
+    second: Flowers_Cyan_Small_Ambient_04
+  - first:
+      213: 4002469413787550543
+    second: Flowers_Cyan_Small_Ambient_05
+  - first:
+      213: -6198505918424688128
+    second: Flowers_Cyan_Small_Ambient_06
+  - first:
+      213: 7425679216481682642
+    second: Flowers_Cyan_Small_Ambient_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 160
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flowers_Cyan_Small_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71c0423ed092ab90800000000000000
+      internalID: -7232058767603351174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Cyan_Small_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0208aa046e4f5ce10800000000000000
+      internalID: 2217447661314408480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Cyan_Small_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9739fb6f757dcf7e0800000000000000
+      internalID: -1730271384015236231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Cyan_Small_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab20ee6be3c336c70800000000000000
+      internalID: 8963073923452109498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Cyan_Small_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b130d4a5debadb100800000000000000
+      internalID: 125445400546837275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Cyan_Small_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f434c21d9b0ab8730800000000000000
+      internalID: 4002469413787550543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Cyan_Small_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ad32255bb7af9a0800000000000000
+      internalID: -6198505918424688128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Cyan_Small_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4446a87ef4d0760800000000000000
+      internalID: 7425679216481682642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Flowers_Cyan_Small_Ambient_00: -7232058767603351174
+      Flowers_Cyan_Small_Ambient_01: 2217447661314408480
+      Flowers_Cyan_Small_Ambient_02: -1730271384015236231
+      Flowers_Cyan_Small_Ambient_03: 8963073923452109498
+      Flowers_Cyan_Small_Ambient_04: 125445400546837275
+      Flowers_Cyan_Small_Ambient_05: 4002469413787550543
+      Flowers_Cyan_Small_Ambient_06: -6198505918424688128
+      Flowers_Cyan_Small_Ambient_07: 7425679216481682642
+      Flowers_Cyan_Small_Breeze_0: 7518157002763196316
+      Flowers_Cyan_Small_Breeze_1: -5670799836730840554
+      Flowers_Cyan_Small_Breeze_10: -2808552618555194234
+      Flowers_Cyan_Small_Breeze_11: 298556135991351076
+      Flowers_Cyan_Small_Breeze_12: 8328742432285244455
+      Flowers_Cyan_Small_Breeze_13: -5546577062871203802
+      Flowers_Cyan_Small_Breeze_14: 9025320728907122288
+      Flowers_Cyan_Small_Breeze_15: 8282386753467975403
+      Flowers_Cyan_Small_Breeze_16: -1309032440807207975
+      Flowers_Cyan_Small_Breeze_17: -8461682495086520288
+      Flowers_Cyan_Small_Breeze_18: 4196753587121852031
+      Flowers_Cyan_Small_Breeze_19: -4409408533974266106
+      Flowers_Cyan_Small_Breeze_2: 4476058367446245151
+      Flowers_Cyan_Small_Breeze_20: -7213802696747447801
+      Flowers_Cyan_Small_Breeze_21: -7798503407700036967
+      Flowers_Cyan_Small_Breeze_22: -3859882354488502095
+      Flowers_Cyan_Small_Breeze_23: -6032655547249220955
+      Flowers_Cyan_Small_Breeze_24: 2913902229161618387
+      Flowers_Cyan_Small_Breeze_25: 6221409197118692718
+      Flowers_Cyan_Small_Breeze_26: 500780546371010216
+      Flowers_Cyan_Small_Breeze_27: 1724785726123559546
+      Flowers_Cyan_Small_Breeze_28: -4872475885660215261
+      Flowers_Cyan_Small_Breeze_29: -8851043571035062431
+      Flowers_Cyan_Small_Breeze_3: 6299917534321389707
+      Flowers_Cyan_Small_Breeze_30: -6035993543990805102
+      Flowers_Cyan_Small_Breeze_31: -3961122999665085829
+      Flowers_Cyan_Small_Breeze_4: 1002821115459395590
+      Flowers_Cyan_Small_Breeze_5: -7520705044465094594
+      Flowers_Cyan_Small_Breeze_6: -8299000562882698821
+      Flowers_Cyan_Small_Breeze_7: 474432139622797558
+      Flowers_Cyan_Small_Breeze_8: 2062933935683185383
+      Flowers_Cyan_Small_Breeze_9: 8663931992366481282
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,634 @@
+fileFormatVersion: 2
+guid: 3aa163c071c441c4da9a86391006811c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6366664477772931716
+    second: Waterfall_01_Flow_0
+  - first:
+      213: -811480168953615157
+    second: Waterfall_01_Flow_1
+  - first:
+      213: 2458773118756424763
+    second: Waterfall_01_Flow_2
+  - first:
+      213: -2132775671853997951
+    second: Waterfall_01_Flow_3
+  - first:
+      213: 8872041384963412041
+    second: Waterfall_01_Flow_4
+  - first:
+      213: -4721710773366471685
+    second: Waterfall_01_Flow_5
+  - first:
+      213: 7543495528636403423
+    second: Waterfall_01_Flow_6
+  - first:
+      213: 3074052369158012595
+    second: Waterfall_01_Flow_7
+  - first:
+      213: -4614550088797636789
+    second: Waterfall_01_Flow_8
+  - first:
+      213: -5357615938959179947
+    second: Waterfall_01_Flow_9
+  - first:
+      213: 7846238955419122624
+    second: Waterfall_01_Flow_10
+  - first:
+      213: 7766525681063026240
+    second: Waterfall_01_Flow_11
+  - first:
+      213: 3362587716995261721
+    second: Waterfall_01_Flow_12
+  - first:
+      213: 3582758058360179039
+    second: Waterfall_01_Flow_13
+  - first:
+      213: -3760996252809488439
+    second: Waterfall_01_Flow_14
+  - first:
+      213: 703838661507954194
+    second: Waterfall_01_Flow_15
+  - first:
+      213: 3969336242006913335
+    second: Waterfall_01_Flow_16
+  - first:
+      213: 5899197483765465812
+    second: Waterfall_01_Flow_17
+  - first:
+      213: -6686939246880418600
+    second: Waterfall_01_Flow_18
+  - first:
+      213: -2658569038511524042
+    second: Waterfall_01_Flow_19
+  - first:
+      213: 2708440481108745014
+    second: Waterfall_01_Flow_20
+  - first:
+      213: 7595171103099201065
+    second: Waterfall_01_Flow_21
+  - first:
+      213: 6550559084914641861
+    second: Waterfall_01_Flow_22
+  - first:
+      213: 429791150720972217
+    second: Waterfall_01_Flow_23
+  - first:
+      213: -7920849799494553314
+    second: Waterfall_01_Flow_24
+  - first:
+      213: -7082527143889322720
+    second: Waterfall_01_Flow_25
+  - first:
+      213: -4727693663507276369
+    second: Waterfall_01_Flow_26
+  - first:
+      213: -4905444058002352916
+    second: Waterfall_01_Flow_27
+  - first:
+      213: 8152398853326892868
+    second: Waterfall_01_Flow_28
+  - first:
+      213: 4228752780283798349
+    second: Waterfall_01_Flow_29
+  - first:
+      213: -2889231838281380605
+    second: Waterfall_01_Flow_30
+  - first:
+      213: 899428438116336989
+    second: Waterfall_01_Flow_31
+  - first:
+      213: -8946266961074278657
+    second: Waterfall_01_Flow_32
+  - first:
+      213: 3530731318994034057
+    second: Waterfall_01_Flow_33
+  - first:
+      213: 4712252912966839636
+    second: Waterfall_01_Flow_34
+  - first:
+      213: 5198664345187729509
+    second: Waterfall_01_Flow_35
+  - first:
+      213: -83540692343729010
+    second: Waterfall_01_Flow_36
+  - first:
+      213: 8085341954210359
+    second: Waterfall_01_Flow_37
+  - first:
+      213: 4986692997263214295
+    second: Waterfall_01_Flow_38
+  - first:
+      213: -7774351787304539871
+    second: Waterfall_01_Flow_39
+  - first:
+      213: -5824076562762248025
+    second: Waterfall_01_Flow_40
+  - first:
+      213: 3934835286298171218
+    second: Waterfall_01_Flow_41
+  - first:
+      213: -8225100284817470593
+    second: Waterfall_01_Flow_42
+  - first:
+      213: 3467827139711469883
+    second: Waterfall_01_Flow_43
+  - first:
+      213: -7864216589698108140
+    second: Waterfall_01_Flow_44
+  - first:
+      213: 7865993136848388885
+    second: Waterfall_01_Flow_45
+  - first:
+      213: 6539677463829210914
+    second: Waterfall_01_Flow_46
+  - first:
+      213: 5032914097597186101
+    second: Waterfall_01_Flow_47
+  - first:
+      213: 6893083439899925990
+    second: Waterfall_01_Ambient_00
+  - first:
+      213: 2855699656774496224
+    second: Waterfall_01_Ambient_01
+  - first:
+      213: -7787150500652676320
+    second: Waterfall_01_Ambient_02
+  - first:
+      213: -8298131099257252422
+    second: Waterfall_01_Ambient_03
+  - first:
+      213: -6351176089750570213
+    second: Waterfall_01_Ambient_04
+  - first:
+      213: -262375650574399018
+    second: Waterfall_01_Ambient_05
+  - first:
+      213: 7173192392604512988
+    second: Waterfall_01_Ambient_06
+  - first:
+      213: 4032596422906257202
+    second: Waterfall_01_Ambient_07
+  - first:
+      213: 3460063905415003997
+    second: Waterfall_01_Ambient_08
+  - first:
+      213: 2906664433829683807
+    second: Waterfall_01_Ambient_09
+  - first:
+      213: -2194665332305916314
+    second: Waterfall_01_Ambient_10
+  - first:
+      213: -4687392734618456114
+    second: Waterfall_01_Ambient_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eddc521ed629af50800000000000000
+      internalID: 6893083439899925990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 2
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efaf3b25bb71a720800000000000000
+      internalID: 2855699656774496224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 2
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b8714b0eb7ee390800000000000000
+      internalID: -7787150500652676320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 2
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab556290bbd17dc80800000000000000
+      internalID: -8298131099257252422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 159
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b76701ff61cd7a0800000000000000
+      internalID: -6351176089750570213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 159
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d90dc56cbadb5cf0800000000000000
+      internalID: -262375650574399018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 159
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2f9b2d97c4c8360800000000000000
+      internalID: 7173192392604512988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 159
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f96ddb419a6f730800000000000000
+      internalID: 4032596422906257202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 316
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f796e2acd940030800000000000000
+      internalID: 3460063905415003997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_09
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 316
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f522ea307eb865820800000000000000
+      internalID: 2906664433829683807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_10
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 316
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e8a03128bfa81e0800000000000000
+      internalID: -2194665332305916314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Waterfall_01_Ambient_11
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 316
+        width: 175
+        height: 153
+      alignment: 9
+      pivot: {x: 0.49857143, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfe15a842903feb0800000000000000
+      internalID: -4687392734618456114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Waterfall_01_Ambient_00: 6893083439899925990
+      Waterfall_01_Ambient_01: 2855699656774496224
+      Waterfall_01_Ambient_02: -7787150500652676320
+      Waterfall_01_Ambient_03: -8298131099257252422
+      Waterfall_01_Ambient_04: -6351176089750570213
+      Waterfall_01_Ambient_05: -262375650574399018
+      Waterfall_01_Ambient_06: 7173192392604512988
+      Waterfall_01_Ambient_07: 4032596422906257202
+      Waterfall_01_Ambient_08: 3460063905415003997
+      Waterfall_01_Ambient_09: 2906664433829683807
+      Waterfall_01_Ambient_10: -2194665332305916314
+      Waterfall_01_Ambient_11: -4687392734618456114
+      Waterfall_01_Flow_0: 6366664477772931716
+      Waterfall_01_Flow_1: -811480168953615157
+      Waterfall_01_Flow_10: 7846238955419122624
+      Waterfall_01_Flow_11: 7766525681063026240
+      Waterfall_01_Flow_12: 3362587716995261721
+      Waterfall_01_Flow_13: 3582758058360179039
+      Waterfall_01_Flow_14: -3760996252809488439
+      Waterfall_01_Flow_15: 703838661507954194
+      Waterfall_01_Flow_16: 3969336242006913335
+      Waterfall_01_Flow_17: 5899197483765465812
+      Waterfall_01_Flow_18: -6686939246880418600
+      Waterfall_01_Flow_19: -2658569038511524042
+      Waterfall_01_Flow_2: 2458773118756424763
+      Waterfall_01_Flow_20: 2708440481108745014
+      Waterfall_01_Flow_21: 7595171103099201065
+      Waterfall_01_Flow_22: 6550559084914641861
+      Waterfall_01_Flow_23: 429791150720972217
+      Waterfall_01_Flow_24: -7920849799494553314
+      Waterfall_01_Flow_25: -7082527143889322720
+      Waterfall_01_Flow_26: -4727693663507276369
+      Waterfall_01_Flow_27: -4905444058002352916
+      Waterfall_01_Flow_28: 8152398853326892868
+      Waterfall_01_Flow_29: 4228752780283798349
+      Waterfall_01_Flow_3: -2132775671853997951
+      Waterfall_01_Flow_30: -2889231838281380605
+      Waterfall_01_Flow_31: 899428438116336989
+      Waterfall_01_Flow_32: -8946266961074278657
+      Waterfall_01_Flow_33: 3530731318994034057
+      Waterfall_01_Flow_34: 4712252912966839636
+      Waterfall_01_Flow_35: 5198664345187729509
+      Waterfall_01_Flow_36: -83540692343729010
+      Waterfall_01_Flow_37: 8085341954210359
+      Waterfall_01_Flow_38: 4986692997263214295
+      Waterfall_01_Flow_39: -7774351787304539871
+      Waterfall_01_Flow_4: 8872041384963412041
+      Waterfall_01_Flow_40: -5824076562762248025
+      Waterfall_01_Flow_41: 3934835286298171218
+      Waterfall_01_Flow_42: -8225100284817470593
+      Waterfall_01_Flow_43: 3467827139711469883
+      Waterfall_01_Flow_44: -7864216589698108140
+      Waterfall_01_Flow_45: 7865993136848388885
+      Waterfall_01_Flow_46: 6539677463829210914
+      Waterfall_01_Flow_47: 5032914097597186101
+      Waterfall_01_Flow_5: -4721710773366471685
+      Waterfall_01_Flow_6: 7543495528636403423
+      Waterfall_01_Flow_7: 3074052369158012595
+      Waterfall_01_Flow_8: -4614550088797636789
+      Waterfall_01_Flow_9: -5357615938959179947
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

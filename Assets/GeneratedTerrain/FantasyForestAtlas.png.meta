@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: be4853c64b30d174d9c0c2ce87dfc1d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3569824502852196988
+    second: FantasyForestAtlas_0
+  - first:
+      213: 7235976510258034046
+    second: FantasyForestAtlas_1
+  - first:
+      213: -303392552085737614
+    second: FantasyForestAtlas_2
+  - first:
+      213: -6553619370789677016
+    second: FantasyForestAtlas_3
+  - first:
+      213: 5784266677531998570
+    second: FantasyForestAtlas_4
+  - first:
+      213: 2618755975587218902
+    second: FantasyForestAtlas_5
+  - first:
+      213: -8789097412501278872
+    second: FantasyForestAtlas_6
+  - first:
+      213: 5432658808402737891
+    second: FantasyForestAtlas_7
+  - first:
+      213: -3886211004510065499
+    second: FantasyForestAtlas_8
+  - first:
+      213: -3190469950260482166
+    second: FantasyForestAtlas_9
+  - first:
+      213: -6595796313061029191
+    second: FantasyForestAtlas_10
+  - first:
+      213: -8826750462895425536
+    second: FantasyForestAtlas_11
+  - first:
+      213: 2560193020587693352
+    second: FantasyForestAtlas_12
+  - first:
+      213: 6748724448524703701
+    second: FantasyForestAtlas_13
+  - first:
+      213: 7211321001587143825
+    second: FantasyForestAtlas_14
+  - first:
+      213: -8739393089058165201
+    second: FantasyForestAtlas_15
+  - first:
+      213: 4696062821683271456
+    second: FantasyForestAtlas_16
+  - first:
+      213: -5164073674690566883
+    second: FantasyForestAtlas_17
+  - first:
+      213: 202077665536284303
+    second: FantasyForestAtlas_18
+  - first:
+      213: 8023966262900199308
+    second: FantasyForestAtlas_19
+  - first:
+      213: -2175656514626980809
+    second: FantasyForestAtlas_20
+  - first:
+      213: 4356119706463340444
+    second: FantasyForestAtlas_21
+  - first:
+      213: -2135266572757062968
+    second: FantasyForestAtlas_22
+  - first:
+      213: 2520742640871974860
+    second: FantasyForestAtlas_23
+  - first:
+      213: 534844561380991896
+    second: FantasyForestAtlas_24
+  - first:
+      213: -3943334289087610057
+    second: FantasyForestAtlas_25
+  - first:
+      213: -676067359878230038
+    second: FantasyForestAtlas_26
+  - first:
+      213: -5457071185104215952
+    second: FantasyForestAtlas_27
+  - first:
+      213: 721132387470429328
+    second: FantasyForestAtlas_28
+  - first:
+      213: 3703857262256948102
+    second: FantasyForestAtlas_29
+  - first:
+      213: 8014301675197613294
+    second: FantasyForestAtlas_30
+  - first:
+      213: -5155256825296591513
+    second: FantasyForestAtlas_31
+  - first:
+      213: -1622266555038564258
+    second: FantasyForestAtlas_32
+  - first:
+      213: 2097613775922472550
+    second: FantasyForestAtlas_33
+  - first:
+      213: 6780772518170409524
+    second: FantasyForestAtlas_34
+  - first:
+      213: -3090875406944217805
+    second: FantasyForestAtlas_35
+  - first:
+      213: -99476462142188593
+    second: FantasyForestAtlas_36
+  - first:
+      213: -6151348581455133215
+    second: FantasyForestAtlas_37
+  - first:
+      213: -8054112602898075844
+    second: FantasyForestAtlas_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FantasyForestAtlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 849
+        width: 332
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a9dfab8709a8130800000000000000
+      internalID: 3569824502852196988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_1
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 880
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7530095c4a5b6460800000000000000
+      internalID: 7235976510258034046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_2
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 827
+        width: 314
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f2e61d4122acbf0800000000000000
+      internalID: -303392552085737614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_3
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 821
+        width: 318
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82856f2a7eddc05a0800000000000000
+      internalID: -6553619370789677016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_4
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 820
+        width: 316
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a697c6895e7d54050800000000000000
+      internalID: 5784266677531998570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_5
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 835
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5ce4e5fa0b75420800000000000000
+      internalID: 2618755975587218902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_6
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 839
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f6e8f487ad60680800000000000000
+      internalID: -8789097412501278872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_7
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 843
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eafdbc176ea46b40800000000000000
+      internalID: 5432658808402737891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 547
+        width: 328
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aca6f17ea7611ac0800000000000000
+      internalID: -3886211004510065499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_9
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 831
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f6a2ceb7c29b3d0800000000000000
+      internalID: -3190469950260482166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_10
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 587
+        width: 316
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba8a2503360774a0800000000000000
+      internalID: -6595796313061029191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_11
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 797
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0087a1a5835118580800000000000000
+      internalID: -8826750462895425536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_12
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 583
+        width: 596
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825509cdcf1a78320800000000000000
+      internalID: 2560193020587693352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_13
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 713
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d71f41312948ad50800000000000000
+      internalID: 6748724448524703701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_14
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 573
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1947ae46e32c31460800000000000000
+      internalID: 7211321001587143825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 571
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e2f2ee94077b680800000000000000
+      internalID: -8739393089058165201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_16
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 571
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02799596144cb2140800000000000000
+      internalID: 4696062821683271456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_17
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 577
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d156f127a568558b0800000000000000
+      internalID: -5164073674690566883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_18
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 279
+        width: 330
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86945fe09cedc200800000000000000
+      internalID: 202077665536284303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_19
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 275
+        width: 304
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f82e5adcada5f60800000000000000
+      internalID: 8023966262900199308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_20
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 573
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734f4645de38ec1e0800000000000000
+      internalID: -2175656514626980809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_21
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 553
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9783d61bcb047c30800000000000000
+      internalID: 4356119706463340444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_22
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 281
+        width: 314
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caac0e7d520e52e0800000000000000
+      internalID: -2135266572757062968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_23
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 562
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7aa5f831a7bf220800000000000000
+      internalID: 2520742640871974860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 275
+        width: 322
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893e92b7b462c6700800000000000000
+      internalID: 534844561380991896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_25
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 521
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733c0545b567649c0800000000000000
+      internalID: -3943334289087610057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_26
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 362
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefc83271502e96f0800000000000000
+      internalID: -676067359878230038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_27
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 277
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070e7d18ba69444b0800000000000000
+      internalID: -5457071185104215952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 324
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c443fe51af10a00800000000000000
+      internalID: 721132387470429328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_29
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 200
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683839f5e8eb66330800000000000000
+      internalID: 3703857262256948102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_30
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 0
+        width: 318
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4c8f879e4883f60800000000000000
+      internalID: 8014301675197613294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_31
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 15
+        width: 318
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765e94a2b39d478b0800000000000000
+      internalID: -5155256825296591513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_32
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 0
+        width: 306
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e500eefc92d8c79e0800000000000000
+      internalID: -1622266555038564258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_33
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 186
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66623d59d983c1d10800000000000000
+      internalID: 2097613775922472550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_34
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 168
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a3740eda42a1e50800000000000000
+      internalID: 6780772518170409524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_35
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 39
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335591c81310b15d0800000000000000
+      internalID: -3090875406944217805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_36
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 17
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3908a4fa69e9ef0800000000000000
+      internalID: -99476462142188593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_37
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 9
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e583c07e0502aaa0800000000000000
+      internalID: -6151348581455133215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FantasyForestAtlas_38
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 0
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f634b924b0a3090800000000000000
+      internalID: -8054112602898075844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FantasyForestAtlas_0: 3569824502852196988
+      FantasyForestAtlas_1: 7235976510258034046
+      FantasyForestAtlas_10: -6595796313061029191
+      FantasyForestAtlas_11: -8826750462895425536
+      FantasyForestAtlas_12: 2560193020587693352
+      FantasyForestAtlas_13: 6748724448524703701
+      FantasyForestAtlas_14: 7211321001587143825
+      FantasyForestAtlas_15: -8739393089058165201
+      FantasyForestAtlas_16: 4696062821683271456
+      FantasyForestAtlas_17: -5164073674690566883
+      FantasyForestAtlas_18: 202077665536284303
+      FantasyForestAtlas_19: 8023966262900199308
+      FantasyForestAtlas_2: -303392552085737614
+      FantasyForestAtlas_20: -2175656514626980809
+      FantasyForestAtlas_21: 4356119706463340444
+      FantasyForestAtlas_22: -2135266572757062968
+      FantasyForestAtlas_23: 2520742640871974860
+      FantasyForestAtlas_24: 534844561380991896
+      FantasyForestAtlas_25: -3943334289087610057
+      FantasyForestAtlas_26: -676067359878230038
+      FantasyForestAtlas_27: -5457071185104215952
+      FantasyForestAtlas_28: 721132387470429328
+      FantasyForestAtlas_29: 3703857262256948102
+      FantasyForestAtlas_3: -6553619370789677016
+      FantasyForestAtlas_30: 8014301675197613294
+      FantasyForestAtlas_31: -5155256825296591513
+      FantasyForestAtlas_32: -1622266555038564258
+      FantasyForestAtlas_33: 2097613775922472550
+      FantasyForestAtlas_34: 6780772518170409524
+      FantasyForestAtlas_35: -3090875406944217805
+      FantasyForestAtlas_36: -99476462142188593
+      FantasyForestAtlas_37: -6151348581455133215
+      FantasyForestAtlas_38: -8054112602898075844
+      FantasyForestAtlas_4: 5784266677531998570
+      FantasyForestAtlas_5: 2618755975587218902
+      FantasyForestAtlas_6: -8789097412501278872
+      FantasyForestAtlas_7: 5432658808402737891
+      FantasyForestAtlas_8: -3886211004510065499
+      FantasyForestAtlas_9: -3190469950260482166
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d93d4fa6aab4754c8bd222487dd6d9b, type: 3}
+  m_Name: ArcherTowerData
+  m_EditorClassIdentifier: Assembly-CSharp::TowerData
+  towerName: Archer Tower
+  towerIcon: {fileID: -7132172409892320828, guid: 9d68557b2a9be0b46b038f86ece9a137, type: 3}
+  cost: 10
+  towerPrefab: {fileID: 3978105082387530370, guid: b21b7abdf52283b48ac3ead14fa012ac, type: 3}

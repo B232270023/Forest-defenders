@@ -1,0 +1,466 @@
+fileFormatVersion: 2
+guid: 87e56d447b67119478ec8e52c967858e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1298076103398084928
+    second: Flowers_Mixed_Small_Breeze_0
+  - first:
+      213: -7500002577934306603
+    second: Flowers_Mixed_Small_Breeze_1
+  - first:
+      213: -2239517762237522370
+    second: Flowers_Mixed_Small_Breeze_2
+  - first:
+      213: 3886835275251282956
+    second: Flowers_Mixed_Small_Breeze_3
+  - first:
+      213: -2880001937919465112
+    second: Flowers_Mixed_Small_Breeze_4
+  - first:
+      213: -1387801858857143012
+    second: Flowers_Mixed_Small_Breeze_5
+  - first:
+      213: 2314390700315563884
+    second: Flowers_Mixed_Small_Breeze_6
+  - first:
+      213: -8551332196731623189
+    second: Flowers_Mixed_Small_Breeze_7
+  - first:
+      213: 5786360064501048606
+    second: Flowers_Mixed_Small_Breeze_8
+  - first:
+      213: 2447401312067833125
+    second: Flowers_Mixed_Small_Breeze_9
+  - first:
+      213: -1100078377666483075
+    second: Flowers_Mixed_Small_Breeze_10
+  - first:
+      213: 176331897693546806
+    second: Flowers_Mixed_Small_Breeze_11
+  - first:
+      213: 8670889912936751369
+    second: Flowers_Mixed_Small_Breeze_12
+  - first:
+      213: -5822188565503086710
+    second: Flowers_Mixed_Small_Breeze_13
+  - first:
+      213: -1166862736066293819
+    second: Flowers_Mixed_Small_Breeze_14
+  - first:
+      213: -6464714234862501471
+    second: Flowers_Mixed_Small_Breeze_15
+  - first:
+      213: -586952005836878091
+    second: Flowers_Mixed_Small_Breeze_16
+  - first:
+      213: -5256510801102165797
+    second: Flowers_Mixed_Small_Breeze_17
+  - first:
+      213: -6824766771436436532
+    second: Flowers_Mixed_Small_Breeze_18
+  - first:
+      213: 6208436301665468886
+    second: Flowers_Mixed_Small_Breeze_19
+  - first:
+      213: 1100015107898792518
+    second: Flowers_Mixed_Small_Breeze_20
+  - first:
+      213: -2757213286637124550
+    second: Flowers_Mixed_Small_Breeze_21
+  - first:
+      213: -6831624126255286184
+    second: Flowers_Mixed_Small_Breeze_22
+  - first:
+      213: 7750353928925246569
+    second: Flowers_Mixed_Small_Breeze_23
+  - first:
+      213: -7302143908008175084
+    second: Flowers_Mixed_Small_Breeze_24
+  - first:
+      213: -7653687297720119639
+    second: Flowers_Mixed_Small_Breeze_25
+  - first:
+      213: 7180648469127919735
+    second: Flowers_Mixed_Small_Breeze_26
+  - first:
+      213: -6190008099251237899
+    second: Flowers_Mixed_Small_Breeze_27
+  - first:
+      213: 848740998206705840
+    second: Flowers_Mixed_Small_Breeze_28
+  - first:
+      213: 7005418053142118443
+    second: Flowers_Mixed_Small_Breeze_29
+  - first:
+      213: -1148958458480093984
+    second: Flowers_Mixed_Small_Breeze_30
+  - first:
+      213: 709818157380771173
+    second: Flowers_Mixed_Small_Breeze_31
+  - first:
+      213: -2827245078448918137
+    second: Flowers_Mixed_Small_Ambient_00
+  - first:
+      213: 4010866297203315614
+    second: Flowers_Mixed_Small_Ambient_01
+  - first:
+      213: -5661279061742676576
+    second: Flowers_Mixed_Small_Ambient_02
+  - first:
+      213: 985746668130920886
+    second: Flowers_Mixed_Small_Ambient_03
+  - first:
+      213: 7170473570451527292
+    second: Flowers_Mixed_Small_Ambient_04
+  - first:
+      213: -6238046282086863710
+    second: Flowers_Mixed_Small_Ambient_05
+  - first:
+      213: -5065701272583246154
+    second: Flowers_Mixed_Small_Ambient_06
+  - first:
+      213: -3015213597999454055
+    second: Flowers_Mixed_Small_Ambient_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 160
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flowers_Mixed_Small_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781b41e949b93c8d0800000000000000
+      internalID: -2827245078448918137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Mixed_Small_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93d36695a579a730800000000000000
+      internalID: 4010866297203315614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Mixed_Small_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5987620b81f61b0800000000000000
+      internalID: -5661279061742676576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Mixed_Small_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9e7783f531ead00800000000000000
+      internalID: 985746668130920886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Mixed_Small_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c761716b8b3a28360800000000000000
+      internalID: 7170473570451527292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Mixed_Small_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac24cff4f10e69a0800000000000000
+      internalID: -6238046282086863710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Mixed_Small_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6be6e65288303b9b0800000000000000
+      internalID: -5065701272583246154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Mixed_Small_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998a059353fc726d0800000000000000
+      internalID: -3015213597999454055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Flowers_Mixed_Small_Ambient_00: -2827245078448918137
+      Flowers_Mixed_Small_Ambient_01: 4010866297203315614
+      Flowers_Mixed_Small_Ambient_02: -5661279061742676576
+      Flowers_Mixed_Small_Ambient_03: 985746668130920886
+      Flowers_Mixed_Small_Ambient_04: 7170473570451527292
+      Flowers_Mixed_Small_Ambient_05: -6238046282086863710
+      Flowers_Mixed_Small_Ambient_06: -5065701272583246154
+      Flowers_Mixed_Small_Ambient_07: -3015213597999454055
+      Flowers_Mixed_Small_Breeze_0: -1298076103398084928
+      Flowers_Mixed_Small_Breeze_1: -7500002577934306603
+      Flowers_Mixed_Small_Breeze_10: -1100078377666483075
+      Flowers_Mixed_Small_Breeze_11: 176331897693546806
+      Flowers_Mixed_Small_Breeze_12: 8670889912936751369
+      Flowers_Mixed_Small_Breeze_13: -5822188565503086710
+      Flowers_Mixed_Small_Breeze_14: -1166862736066293819
+      Flowers_Mixed_Small_Breeze_15: -6464714234862501471
+      Flowers_Mixed_Small_Breeze_16: -586952005836878091
+      Flowers_Mixed_Small_Breeze_17: -5256510801102165797
+      Flowers_Mixed_Small_Breeze_18: -6824766771436436532
+      Flowers_Mixed_Small_Breeze_19: 6208436301665468886
+      Flowers_Mixed_Small_Breeze_2: -2239517762237522370
+      Flowers_Mixed_Small_Breeze_20: 1100015107898792518
+      Flowers_Mixed_Small_Breeze_21: -2757213286637124550
+      Flowers_Mixed_Small_Breeze_22: -6831624126255286184
+      Flowers_Mixed_Small_Breeze_23: 7750353928925246569
+      Flowers_Mixed_Small_Breeze_24: -7302143908008175084
+      Flowers_Mixed_Small_Breeze_25: -7653687297720119639
+      Flowers_Mixed_Small_Breeze_26: 7180648469127919735
+      Flowers_Mixed_Small_Breeze_27: -6190008099251237899
+      Flowers_Mixed_Small_Breeze_28: 848740998206705840
+      Flowers_Mixed_Small_Breeze_29: 7005418053142118443
+      Flowers_Mixed_Small_Breeze_3: 3886835275251282956
+      Flowers_Mixed_Small_Breeze_30: -1148958458480093984
+      Flowers_Mixed_Small_Breeze_31: 709818157380771173
+      Flowers_Mixed_Small_Breeze_4: -2880001937919465112
+      Flowers_Mixed_Small_Breeze_5: -1387801858857143012
+      Flowers_Mixed_Small_Breeze_6: 2314390700315563884
+      Flowers_Mixed_Small_Breeze_7: -8551332196731623189
+      Flowers_Mixed_Small_Breeze_8: 5786360064501048606
+      Flowers_Mixed_Small_Breeze_9: 2447401312067833125
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

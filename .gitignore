@@ -1,0 +1,22 @@
+# Unity regenerates these directories.
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]serSettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Local builds and installer outputs.
+[Bb]uild/
+[Bb]uilds/
+FOREST_DEFENDERS.v*/
+[Ii]nstallers/
+
+# Local editor files.
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx

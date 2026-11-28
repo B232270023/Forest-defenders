@@ -1,0 +1,538 @@
+fileFormatVersion: 2
+guid: 85f5b34f75d3230438c8bd6ce97bd454
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8209098037382407487
+    second: RuneStone_03_BluePulse_0
+  - first:
+      213: 5733546251766281912
+    second: RuneStone_03_BluePulse_1
+  - first:
+      213: -6355078889395402600
+    second: RuneStone_03_BluePulse_2
+  - first:
+      213: -5930143896384772482
+    second: RuneStone_03_BluePulse_3
+  - first:
+      213: -3779719783930551603
+    second: RuneStone_03_BluePulse_4
+  - first:
+      213: 5594086060939066159
+    second: RuneStone_03_BluePulse_5
+  - first:
+      213: 8588332202903513241
+    second: RuneStone_03_BluePulse_6
+  - first:
+      213: 1922149155316363454
+    second: RuneStone_03_BluePulse_7
+  - first:
+      213: -8096191399505723211
+    second: RuneStone_03_BluePulse_8
+  - first:
+      213: -8038592950105102898
+    second: RuneStone_03_BluePulse_9
+  - first:
+      213: -1832014229400863794
+    second: RuneStone_03_BluePulse_10
+  - first:
+      213: -2830660677890862903
+    second: RuneStone_03_BluePulse_11
+  - first:
+      213: -2386196986887543237
+    second: RuneStone_03_BluePulse_12
+  - first:
+      213: 639737329515413399
+    second: RuneStone_03_BluePulse_13
+  - first:
+      213: 7455587536287629967
+    second: RuneStone_03_BluePulse_14
+  - first:
+      213: 1085900417282874363
+    second: RuneStone_03_BluePulse_15
+  - first:
+      213: 3725392579997664719
+    second: RuneStone_03_BluePulse_16
+  - first:
+      213: -6271499513765141460
+    second: RuneStone_03_BluePulse_17
+  - first:
+      213: 5025845245426253044
+    second: RuneStone_03_BluePulse_18
+  - first:
+      213: -2060482295725279420
+    second: RuneStone_03_BluePulse_19
+  - first:
+      213: -7612414364074521650
+    second: RuneStone_03_BluePulse_20
+  - first:
+      213: 4406988186838744068
+    second: RuneStone_03_BluePulse_21
+  - first:
+      213: -2176151795367913037
+    second: RuneStone_03_BluePulse_22
+  - first:
+      213: 5409082430783915498
+    second: RuneStone_03_BluePulse_23
+  - first:
+      213: -5350715895227077600
+    second: RuneStone_03_Pulse_00
+  - first:
+      213: 6151029978871514696
+    second: RuneStone_03_Pulse_01
+  - first:
+      213: 530556228024771839
+    second: RuneStone_03_Pulse_02
+  - first:
+      213: 8354003738346165832
+    second: RuneStone_03_Pulse_03
+  - first:
+      213: -6523398561973724481
+    second: RuneStone_03_Pulse_04
+  - first:
+      213: 8799771153985114442
+    second: RuneStone_03_Pulse_05
+  - first:
+      213: 495396890090845569
+    second: RuneStone_03_Pulse_06
+  - first:
+      213: -8357342427679681345
+    second: RuneStone_03_Pulse_07
+  - first:
+      213: 6486442793347100017
+    second: RuneStone_03_Pulse_08
+  - first:
+      213: 8209328505825155496
+    second: RuneStone_03_Pulse_09
+  - first:
+      213: -637792799832818242
+    second: RuneStone_03_Pulse_10
+  - first:
+      213: 5547486067365579762
+    second: RuneStone_03_Pulse_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 319.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_00
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c24fa1e307eb5b0800000000000000
+      internalID: -5350715895227077600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_01
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 2
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8464a6d1d29dc5550800000000000000
+      internalID: 6151029978871514696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_02
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 2
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4a9c0141aec5700800000000000000
+      internalID: 530556228024771839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_03
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 2
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846986c73226fe370800000000000000
+      internalID: 8354003738346165832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 254
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba1341029b3875a0800000000000000
+      internalID: -6523398561973724481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_05
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 254
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41130acd311f1a70800000000000000
+      internalID: 8799771153985114442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_06
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 254
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185b2b8c8d000e600800000000000000
+      internalID: 495396890090845569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_07
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 254
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb41ad35751c40c80800000000000000
+      internalID: -8357342427679681345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_08
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 506
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17da8599a59740a50800000000000000
+      internalID: 6486442793347100017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_09
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 506
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9523af7c46de170800000000000000
+      internalID: 8209328505825155496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_10
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 506
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdb9a5e3da1627f0800000000000000
+      internalID: -637792799832818242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RuneStone_03_Pulse_11
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 506
+        width: 320
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb01c9bf21acfc40800000000000000
+      internalID: 5547486067365579762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RuneStone_03_BluePulse_0: -8209098037382407487
+      RuneStone_03_BluePulse_1: 5733546251766281912
+      RuneStone_03_BluePulse_10: -1832014229400863794
+      RuneStone_03_BluePulse_11: -2830660677890862903
+      RuneStone_03_BluePulse_12: -2386196986887543237
+      RuneStone_03_BluePulse_13: 639737329515413399
+      RuneStone_03_BluePulse_14: 7455587536287629967
+      RuneStone_03_BluePulse_15: 1085900417282874363
+      RuneStone_03_BluePulse_16: 3725392579997664719
+      RuneStone_03_BluePulse_17: -6271499513765141460
+      RuneStone_03_BluePulse_18: 5025845245426253044
+      RuneStone_03_BluePulse_19: -2060482295725279420
+      RuneStone_03_BluePulse_2: -6355078889395402600
+      RuneStone_03_BluePulse_20: -7612414364074521650
+      RuneStone_03_BluePulse_21: 4406988186838744068
+      RuneStone_03_BluePulse_22: -2176151795367913037
+      RuneStone_03_BluePulse_23: 5409082430783915498
+      RuneStone_03_BluePulse_3: -5930143896384772482
+      RuneStone_03_BluePulse_4: -3779719783930551603
+      RuneStone_03_BluePulse_5: 5594086060939066159
+      RuneStone_03_BluePulse_6: 8588332202903513241
+      RuneStone_03_BluePulse_7: 1922149155316363454
+      RuneStone_03_BluePulse_8: -8096191399505723211
+      RuneStone_03_BluePulse_9: -8038592950105102898
+      RuneStone_03_Pulse_00: -5350715895227077600
+      RuneStone_03_Pulse_01: 6151029978871514696
+      RuneStone_03_Pulse_02: 530556228024771839
+      RuneStone_03_Pulse_03: 8354003738346165832
+      RuneStone_03_Pulse_04: -6523398561973724481
+      RuneStone_03_Pulse_05: 8799771153985114442
+      RuneStone_03_Pulse_06: 495396890090845569
+      RuneStone_03_Pulse_07: -8357342427679681345
+      RuneStone_03_Pulse_08: 6486442793347100017
+      RuneStone_03_Pulse_09: 8209328505825155496
+      RuneStone_03_Pulse_10: -637792799832818242
+      RuneStone_03_Pulse_11: 5547486067365579762
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: 44e54792713af4f4aab964206b33a103
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7322689010654502937
+    second: ForestStumpSprite_0
+  - first:
+      213: -1271225718918647041
+    second: ForestStumpSprite_1
+  - first:
+      213: -3581253921006683050
+    second: ForestStumpSprite_2
+  - first:
+      213: -3655678498108092455
+    second: ForestStumpSprite_3
+  - first:
+      213: -6287063956998714284
+    second: ForestStumpSprite_4
+  - first:
+      213: 7163780952213629649
+    second: ForestStumpSprite_5
+  - first:
+      213: -5402951047070785797
+    second: ForestStumpSprite_6
+  - first:
+      213: -6369292130454706670
+    second: ForestStumpSprite_7
+  - first:
+      213: -5795725222457349412
+    second: ForestStumpSprite_8
+  - first:
+      213: -3075983383117151221
+    second: ForestStumpSprite_9
+  - first:
+      213: 2205149035004232264
+    second: ForestStumpSprite_10
+  - first:
+      213: 7105809488638442744
+    second: ForestStumpSprite_11
+  - first:
+      213: 2994943871291390840
+    second: ForestStumpSprite_12
+  - first:
+      213: -3560274023871261108
+    second: ForestStumpSprite_13
+  - first:
+      213: -6260182854406220730
+    second: ForestStumpSprite_14
+  - first:
+      213: -4802955510078257428
+    second: ForestStumpSprite_15
+  - first:
+      213: -1323095964393511729
+    second: ForestStumpSprite_16
+  - first:
+      213: -5403074165535525838
+    second: ForestStumpSprite_17
+  - first:
+      213: -9177367084309165170
+    second: ForestStumpSprite_18
+  - first:
+      213: 2743604807162342432
+    second: ForestStumpSprite_19
+  - first:
+      213: -733099521329146273
+    second: ForestStumpSprite_20
+  - first:
+      213: -8843882591312330067
+    second: ForestStumpSprite_21
+  - first:
+      213: 3396973613431562181
+    second: ForestStumpSprite_22
+  - first:
+      213: 8698759585187861475
+    second: ForestStumpSprite_23
+  - first:
+      213: 3540967292486715548
+    second: ForestStumpSprite_24
+  - first:
+      213: -6129788693752044675
+    second: ForestStumpSprite_25
+  - first:
+      213: 9218405442547994091
+    second: ForestStumpSprite_26
+  - first:
+      213: -5887320186370669766
+    second: ForestStumpSprite_27
+  - first:
+      213: 269609362151131629
+    second: ForestStumpSprite_28
+  - first:
+      213: -5709118715233549395
+    second: ForestStumpSprite_29
+  - first:
+      213: 9039089342009815863
+    second: ForestStumpSprite_30
+  - first:
+      213: -1105012304910458036
+    second: ForestStumpSprite_31
+  - first:
+      213: -8662404458287176084
+    second: ForestStumpSprite_32
+  - first:
+      213: 35328597598717960
+    second: ForestStumpSprite_33
+  - first:
+      213: 5790557064876700185
+    second: ForestStumpSprite_34
+  - first:
+      213: 399627922031564474
+    second: ForestStumpSprite_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ForestStumpSprite_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1509
+        height: 1003
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef184f5425906a90800000000000000
+      internalID: -7322689010654502937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_1
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 918
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff27382a1f2bb5ee0800000000000000
+      internalID: -1271225718918647041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_2
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 855
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cfbeb7884dc4ec0800000000000000
+      internalID: -3581253921006683050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_3
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 855
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfcb3b46cb644dc0800000000000000
+      internalID: -3655678498108092455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_4
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 833
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c0ee234acdfb8a0800000000000000
+      internalID: -6287063956998714284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_5
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 831
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da276912dcda6360800000000000000
+      internalID: 7163780952213629649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_6
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 815
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe558416acd405b0800000000000000
+      internalID: -5402951047070785797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_7
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 765
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2166e85ad8abb97a0800000000000000
+      internalID: -6369292130454706670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_8
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 683
+        width: 93
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda68a30e92719fa0800000000000000
+      internalID: -5795725222457349412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_9
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 758
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b044c4a0969ef45d0800000000000000
+      internalID: -3075983383117151221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_10
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 695
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842093c2d534a9e10800000000000000
+      internalID: 2205149035004232264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_11
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 657
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcf4ebe418ec9260800000000000000
+      internalID: 7105809488638442744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_12
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 655
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b7e82459d209920800000000000000
+      internalID: 2994943871291390840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_13
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 659
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c465a1073ad579ec0800000000000000
+      internalID: -3560274023871261108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_14
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 567
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644502e9cdc5f19a0800000000000000
+      internalID: -6260182854406220730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_15
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 549
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6c7c52969785db0800000000000000
+      internalID: -4802955510078257428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_16
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 485
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4629efa3b63ade0800000000000000
+      internalID: -1323095964393511729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_17
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 487
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2343a245cac6405b0800000000000000
+      internalID: -5403074165535525838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_18
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 464
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bc366b24173a080800000000000000
+      internalID: -9177367084309165170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_19
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 211
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c27fe290e331620800000000000000
+      internalID: 2743604807162342432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_20
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 182
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56da269ed183d5f0800000000000000
+      internalID: -733099521329146273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_21
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 151
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2419dd3a7344580800000000000000
+      internalID: -8843882591312330067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_22
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 157
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf96f3e089742f20800000000000000
+      internalID: 3396973613431562181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_23
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 129
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e395a531c338b870800000000000000
+      internalID: 8698759585187861475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_24
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 119
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9882fdddfa042130800000000000000
+      internalID: 3540967292486715548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_25
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 127
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7324b8f8ad9eeaa0800000000000000
+      internalID: -6129788693752044675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_26
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 112
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedc996a8ea5eef70800000000000000
+      internalID: 9218405442547994091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_27
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 111
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a33c36c9b790c4ea0800000000000000
+      internalID: -5887320186370669766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_28
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 103
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de943235948ddb300800000000000000
+      internalID: 269609362151131629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_29
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 101
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da348f5d6c225c0b0800000000000000
+      internalID: -5709118715233549395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_30
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733b38b8ddb417d70800000000000000
+      internalID: 9039089342009815863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_31
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 95
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43606dc9253aa0f0800000000000000
+      internalID: -1105012304910458036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_32
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 67
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6668036a05f8c780800000000000000
+      internalID: -8662404458287176084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_33
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 79
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808c84e1c238d7000800000000000000
+      internalID: 35328597598717960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_34
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 79
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912ba9788f03c5050800000000000000
+      internalID: 5790557064876700185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestStumpSprite_35
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 37
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6d40f4a73cb8500800000000000000
+      internalID: 399627922031564474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ForestStumpSprite_0: -7322689010654502937
+      ForestStumpSprite_1: -1271225718918647041
+      ForestStumpSprite_10: 2205149035004232264
+      ForestStumpSprite_11: 7105809488638442744
+      ForestStumpSprite_12: 2994943871291390840
+      ForestStumpSprite_13: -3560274023871261108
+      ForestStumpSprite_14: -6260182854406220730
+      ForestStumpSprite_15: -4802955510078257428
+      ForestStumpSprite_16: -1323095964393511729
+      ForestStumpSprite_17: -5403074165535525838
+      ForestStumpSprite_18: -9177367084309165170
+      ForestStumpSprite_19: 2743604807162342432
+      ForestStumpSprite_2: -3581253921006683050
+      ForestStumpSprite_20: -733099521329146273
+      ForestStumpSprite_21: -8843882591312330067
+      ForestStumpSprite_22: 3396973613431562181
+      ForestStumpSprite_23: 8698759585187861475
+      ForestStumpSprite_24: 3540967292486715548
+      ForestStumpSprite_25: -6129788693752044675
+      ForestStumpSprite_26: 9218405442547994091
+      ForestStumpSprite_27: -5887320186370669766
+      ForestStumpSprite_28: 269609362151131629
+      ForestStumpSprite_29: -5709118715233549395
+      ForestStumpSprite_3: -3655678498108092455
+      ForestStumpSprite_30: 9039089342009815863
+      ForestStumpSprite_31: -1105012304910458036
+      ForestStumpSprite_32: -8662404458287176084
+      ForestStumpSprite_33: 35328597598717960
+      ForestStumpSprite_34: 5790557064876700185
+      ForestStumpSprite_35: 399627922031564474
+      ForestStumpSprite_4: -6287063956998714284
+      ForestStumpSprite_5: 7163780952213629649
+      ForestStumpSprite_6: -5402951047070785797
+      ForestStumpSprite_7: -6369292130454706670
+      ForestStumpSprite_8: -5795725222457349412
+      ForestStumpSprite_9: -3075983383117151221
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

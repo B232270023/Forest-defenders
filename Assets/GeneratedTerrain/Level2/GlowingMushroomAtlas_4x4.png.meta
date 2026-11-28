@@ -1,0 +1,882 @@
+fileFormatVersion: 2
+guid: 8659ca60f09850e48a956580ae658e03
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3647016541469310081
+    second: GlowingMushroomAtlas_4x4_0
+  - first:
+      213: 7172382230630107150
+    second: GlowingMushroomAtlas_4x4_1
+  - first:
+      213: -5090479120591303236
+    second: GlowingMushroomAtlas_4x4_2
+  - first:
+      213: -2451405077457832332
+    second: GlowingMushroomAtlas_4x4_3
+  - first:
+      213: 1659848928290071240
+    second: GlowingMushroomAtlas_4x4_4
+  - first:
+      213: -7917216390668181729
+    second: GlowingMushroomAtlas_4x4_5
+  - first:
+      213: -1939701649372743515
+    second: GlowingMushroomAtlas_4x4_6
+  - first:
+      213: 4449593502718948253
+    second: GlowingMushroomAtlas_4x4_7
+  - first:
+      213: 565775421715071753
+    second: GlowingMushroomAtlas_4x4_8
+  - first:
+      213: -8034265084154001762
+    second: GlowingMushroomAtlas_4x4_9
+  - first:
+      213: 5067881979964652020
+    second: GlowingMushroomAtlas_4x4_10
+  - first:
+      213: 1709582277892292819
+    second: GlowingMushroomAtlas_4x4_11
+  - first:
+      213: 8665455484546703274
+    second: GlowingMushroomAtlas_4x4_12
+  - first:
+      213: 4962140704181106678
+    second: GlowingMushroomAtlas_4x4_13
+  - first:
+      213: -2639594374935009575
+    second: GlowingMushroomAtlas_4x4_14
+  - first:
+      213: -1002827436586303995
+    second: GlowingMushroomAtlas_4x4_15
+  - first:
+      213: 1951663550826636757
+    second: GlowingMushroomAtlas_4x4_16
+  - first:
+      213: 3635002884016030500
+    second: GlowingMushroomAtlas_4x4_17
+  - first:
+      213: 88154845812047257
+    second: GlowingMushroomAtlas_4x4_18
+  - first:
+      213: -253754380715967292
+    second: GlowingMushroomAtlas_4x4_19
+  - first:
+      213: -7768277368989629411
+    second: GlowingMushroomAtlas_4x4_20
+  - first:
+      213: -4635961071240760112
+    second: GlowingMushroomAtlas_4x4_21
+  - first:
+      213: 6989504791674230299
+    second: GlowingMushroomAtlas_4x4_22
+  - first:
+      213: 1600250520772415242
+    second: GlowingMushroomAtlas_4x4_23
+  - first:
+      213: -53710564164300722
+    second: GlowingMushroomAtlas_4x4_24
+  - first:
+      213: 3766046361597938814
+    second: GlowingMushroomAtlas_4x4_25
+  - first:
+      213: 4178311888532294072
+    second: GlowingMushroomAtlas_4x4_26
+  - first:
+      213: -2132151512012053669
+    second: GlowingMushroomAtlas_4x4_27
+  - first:
+      213: -2904068759708076329
+    second: GlowingMushroomAtlas_4x4_28
+  - first:
+      213: 1866591521808080600
+    second: GlowingMushroomAtlas_4x4_29
+  - first:
+      213: -2029716657778976040
+    second: GlowingMushroomAtlas_4x4_30
+  - first:
+      213: -7579575848469709514
+    second: GlowingMushroomAtlas_4x4_31
+  - first:
+      213: 8998544438070674508
+    second: GlowingMushroomAtlas_4x4_32
+  - first:
+      213: 2574545356223082565
+    second: GlowingMushroomAtlas_4x4_33
+  - first:
+      213: -2766634247562947136
+    second: GlowingMushroomAtlas_4x4_34
+  - first:
+      213: -758912385998978093
+    second: GlowingMushroomAtlas_4x4_35
+  - first:
+      213: -3563560069799987321
+    second: GlowingMushroomAtlas_4x4_36
+  - first:
+      213: 2818302804732958578
+    second: GlowingMushroomAtlas_4x4_37
+  - first:
+      213: -2196707631361115912
+    second: GlowingMushroomAtlas_4x4_38
+  - first:
+      213: -7464365814093058098
+    second: GlowingMushroomAtlas_4x4_39
+  - first:
+      213: -4544336551041289722
+    second: GlowingMushroomAtlas_4x4_40
+  - first:
+      213: 7450428620014558965
+    second: GlowingMushroomAtlas_4x4_41
+  - first:
+      213: -5819793834509272283
+    second: GlowingMushroomAtlas_4x4_42
+  - first:
+      213: 3405721403266224285
+    second: GlowingMushroomAtlas_4x4_43
+  - first:
+      213: 5927394618727243944
+    second: GlowingMushroomAtlas_4x4_44
+  - first:
+      213: 6233680476836379095
+    second: GlowingMushroomAtlas_4x4_45
+  - first:
+      213: 4657446335516020574
+    second: GlowingMushroomAtlas_4x4_46
+  - first:
+      213: 8070777406193063611
+    second: GlowingMushroomAtlas_4x4_47
+  - first:
+      213: 3107380209758939657
+    second: GlowingMushroomAtlas_4x4_48
+  - first:
+      213: 1167315614857621651
+    second: GlowingMushroomAtlas_4x4_49
+  - first:
+      213: -4828588785349561699
+    second: GlowingMushroomAtlas_4x4_50
+  - first:
+      213: 6976982603590172796
+    second: GlowingMushroomAtlas_4x4_51
+  - first:
+      213: 7427915190909093268
+    second: GlowingMushroomAtlas_4x4_52
+  - first:
+      213: 2739899842317595876
+    second: GlowingMushroomAtlas_4x4_53
+  - first:
+      213: -3662840053783639868
+    second: GlowingMushroomAtlas_4x4_54
+  - first:
+      213: 4527578608415698025
+    second: GlowingMushroomAtlas_4x4_55
+  - first:
+      213: 8447158047228496850
+    second: GlowingMushroomAtlas_4x4_56
+  - first:
+      213: 1370795419777271719
+    second: GlowingMushroomAtlas_4x4_57
+  - first:
+      213: -2712800252003944384
+    second: GlowingMushroomAtlas_4x4_58
+  - first:
+      213: 8378504479370852426
+    second: GlowingMushroomAtlas_4x4_59
+  - first:
+      213: 7528117145569553596
+    second: GlowingMushroomAtlas_4x4_60
+  - first:
+      213: 1444489604025802258
+    second: GlowingMushroomAtlas_4x4_61
+  - first:
+      213: -543004430137436629
+    second: GlowingMushroomAtlas_4x4_62
+  - first:
+      213: 7304299441901294590
+    second: GlowingMushroomAtlas_4x4_63
+  - first:
+      213: -6465782779192052611
+    second: GlowingMushroomAtlas_4x4_64
+  - first:
+      213: 6599167014578200109
+    second: GlowingMushroomAtlas_4x4_65
+  - first:
+      213: -963005418293436569
+    second: GlowingMushroomAtlas_4x4_66
+  - first:
+      213: 7029857634813556196
+    second: GlowingMushroomAtlas_4x4_67
+  - first:
+      213: -8568540989738713473
+    second: GlowingMushroomAtlas_4x4_68
+  - first:
+      213: 5194985556384793423
+    second: GlowingMushroomAtlas_4x4_69
+  - first:
+      213: -6649062033628138585
+    second: GlowingMushroomAtlas_4x4_70
+  - first:
+      213: 7786868654344674472
+    second: GlowingMushroomAtlas_4x4_71
+  - first:
+      213: 7087532223496812727
+    second: GlowingMushroomAtlas_4x4_72
+  - first:
+      213: 5389449229184362746
+    second: GlowingMushroomAtlas_4x4_73
+  - first:
+      213: -1324922456513043774
+    second: GlowingMushroomAtlas_4x4_74
+  - first:
+      213: -8524488212731706186
+    second: GlowingMushroomAtlas_4x4_75
+  - first:
+      213: 1924647490714995299
+    second: GlowingMushroomAtlas_4x4_76
+  - first:
+      213: -3303448824873953558
+    second: GlowingMushroomAtlas_4x4_77
+  - first:
+      213: -709046348888744334
+    second: GlowingMushroomAtlas_4x4_78
+  - first:
+      213: 4234456755362835584
+    second: GlowingMushroomAtlas_4x4_79
+  - first:
+      213: -5753222938543451243
+    second: GlowingMushroomAtlas_4x4_80
+  - first:
+      213: -9167313538966345558
+    second: GlowingMushroomAtlas_4x4_81
+  - first:
+      213: 6540463901824316577
+    second: GlowingMushroomAtlas_4x4_82
+  - first:
+      213: -7032816545299485732
+    second: GlowingMushroomAtlas_4x4_83
+  - first:
+      213: 4145186868511560574
+    second: GlowingMushroomAtlas_4x4_84
+  - first:
+      213: -159708949205333412
+    second: GlowingMushroomAtlas_4x4_85
+  - first:
+      213: 6731930088399520210
+    second: GlowingMushroomAtlas_4x4_86
+  - first:
+      213: -499570538664772917
+    second: GlowingMushroomAtlas_4x4_87
+  - first:
+      213: -9037706895929509324
+    second: GlowingMushroomAtlas_4x4_88
+  - first:
+      213: -8491955250794768938
+    second: GlowingMushroomAtlas_4x4_89
+  - first:
+      213: -7618224193402450187
+    second: GlowingMushroomAtlas_4x4_90
+  - first:
+      213: -8209792751949951191
+    second: GlowingMushroomAtlas_4x4_91
+  - first:
+      213: -7212759532442227315
+    second: GlowingMushroomAtlas_4x4_92
+  - first:
+      213: -7799078653919964006
+    second: GlowingMushroomAtlas_4x4_93
+  - first:
+      213: -413862674866443773
+    second: GlowingMushroomAtlas_4x4_94
+  - first:
+      213: -1492883138689044332
+    second: GlowingMushroomAtlas_4x4_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GlowingMushroom_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 930
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5065b71ab2da8e140b81cfbddf54bf4f
+      internalID: -1344092969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_02
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 930
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b952d1c250324e4ba2d45c79f5a8788
+      internalID: -2056689327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_03
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 930
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2462606baebf200458d7fd1aea1553bf
+      internalID: -1235010849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_04
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 930
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bae59873d1a1f504ba72fb133e01e1b2
+      internalID: 300288206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 620
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41e56b9e2d10edc4c8ce2f8f2ef1956f
+      internalID: -1075738168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_06
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 620
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b172d2821130640aa15767b337dd75
+      internalID: 713023677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_07
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 620
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55f2e63a83c2d7b4c8be9274115e031c
+      internalID: -1246300780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_08
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 620
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38671d2516f6935469c9382c920d02c8
+      internalID: 1262576401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_09
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 310
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81679cc7af615b649a2394768d4d876a
+      internalID: -319749745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_10
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 310
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd0c2321b1bd384fbedc7101d9d0f3c
+      internalID: 1901096641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_11
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 310
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0310a3d77666fca428b64c641855532c
+      internalID: 24664852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_12
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 310
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6c1a81891c54b44aa52602f8a1a0ea
+      internalID: -535339046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb95fce44e63e0e429e2e84648ebe124
+      internalID: 1048257185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_14
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 0
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07bbefc53c8748c46875d9ab3bdf06ef
+      internalID: 967609518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_15
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 0
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ca88e770cce3f14c87858f21923c4fc
+      internalID: 68253581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlowingMushroom_16
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 0
+        width: 316
+        height: 310
+      alignment: 7
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9afb4d41df9e5b647a8dc44644d10ffa
+      internalID: -458976665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a9e33ce9be7441241bbe0fddb3279e01
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GlowingMushroomAtlas_4x4_0: 3647016541469310081
+      GlowingMushroomAtlas_4x4_1: 7172382230630107150
+      GlowingMushroomAtlas_4x4_10: 5067881979964652020
+      GlowingMushroomAtlas_4x4_11: 1709582277892292819
+      GlowingMushroomAtlas_4x4_12: 8665455484546703274
+      GlowingMushroomAtlas_4x4_13: 4962140704181106678
+      GlowingMushroomAtlas_4x4_14: -2639594374935009575
+      GlowingMushroomAtlas_4x4_15: -1002827436586303995
+      GlowingMushroomAtlas_4x4_16: 1951663550826636757
+      GlowingMushroomAtlas_4x4_17: 3635002884016030500
+      GlowingMushroomAtlas_4x4_18: 88154845812047257
+      GlowingMushroomAtlas_4x4_19: -253754380715967292
+      GlowingMushroomAtlas_4x4_2: -5090479120591303236
+      GlowingMushroomAtlas_4x4_20: -7768277368989629411
+      GlowingMushroomAtlas_4x4_21: -4635961071240760112
+      GlowingMushroomAtlas_4x4_22: 6989504791674230299
+      GlowingMushroomAtlas_4x4_23: 1600250520772415242
+      GlowingMushroomAtlas_4x4_24: -53710564164300722
+      GlowingMushroomAtlas_4x4_25: 3766046361597938814
+      GlowingMushroomAtlas_4x4_26: 4178311888532294072
+      GlowingMushroomAtlas_4x4_27: -2132151512012053669
+      GlowingMushroomAtlas_4x4_28: -2904068759708076329
+      GlowingMushroomAtlas_4x4_29: 1866591521808080600
+      GlowingMushroomAtlas_4x4_3: -2451405077457832332
+      GlowingMushroomAtlas_4x4_30: -2029716657778976040
+      GlowingMushroomAtlas_4x4_31: -7579575848469709514
+      GlowingMushroomAtlas_4x4_32: 8998544438070674508
+      GlowingMushroomAtlas_4x4_33: 2574545356223082565
+      GlowingMushroomAtlas_4x4_34: -2766634247562947136
+      GlowingMushroomAtlas_4x4_35: -758912385998978093
+      GlowingMushroomAtlas_4x4_36: -3563560069799987321
+      GlowingMushroomAtlas_4x4_37: 2818302804732958578
+      GlowingMushroomAtlas_4x4_38: -2196707631361115912
+      GlowingMushroomAtlas_4x4_39: -7464365814093058098
+      GlowingMushroomAtlas_4x4_4: 1659848928290071240
+      GlowingMushroomAtlas_4x4_40: -4544336551041289722
+      GlowingMushroomAtlas_4x4_41: 7450428620014558965
+      GlowingMushroomAtlas_4x4_42: -5819793834509272283
+      GlowingMushroomAtlas_4x4_43: 3405721403266224285
+      GlowingMushroomAtlas_4x4_44: 5927394618727243944
+      GlowingMushroomAtlas_4x4_45: 6233680476836379095
+      GlowingMushroomAtlas_4x4_46: 4657446335516020574
+      GlowingMushroomAtlas_4x4_47: 8070777406193063611
+      GlowingMushroomAtlas_4x4_48: 3107380209758939657
+      GlowingMushroomAtlas_4x4_49: 1167315614857621651
+      GlowingMushroomAtlas_4x4_5: -7917216390668181729
+      GlowingMushroomAtlas_4x4_50: -4828588785349561699
+      GlowingMushroomAtlas_4x4_51: 6976982603590172796
+      GlowingMushroomAtlas_4x4_52: 7427915190909093268
+      GlowingMushroomAtlas_4x4_53: 2739899842317595876
+      GlowingMushroomAtlas_4x4_54: -3662840053783639868
+      GlowingMushroomAtlas_4x4_55: 4527578608415698025
+      GlowingMushroomAtlas_4x4_56: 8447158047228496850
+      GlowingMushroomAtlas_4x4_57: 1370795419777271719
+      GlowingMushroomAtlas_4x4_58: -2712800252003944384
+      GlowingMushroomAtlas_4x4_59: 8378504479370852426
+      GlowingMushroomAtlas_4x4_6: -1939701649372743515
+      GlowingMushroomAtlas_4x4_60: 7528117145569553596
+      GlowingMushroomAtlas_4x4_61: 1444489604025802258
+      GlowingMushroomAtlas_4x4_62: -543004430137436629
+      GlowingMushroomAtlas_4x4_63: 7304299441901294590
+      GlowingMushroomAtlas_4x4_64: -6465782779192052611
+      GlowingMushroomAtlas_4x4_65: 6599167014578200109
+      GlowingMushroomAtlas_4x4_66: -963005418293436569
+      GlowingMushroomAtlas_4x4_67: 7029857634813556196
+      GlowingMushroomAtlas_4x4_68: -8568540989738713473
+      GlowingMushroomAtlas_4x4_69: 5194985556384793423
+      GlowingMushroomAtlas_4x4_7: 4449593502718948253
+      GlowingMushroomAtlas_4x4_70: -6649062033628138585
+      GlowingMushroomAtlas_4x4_71: 7786868654344674472
+      GlowingMushroomAtlas_4x4_72: 7087532223496812727
+      GlowingMushroomAtlas_4x4_73: 5389449229184362746
+      GlowingMushroomAtlas_4x4_74: -1324922456513043774
+      GlowingMushroomAtlas_4x4_75: -8524488212731706186
+      GlowingMushroomAtlas_4x4_76: 1924647490714995299
+      GlowingMushroomAtlas_4x4_77: -3303448824873953558
+      GlowingMushroomAtlas_4x4_78: -709046348888744334
+      GlowingMushroomAtlas_4x4_79: 4234456755362835584
+      GlowingMushroomAtlas_4x4_8: 565775421715071753
+      GlowingMushroomAtlas_4x4_80: -5753222938543451243
+      GlowingMushroomAtlas_4x4_81: -9167313538966345558
+      GlowingMushroomAtlas_4x4_82: 6540463901824316577
+      GlowingMushroomAtlas_4x4_83: -7032816545299485732
+      GlowingMushroomAtlas_4x4_84: 4145186868511560574
+      GlowingMushroomAtlas_4x4_85: -159708949205333412
+      GlowingMushroomAtlas_4x4_86: 6731930088399520210
+      GlowingMushroomAtlas_4x4_87: -499570538664772917
+      GlowingMushroomAtlas_4x4_88: -9037706895929509324
+      GlowingMushroomAtlas_4x4_89: -8491955250794768938
+      GlowingMushroomAtlas_4x4_9: -8034265084154001762
+      GlowingMushroomAtlas_4x4_90: -7618224193402450187
+      GlowingMushroomAtlas_4x4_91: -8209792751949951191
+      GlowingMushroomAtlas_4x4_92: -7212759532442227315
+      GlowingMushroomAtlas_4x4_93: -7799078653919964006
+      GlowingMushroomAtlas_4x4_94: -413862674866443773
+      GlowingMushroomAtlas_4x4_95: -1492883138689044332
+      GlowingMushroom_01: -1344092969
+      GlowingMushroom_02: -2056689327
+      GlowingMushroom_03: -1235010849
+      GlowingMushroom_04: 300288206
+      GlowingMushroom_05: -1075738168
+      GlowingMushroom_06: 713023677
+      GlowingMushroom_07: -1246300780
+      GlowingMushroom_08: 1262576401
+      GlowingMushroom_09: -319749745
+      GlowingMushroom_10: 1901096641
+      GlowingMushroom_11: 24664852
+      GlowingMushroom_12: -535339046
+      GlowingMushroom_13: 1048257185
+      GlowingMushroom_14: 967609518
+      GlowingMushroom_15: 68253581
+      GlowingMushroom_16: -458976665
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

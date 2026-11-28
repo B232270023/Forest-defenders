@@ -1,0 +1,402 @@
+fileFormatVersion: 2
+guid: f9fad2001e8cb8c47bcf96c978d55cc3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3502645699380714723
+    second: Flowers_04_Breeze_0
+  - first:
+      213: 5987194188096207258
+    second: Flowers_04_Breeze_1
+  - first:
+      213: 6084900338425495957
+    second: Flowers_04_Breeze_2
+  - first:
+      213: -8333288182207528405
+    second: Flowers_04_Breeze_3
+  - first:
+      213: -6026253566788894513
+    second: Flowers_04_Breeze_4
+  - first:
+      213: -300806731372771493
+    second: Flowers_04_Breeze_5
+  - first:
+      213: -9149794473939531583
+    second: Flowers_04_Breeze_6
+  - first:
+      213: -1359670868005974375
+    second: Flowers_04_Breeze_7
+  - first:
+      213: -5124364405442637914
+    second: Flowers_04_Breeze_8
+  - first:
+      213: -1164879854966380578
+    second: Flowers_04_Breeze_9
+  - first:
+      213: -1247291071531091615
+    second: Flowers_04_Breeze_10
+  - first:
+      213: 2497162621364241391
+    second: Flowers_04_Breeze_11
+  - first:
+      213: 8836286018228498032
+    second: Flowers_04_Breeze_12
+  - first:
+      213: -2882992010032847670
+    second: Flowers_04_Breeze_13
+  - first:
+      213: -4549629738535948183
+    second: Flowers_04_Breeze_14
+  - first:
+      213: -7009942613908381218
+    second: Flowers_04_Breeze_15
+  - first:
+      213: -155700885966177369
+    second: Flowers_04_Ambient_00
+  - first:
+      213: 3154215742619677746
+    second: Flowers_04_Ambient_01
+  - first:
+      213: 5395672190930849204
+    second: Flowers_04_Ambient_02
+  - first:
+      213: -4454542347402998323
+    second: Flowers_04_Ambient_03
+  - first:
+      213: 4056466868483191485
+    second: Flowers_04_Ambient_04
+  - first:
+      213: -6465869595956045853
+    second: Flowers_04_Ambient_05
+  - first:
+      213: 7045256958559953183
+    second: Flowers_04_Ambient_06
+  - first:
+      213: -2683911236578573083
+    second: Flowers_04_Ambient_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 319.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flowers_04_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 325
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abb5c08ed6d6ddf0800000000000000
+      internalID: -155700885966177369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_04_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 2
+        width: 325
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2347ac3918606cb20800000000000000
+      internalID: 3154215742619677746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_04_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 2
+        width: 325
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd03e8254741ea40800000000000000
+      internalID: 5395672190930849204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_04_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 2
+        width: 325
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd0c1216594e22c0800000000000000
+      internalID: -4454542347402998323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_04_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 188
+        width: 325
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2f413ff177b4830800000000000000
+      internalID: 4056466868483191485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_04_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 188
+        width: 325
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e79a013cdd9446a0800000000000000
+      internalID: -6465869595956045853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_04_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 188
+        width: 325
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11a05e50e7c5c160800000000000000
+      internalID: 7045256958559953183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_04_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 188
+        width: 325
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e40e0743f4d0cad0800000000000000
+      internalID: -2683911236578573083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Flowers_04_Ambient_00: -155700885966177369
+      Flowers_04_Ambient_01: 3154215742619677746
+      Flowers_04_Ambient_02: 5395672190930849204
+      Flowers_04_Ambient_03: -4454542347402998323
+      Flowers_04_Ambient_04: 4056466868483191485
+      Flowers_04_Ambient_05: -6465869595956045853
+      Flowers_04_Ambient_06: 7045256958559953183
+      Flowers_04_Ambient_07: -2683911236578573083
+      Flowers_04_Breeze_0: -3502645699380714723
+      Flowers_04_Breeze_1: 5987194188096207258
+      Flowers_04_Breeze_10: -1247291071531091615
+      Flowers_04_Breeze_11: 2497162621364241391
+      Flowers_04_Breeze_12: 8836286018228498032
+      Flowers_04_Breeze_13: -2882992010032847670
+      Flowers_04_Breeze_14: -4549629738535948183
+      Flowers_04_Breeze_15: -7009942613908381218
+      Flowers_04_Breeze_2: 6084900338425495957
+      Flowers_04_Breeze_3: -8333288182207528405
+      Flowers_04_Breeze_4: -6026253566788894513
+      Flowers_04_Breeze_5: -300806731372771493
+      Flowers_04_Breeze_6: -9149794473939531583
+      Flowers_04_Breeze_7: -1359670868005974375
+      Flowers_04_Breeze_8: -5124364405442637914
+      Flowers_04_Breeze_9: -1164879854966380578
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

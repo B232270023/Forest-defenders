@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CrystalGuardianMiniBoss
+  m_Controller: {fileID: 9100000, guid: 6d68e969512c41a4595ae9074b513fca, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: d508db323997a274cbe11774f054408c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ed67b2c68faa33f4187ad338a96ba6c4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bca8fea685c23ae4896b707bb2aee313, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a1e236acf690f1442b659271987c7ad7, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 096c8e7308f5f5741bd42793111635cb, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 432462afc03623648bc316d50473a3e5, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b3df0e696593f934280b379507a24cec, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: deb0573a46624ac48b2b8827ecbf293f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b3118069c2af70441befb97bc3be7676, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d0288032a7ba16e488342b11a64349be, type: 2}

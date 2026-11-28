@@ -1,0 +1,674 @@
+fileFormatVersion: 2
+guid: da7ece57fb56e2f42a0c51fea148c8ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -822514823833223217
+    second: Crystal_02_Glint_0
+  - first:
+      213: 5796485112563260022
+    second: Crystal_02_Glint_1
+  - first:
+      213: 1303677115557367761
+    second: Crystal_02_Glint_2
+  - first:
+      213: -1275249681833175508
+    second: Crystal_02_Glint_3
+  - first:
+      213: 3668589674418150835
+    second: Crystal_02_Glint_4
+  - first:
+      213: -4241124600515938923
+    second: Crystal_02_Glint_5
+  - first:
+      213: -3041358537169637154
+    second: Crystal_02_Glint_6
+  - first:
+      213: 8130748453756341218
+    second: Crystal_02_Glint_7
+  - first:
+      213: 6145887139725426195
+    second: Crystal_02_Glint_8
+  - first:
+      213: 5434686978650819804
+    second: Crystal_02_Glint_9
+  - first:
+      213: 2197731360983677090
+    second: Crystal_02_Glint_10
+  - first:
+      213: -6290984055520622493
+    second: Crystal_02_Glint_11
+  - first:
+      213: -1124309242969114545
+    second: Crystal_02_Glint_12
+  - first:
+      213: -6341996301389462463
+    second: Crystal_02_Glint_13
+  - first:
+      213: 9107082679255384174
+    second: Crystal_02_Glint_14
+  - first:
+      213: -4596570038179007403
+    second: Crystal_02_Glint_15
+  - first:
+      213: 782295690565626037
+    second: Crystal_02_Glint_16
+  - first:
+      213: -6332813768493974521
+    second: Crystal_02_Glint_17
+  - first:
+      213: 7458101412073843251
+    second: Crystal_02_Glint_18
+  - first:
+      213: -1709071553875837039
+    second: Crystal_02_Glint_19
+  - first:
+      213: -8447917793366383886
+    second: Crystal_02_Glint_20
+  - first:
+      213: 2211371115132000052
+    second: Crystal_02_Glint_21
+  - first:
+      213: -7581224803431082939
+    second: Crystal_02_Glint_22
+  - first:
+      213: -6467147499480516539
+    second: Crystal_02_Glint_23
+  - first:
+      213: 3588975648065332889
+    second: Crystal_02_Glint_24
+  - first:
+      213: 4981455538661197823
+    second: Crystal_02_Glint_25
+  - first:
+      213: 7494896543982560540
+    second: Crystal_02_Glint_26
+  - first:
+      213: 8365750836258560596
+    second: Crystal_02_Glint_27
+  - first:
+      213: -1918576809205845476
+    second: Crystal_02_Glint_28
+  - first:
+      213: 23228022283094289
+    second: Crystal_02_Glint_29
+  - first:
+      213: 1038213523871901263
+    second: Crystal_02_Glint_30
+  - first:
+      213: 892136976902503367
+    second: Crystal_02_Glint_31
+  - first:
+      213: -1939350165728555248
+    second: Crystal_02_Ambient_00
+  - first:
+      213: 3362123950669206650
+    second: Crystal_02_Ambient_01
+  - first:
+      213: -7957478313442635351
+    second: Crystal_02_Ambient_02
+  - first:
+      213: -5445298147711225021
+    second: Crystal_02_Ambient_03
+  - first:
+      213: 931696934278510467
+    second: Crystal_02_Ambient_04
+  - first:
+      213: 2294708207351531891
+    second: Crystal_02_Ambient_05
+  - first:
+      213: -1221049902498668002
+    second: Crystal_02_Ambient_06
+  - first:
+      213: 876601484888152101
+    second: Crystal_02_Ambient_07
+  - first:
+      213: -429009927488572082
+    second: Crystal_02_Ambient_08
+  - first:
+      213: -8395459554016328905
+    second: Crystal_02_Ambient_09
+  - first:
+      213: 4799926180163860125
+    second: Crystal_02_Ambient_10
+  - first:
+      213: -8975352061069992986
+    second: Crystal_02_Ambient_11
+  - first:
+      213: -2870284572584910177
+    second: Crystal_02_Ambient_12
+  - first:
+      213: 8513319127347828126
+    second: Crystal_02_Ambient_13
+  - first:
+      213: -6495468301742786838
+    second: Crystal_02_Ambient_14
+  - first:
+      213: 7557291837603521516
+    second: Crystal_02_Ambient_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 319.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f87a4ac4b0615e0800000000000000
+      internalID: -1939350165728555248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 2
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74987a7be9a8ae20800000000000000
+      internalID: 3362123950669206650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 2
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1906b62ab519190800000000000000
+      internalID: -7957478313442635351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 2
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34374916f2a6e64b0800000000000000
+      internalID: -5445298147711225021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387bdf5ec6d0eec00800000000000000
+      internalID: 931696934278510467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 248
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3798c5ae4f078df10800000000000000
+      internalID: 2294708207351531891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 248
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12aa844595fd0fe0800000000000000
+      internalID: -1221049902498668002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 248
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5289654f7605a2c00800000000000000
+      internalID: 876601484888152101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 494
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e457de27eb9db0af0800000000000000
+      internalID: -429009927488572082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_09
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 494
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73382b444065d7b80800000000000000
+      internalID: -8395459554016328905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_10
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 494
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96b3c40e63cc9240800000000000000
+      internalID: 4799926180163860125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_11
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 494
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb5ad99ad4217380800000000000000
+      internalID: -8975352061069992986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 740
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92eace7363ba28d0800000000000000
+      internalID: -2870284572584910177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_13
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 740
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e951b1d04a2652670800000000000000
+      internalID: 8513319127347828126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_14
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 740
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6bfc87ef57bd5a0800000000000000
+      internalID: -6495468301742786838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crystal_02_Ambient_15
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 740
+        width: 324
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce32154d2e4e0e860800000000000000
+      internalID: 7557291837603521516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crystal_02_Ambient_00: -1939350165728555248
+      Crystal_02_Ambient_01: 3362123950669206650
+      Crystal_02_Ambient_02: -7957478313442635351
+      Crystal_02_Ambient_03: -5445298147711225021
+      Crystal_02_Ambient_04: 931696934278510467
+      Crystal_02_Ambient_05: 2294708207351531891
+      Crystal_02_Ambient_06: -1221049902498668002
+      Crystal_02_Ambient_07: 876601484888152101
+      Crystal_02_Ambient_08: -429009927488572082
+      Crystal_02_Ambient_09: -8395459554016328905
+      Crystal_02_Ambient_10: 4799926180163860125
+      Crystal_02_Ambient_11: -8975352061069992986
+      Crystal_02_Ambient_12: -2870284572584910177
+      Crystal_02_Ambient_13: 8513319127347828126
+      Crystal_02_Ambient_14: -6495468301742786838
+      Crystal_02_Ambient_15: 7557291837603521516
+      Crystal_02_Glint_0: -822514823833223217
+      Crystal_02_Glint_1: 5796485112563260022
+      Crystal_02_Glint_10: 2197731360983677090
+      Crystal_02_Glint_11: -6290984055520622493
+      Crystal_02_Glint_12: -1124309242969114545
+      Crystal_02_Glint_13: -6341996301389462463
+      Crystal_02_Glint_14: 9107082679255384174
+      Crystal_02_Glint_15: -4596570038179007403
+      Crystal_02_Glint_16: 782295690565626037
+      Crystal_02_Glint_17: -6332813768493974521
+      Crystal_02_Glint_18: 7458101412073843251
+      Crystal_02_Glint_19: -1709071553875837039
+      Crystal_02_Glint_2: 1303677115557367761
+      Crystal_02_Glint_20: -8447917793366383886
+      Crystal_02_Glint_21: 2211371115132000052
+      Crystal_02_Glint_22: -7581224803431082939
+      Crystal_02_Glint_23: -6467147499480516539
+      Crystal_02_Glint_24: 3588975648065332889
+      Crystal_02_Glint_25: 4981455538661197823
+      Crystal_02_Glint_26: 7494896543982560540
+      Crystal_02_Glint_27: 8365750836258560596
+      Crystal_02_Glint_28: -1918576809205845476
+      Crystal_02_Glint_29: 23228022283094289
+      Crystal_02_Glint_3: -1275249681833175508
+      Crystal_02_Glint_30: 1038213523871901263
+      Crystal_02_Glint_31: 892136976902503367
+      Crystal_02_Glint_4: 3668589674418150835
+      Crystal_02_Glint_5: -4241124600515938923
+      Crystal_02_Glint_6: -3041358537169637154
+      Crystal_02_Glint_7: 8130748453756341218
+      Crystal_02_Glint_8: 6145887139725426195
+      Crystal_02_Glint_9: 5434686978650819804
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,382 @@
+fileFormatVersion: 2
+guid: bd0fd0d6d3992c340a0f51bdfd9dfc73
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6542835700907457096
+    second: CozyDetail_2_Wind_0
+  - first:
+      213: -7400121937302773883
+    second: CozyDetail_2_Wind_1
+  - first:
+      213: -4463978102342993043
+    second: CozyDetail_2_Wind_2
+  - first:
+      213: -7722124448839349610
+    second: CozyDetail_2_Wind_3
+  - first:
+      213: -7720247848376767812
+    second: CozyDetail_2_Wind_4
+  - first:
+      213: -5182946549132450802
+    second: CozyDetail_2_Wind_5
+  - first:
+      213: -7092306804375568069
+    second: CozyDetail_2_Wind_6
+  - first:
+      213: 5081218102686570260
+    second: CozyDetail_2_Wind_7
+  - first:
+      213: 1728621736684980656
+    second: CozyDetail_2_Wind_8
+  - first:
+      213: -7447263280603685431
+    second: CozyDetail_2_Wind_9
+  - first:
+      213: 5350473279948514785
+    second: CozyDetail_2_Wind_10
+  - first:
+      213: 2455428767031527069
+    second: CozyDetail_2_Ambient_00
+  - first:
+      213: -1940107526273394608
+    second: CozyDetail_2_Ambient_01
+  - first:
+      213: 6972151625127260417
+    second: CozyDetail_2_Ambient_02
+  - first:
+      213: -3673922328752968675
+    second: CozyDetail_2_Ambient_03
+  - first:
+      213: -5090615810198817348
+    second: CozyDetail_2_Ambient_04
+  - first:
+      213: 2946828041752041218
+    second: CozyDetail_2_Ambient_05
+  - first:
+      213: -3304400953542642257
+    second: CozyDetail_2_Ambient_06
+  - first:
+      213: 4155563092107640490
+    second: CozyDetail_2_Ambient_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 85
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CozyDetail_2_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 172
+        height: 148
+      alignment: 9
+      pivot: {x: 0.4985465, y: 0.4983108}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d968036447f631220800000000000000
+      internalID: 2455428767031527069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_2_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 2
+        width: 172
+        height: 148
+      alignment: 9
+      pivot: {x: 0.4985465, y: 0.4983108}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0589966eb7a5315e0800000000000000
+      internalID: -1940107526273394608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_2_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 2
+        width: 172
+        height: 148
+      alignment: 9
+      pivot: {x: 0.4985465, y: 0.4983108}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1017fd786fe02c060800000000000000
+      internalID: 6972151625127260417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_2_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 2
+        width: 172
+        height: 148
+      alignment: 9
+      pivot: {x: 0.4985465, y: 0.4983108}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cad467b1b930dc0800000000000000
+      internalID: -3673922328752968675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_2_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 154
+        width: 172
+        height: 148
+      alignment: 9
+      pivot: {x: 0.4985465, y: 0.4983108}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5bc1154ef7a59b0800000000000000
+      internalID: -5090615810198817348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_2_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 154
+        width: 172
+        height: 148
+      alignment: 9
+      pivot: {x: 0.4985465, y: 0.4983108}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2075ac2bd7c35e820800000000000000
+      internalID: 2946828041752041218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_2_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 154
+        width: 172
+        height: 148
+      alignment: 9
+      pivot: {x: 0.4985465, y: 0.4983108}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5f0a817d86422d0800000000000000
+      internalID: -3304400953542642257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CozyDetail_2_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 154
+        width: 172
+        height: 148
+      alignment: 9
+      pivot: {x: 0.4985465, y: 0.4983108}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaebcca7d968ba930800000000000000
+      internalID: 4155563092107640490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CozyDetail_2_Ambient_00: 2455428767031527069
+      CozyDetail_2_Ambient_01: -1940107526273394608
+      CozyDetail_2_Ambient_02: 6972151625127260417
+      CozyDetail_2_Ambient_03: -3673922328752968675
+      CozyDetail_2_Ambient_04: -5090615810198817348
+      CozyDetail_2_Ambient_05: 2946828041752041218
+      CozyDetail_2_Ambient_06: -3304400953542642257
+      CozyDetail_2_Ambient_07: 4155563092107640490
+      CozyDetail_2_Wind_0: 6542835700907457096
+      CozyDetail_2_Wind_1: -7400121937302773883
+      CozyDetail_2_Wind_10: 5350473279948514785
+      CozyDetail_2_Wind_2: -4463978102342993043
+      CozyDetail_2_Wind_3: -7722124448839349610
+      CozyDetail_2_Wind_4: -7720247848376767812
+      CozyDetail_2_Wind_5: -5182946549132450802
+      CozyDetail_2_Wind_6: -7092306804375568069
+      CozyDetail_2_Wind_7: 5081218102686570260
+      CozyDetail_2_Wind_8: 1728621736684980656
+      CozyDetail_2_Wind_9: -7447263280603685431
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,490 @@
+fileFormatVersion: 2
+guid: 031b2bfa675594d4db1ffc03b9f13e38
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6615940613967005282
+    second: StoneWell_01_Ripples_0
+  - first:
+      213: 52933157557094573
+    second: StoneWell_01_Ripples_1
+  - first:
+      213: 7618254280475278260
+    second: StoneWell_01_Ripples_2
+  - first:
+      213: 2146216403698055125
+    second: StoneWell_01_Ripples_3
+  - first:
+      213: 3906686593064397160
+    second: StoneWell_01_Ripples_4
+  - first:
+      213: -1879356626923879130
+    second: StoneWell_01_Ripples_5
+  - first:
+      213: -5954534987532077269
+    second: StoneWell_01_Ripples_6
+  - first:
+      213: 498608711790891924
+    second: StoneWell_01_Ripples_7
+  - first:
+      213: 2751716398628407645
+    second: StoneWell_01_Ripples_8
+  - first:
+      213: -2169628576287833322
+    second: StoneWell_01_Ripples_9
+  - first:
+      213: -4975075364798986256
+    second: StoneWell_01_Ripples_10
+  - first:
+      213: -5984095722706143894
+    second: StoneWell_01_Ripples_11
+  - first:
+      213: 719264642236427379
+    second: StoneWell_Ripples_00
+  - first:
+      213: -280623497129788041
+    second: StoneWell_Ripples_01
+  - first:
+      213: 910907174445993973
+    second: StoneWell_Ripples_02
+  - first:
+      213: -7515326101043127683
+    second: StoneWell_Ripples_03
+  - first:
+      213: 8156465749687340879
+    second: StoneWell_Ripples_04
+  - first:
+      213: -7021338518441922406
+    second: StoneWell_Ripples_05
+  - first:
+      213: 1817073527552493706
+    second: StoneWell_Ripples_06
+  - first:
+      213: -2280431228430087832
+    second: StoneWell_Ripples_07
+  - first:
+      213: 6353686260024057412
+    second: StoneWell_Ripples_08
+  - first:
+      213: -8522935776902582168
+    second: StoneWell_Ripples_09
+  - first:
+      213: -7924449178918902406
+    second: StoneWell_Ripples_10
+  - first:
+      213: -3252889856505524803
+    second: StoneWell_Ripples_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 319.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StoneWell_Ripples_00
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c200c91675bf900800000000000000
+      internalID: 719264642236427379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_01
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 2
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d73f98a660b1cf0800000000000000
+      internalID: -280623497129788041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_02
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 2
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff453cbf3134ac00800000000000000
+      internalID: 910907174445993973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_03
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 2
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a5a10aab234b790800000000000000
+      internalID: -7515326101043127683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 321
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f01c07266913170800000000000000
+      internalID: 8156465749687340879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_05
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 321
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90708071d13f8e90800000000000000
+      internalID: -7021338518441922406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_06
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 321
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88488cfeba873910800000000000000
+      internalID: 1817073527552493706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_07
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 321
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86987b641e74a50e0800000000000000
+      internalID: -2280431228430087832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_08
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 640
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e930f7df3dc2850800000000000000
+      internalID: 6353686260024057412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_09
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 640
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860f04e311378b980800000000000000
+      internalID: -8522935776902582168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_10
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 640
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7527e11573b60290800000000000000
+      internalID: -7924449178918902406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StoneWell_Ripples_11
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 640
+        width: 320
+        height: 315
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd4489f8e96bd2d0800000000000000
+      internalID: -3252889856505524803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      StoneWell_01_Ripples_0: -6615940613967005282
+      StoneWell_01_Ripples_1: 52933157557094573
+      StoneWell_01_Ripples_10: -4975075364798986256
+      StoneWell_01_Ripples_11: -5984095722706143894
+      StoneWell_01_Ripples_2: 7618254280475278260
+      StoneWell_01_Ripples_3: 2146216403698055125
+      StoneWell_01_Ripples_4: 3906686593064397160
+      StoneWell_01_Ripples_5: -1879356626923879130
+      StoneWell_01_Ripples_6: -5954534987532077269
+      StoneWell_01_Ripples_7: 498608711790891924
+      StoneWell_01_Ripples_8: 2751716398628407645
+      StoneWell_01_Ripples_9: -2169628576287833322
+      StoneWell_Ripples_00: 719264642236427379
+      StoneWell_Ripples_01: -280623497129788041
+      StoneWell_Ripples_02: 910907174445993973
+      StoneWell_Ripples_03: -7515326101043127683
+      StoneWell_Ripples_04: 8156465749687340879
+      StoneWell_Ripples_05: -7021338518441922406
+      StoneWell_Ripples_06: 1817073527552493706
+      StoneWell_Ripples_07: -2280431228430087832
+      StoneWell_Ripples_08: 6353686260024057412
+      StoneWell_Ripples_09: -8522935776902582168
+      StoneWell_Ripples_10: -7924449178918902406
+      StoneWell_Ripples_11: -3252889856505524803
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

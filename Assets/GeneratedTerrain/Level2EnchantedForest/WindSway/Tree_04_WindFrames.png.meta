@@ -1,0 +1,370 @@
+fileFormatVersion: 2
+guid: 1ca8530135bc9d0419d22cdfc66c6ba9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5313735779537490799
+    second: Tree_04_WindFrames_0
+  - first:
+      213: 4023189669248406593
+    second: Tree_04_WindFrames_1
+  - first:
+      213: 3334942718013348891
+    second: Tree_04_WindFrames_2
+  - first:
+      213: 9049764813269131279
+    second: Tree_04_WindFrames_3
+  - first:
+      213: 8134560739459431535
+    second: Tree_04_WindFrames_4
+  - first:
+      213: 7311243479183767539
+    second: Tree_04_WindFrames_5
+  - first:
+      213: 5442002631708595257
+    second: Tree_04_WindFrames_6
+  - first:
+      213: -1450233943857776279
+    second: Tree_04_WindFrames_7
+  - first:
+      213: 1842517503200514809
+    second: Tree_04_Sway_00
+  - first:
+      213: 8882437689468621000
+    second: Tree_04_Sway_01
+  - first:
+      213: 677832140011722777
+    second: Tree_04_Sway_02
+  - first:
+      213: -8193008894729552271
+    second: Tree_04_Sway_03
+  - first:
+      213: -2508839848739322006
+    second: Tree_04_Sway_04
+  - first:
+      213: -7507988231353675319
+    second: Tree_04_Sway_05
+  - first:
+      213: -5964151568044286266
+    second: Tree_04_Sway_06
+  - first:
+      213: 4844730956998458821
+    second: Tree_04_Sway_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.120000005}
+  spritePixelsToUnits: 319.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tree_04_Sway_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 325
+        height: 367
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2d4b638efe19910800000000000000
+      internalID: 1842517503200514809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tree_04_Sway_01
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 0
+        width: 325
+        height: 367
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c091547402c44b70800000000000000
+      internalID: 8882437689468621000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tree_04_Sway_02
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 0
+        width: 325
+        height: 367
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918ddb27db4286900800000000000000
+      internalID: 677832140011722777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tree_04_Sway_03
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 0
+        width: 325
+        height: 367
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e770491d59c4e80800000000000000
+      internalID: -8193008894729552271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tree_04_Sway_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 367
+        width: 325
+        height: 367
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a674c81337fce2dd0800000000000000
+      internalID: -2508839848739322006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tree_04_Sway_05
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 367
+        width: 325
+        height: 367
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1d95c8b744ec790800000000000000
+      internalID: -7507988231353675319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tree_04_Sway_06
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 367
+        width: 325
+        height: 367
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce91209fb31b3da0800000000000000
+      internalID: -5964151568044286266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tree_04_Sway_07
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 367
+        width: 325
+        height: 367
+      alignment: 9
+      pivot: {x: 0.5, y: 0.120000005}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd3b3c0321fb3340800000000000000
+      internalID: 4844730956998458821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tree_04_Sway_00: 1842517503200514809
+      Tree_04_Sway_01: 8882437689468621000
+      Tree_04_Sway_02: 677832140011722777
+      Tree_04_Sway_03: -8193008894729552271
+      Tree_04_Sway_04: -2508839848739322006
+      Tree_04_Sway_05: -7507988231353675319
+      Tree_04_Sway_06: -5964151568044286266
+      Tree_04_Sway_07: 4844730956998458821
+      Tree_04_WindFrames_0: 5313735779537490799
+      Tree_04_WindFrames_1: 4023189669248406593
+      Tree_04_WindFrames_2: 3334942718013348891
+      Tree_04_WindFrames_3: 9049764813269131279
+      Tree_04_WindFrames_4: 8134560739459431535
+      Tree_04_WindFrames_5: 7311243479183767539
+      Tree_04_WindFrames_6: 5442002631708595257
+      Tree_04_WindFrames_7: -1450233943857776279
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

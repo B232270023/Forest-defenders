@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1758dd45d78cb684c8a546fc0ae56964, type: 3}
+  m_Name: Level04_TBA
+  m_EditorClassIdentifier: Assembly-CSharp::LevelDefinition
+  levelNumber: 4
+  displayName: To Be Announced
+  shortDescription: A new realm is taking shape.
+  developmentStatus: 1
+  availableForLaunch: 0
+  sceneName: 
+  previewImage: {fileID: 21300000, guid: c8c75d896ed3e5c4e8122e94fd7151c8, type: 3}

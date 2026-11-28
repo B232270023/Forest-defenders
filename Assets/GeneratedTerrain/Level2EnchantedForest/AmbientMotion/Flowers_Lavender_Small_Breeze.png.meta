@@ -1,0 +1,466 @@
+fileFormatVersion: 2
+guid: 06bb63f78f0badb449ec650b9a5a4528
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1909553817347799159
+    second: Flowers_Lavender_Small_Breeze_0
+  - first:
+      213: -3033876094037411882
+    second: Flowers_Lavender_Small_Breeze_1
+  - first:
+      213: -1476228368697151100
+    second: Flowers_Lavender_Small_Breeze_2
+  - first:
+      213: -6595645680456415877
+    second: Flowers_Lavender_Small_Breeze_3
+  - first:
+      213: -872715984460694621
+    second: Flowers_Lavender_Small_Breeze_4
+  - first:
+      213: 8145404952574295983
+    second: Flowers_Lavender_Small_Breeze_5
+  - first:
+      213: 2777987388705602737
+    second: Flowers_Lavender_Small_Breeze_6
+  - first:
+      213: -3581045999663447523
+    second: Flowers_Lavender_Small_Breeze_7
+  - first:
+      213: 8123753952692507380
+    second: Flowers_Lavender_Small_Breeze_8
+  - first:
+      213: 3410352695175573846
+    second: Flowers_Lavender_Small_Breeze_9
+  - first:
+      213: -5723797567422183142
+    second: Flowers_Lavender_Small_Breeze_10
+  - first:
+      213: -5459170410207690728
+    second: Flowers_Lavender_Small_Breeze_11
+  - first:
+      213: 7155420221063657426
+    second: Flowers_Lavender_Small_Breeze_12
+  - first:
+      213: 3422490323381567302
+    second: Flowers_Lavender_Small_Breeze_13
+  - first:
+      213: 3480860931267901193
+    second: Flowers_Lavender_Small_Breeze_14
+  - first:
+      213: -1111675433320974876
+    second: Flowers_Lavender_Small_Breeze_15
+  - first:
+      213: 2762310036217781888
+    second: Flowers_Lavender_Small_Breeze_16
+  - first:
+      213: -7885102180652827715
+    second: Flowers_Lavender_Small_Breeze_17
+  - first:
+      213: -3506926001892398191
+    second: Flowers_Lavender_Small_Breeze_18
+  - first:
+      213: -2000984335388543428
+    second: Flowers_Lavender_Small_Breeze_19
+  - first:
+      213: -4001104926781081953
+    second: Flowers_Lavender_Small_Breeze_20
+  - first:
+      213: -107741362064157358
+    second: Flowers_Lavender_Small_Breeze_21
+  - first:
+      213: -8528701494634555881
+    second: Flowers_Lavender_Small_Breeze_22
+  - first:
+      213: 2771273098038929126
+    second: Flowers_Lavender_Small_Breeze_23
+  - first:
+      213: -4942174210412649508
+    second: Flowers_Lavender_Small_Breeze_24
+  - first:
+      213: -4330970809665519693
+    second: Flowers_Lavender_Small_Breeze_25
+  - first:
+      213: 3627680694212711649
+    second: Flowers_Lavender_Small_Breeze_26
+  - first:
+      213: -2991478064727759590
+    second: Flowers_Lavender_Small_Breeze_27
+  - first:
+      213: 1320881030799273054
+    second: Flowers_Lavender_Small_Breeze_28
+  - first:
+      213: 4429665923760097031
+    second: Flowers_Lavender_Small_Breeze_29
+  - first:
+      213: 5185378913209493510
+    second: Flowers_Lavender_Small_Breeze_30
+  - first:
+      213: 2129362054336320966
+    second: Flowers_Lavender_Small_Breeze_31
+  - first:
+      213: 8870284387362084671
+    second: Flowers_Lavender_Small_Ambient_00
+  - first:
+      213: 6232244148214497007
+    second: Flowers_Lavender_Small_Ambient_01
+  - first:
+      213: 2424370475626434208
+    second: Flowers_Lavender_Small_Ambient_02
+  - first:
+      213: -3985726074560610377
+    second: Flowers_Lavender_Small_Ambient_03
+  - first:
+      213: 6917029813281795892
+    second: Flowers_Lavender_Small_Ambient_04
+  - first:
+      213: 8541109494485533900
+    second: Flowers_Lavender_Small_Ambient_05
+  - first:
+      213: 1756471095857877175
+    second: Flowers_Lavender_Small_Ambient_06
+  - first:
+      213: -6740700146975364734
+    second: Flowers_Lavender_Small_Ambient_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 160
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flowers_Lavender_Small_Ambient_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37196d47a4991b70800000000000000
+      internalID: 8870284387362084671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Lavender_Small_Ambient_01
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feef4df68016d7650800000000000000
+      internalID: 6232244148214497007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Lavender_Small_Ambient_02
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae88ab4a1815a120800000000000000
+      internalID: 2424370475626434208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Lavender_Small_Ambient_03
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 2
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf7dc1a04bdfa8c0800000000000000
+      internalID: -3985726074560610377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Lavender_Small_Ambient_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fa27997f93eff50800000000000000
+      internalID: 6917029813281795892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Lavender_Small_Ambient_05
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4c68e15dd188670800000000000000
+      internalID: 8541109494485533900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Lavender_Small_Ambient_06
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b099dec72d306810800000000000000
+      internalID: 1756471095857877175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flowers_Lavender_Small_Ambient_07
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 102
+        width: 114
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2892c1a1ee83472a0800000000000000
+      internalID: -6740700146975364734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Flowers_Lavender_Small_Ambient_00: 8870284387362084671
+      Flowers_Lavender_Small_Ambient_01: 6232244148214497007
+      Flowers_Lavender_Small_Ambient_02: 2424370475626434208
+      Flowers_Lavender_Small_Ambient_03: -3985726074560610377
+      Flowers_Lavender_Small_Ambient_04: 6917029813281795892
+      Flowers_Lavender_Small_Ambient_05: 8541109494485533900
+      Flowers_Lavender_Small_Ambient_06: 1756471095857877175
+      Flowers_Lavender_Small_Ambient_07: -6740700146975364734
+      Flowers_Lavender_Small_Breeze_0: 1909553817347799159
+      Flowers_Lavender_Small_Breeze_1: -3033876094037411882
+      Flowers_Lavender_Small_Breeze_10: -5723797567422183142
+      Flowers_Lavender_Small_Breeze_11: -5459170410207690728
+      Flowers_Lavender_Small_Breeze_12: 7155420221063657426
+      Flowers_Lavender_Small_Breeze_13: 3422490323381567302
+      Flowers_Lavender_Small_Breeze_14: 3480860931267901193
+      Flowers_Lavender_Small_Breeze_15: -1111675433320974876
+      Flowers_Lavender_Small_Breeze_16: 2762310036217781888
+      Flowers_Lavender_Small_Breeze_17: -7885102180652827715
+      Flowers_Lavender_Small_Breeze_18: -3506926001892398191
+      Flowers_Lavender_Small_Breeze_19: -2000984335388543428
+      Flowers_Lavender_Small_Breeze_2: -1476228368697151100
+      Flowers_Lavender_Small_Breeze_20: -4001104926781081953
+      Flowers_Lavender_Small_Breeze_21: -107741362064157358
+      Flowers_Lavender_Small_Breeze_22: -8528701494634555881
+      Flowers_Lavender_Small_Breeze_23: 2771273098038929126
+      Flowers_Lavender_Small_Breeze_24: -4942174210412649508
+      Flowers_Lavender_Small_Breeze_25: -4330970809665519693
+      Flowers_Lavender_Small_Breeze_26: 3627680694212711649
+      Flowers_Lavender_Small_Breeze_27: -2991478064727759590
+      Flowers_Lavender_Small_Breeze_28: 1320881030799273054
+      Flowers_Lavender_Small_Breeze_29: 4429665923760097031
+      Flowers_Lavender_Small_Breeze_3: -6595645680456415877
+      Flowers_Lavender_Small_Breeze_30: 5185378913209493510
+      Flowers_Lavender_Small_Breeze_31: 2129362054336320966
+      Flowers_Lavender_Small_Breeze_4: -872715984460694621
+      Flowers_Lavender_Small_Breeze_5: 8145404952574295983
+      Flowers_Lavender_Small_Breeze_6: 2777987388705602737
+      Flowers_Lavender_Small_Breeze_7: -3581045999663447523
+      Flowers_Lavender_Small_Breeze_8: 8123753952692507380
+      Flowers_Lavender_Small_Breeze_9: 3410352695175573846
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

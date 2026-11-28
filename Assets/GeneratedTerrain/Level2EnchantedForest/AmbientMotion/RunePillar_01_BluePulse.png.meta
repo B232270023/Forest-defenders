@@ -1,0 +1,586 @@
+fileFormatVersion: 2
+guid: 8e2fce7679f52944fa6601e8a16b30dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2358764045858440619
+    second: RunePillar_01_BluePulse_0
+  - first:
+      213: 5609494761303696869
+    second: RunePillar_01_BluePulse_1
+  - first:
+      213: 228993875399205161
+    second: RunePillar_01_BluePulse_2
+  - first:
+      213: -1281200345003144802
+    second: RunePillar_01_BluePulse_3
+  - first:
+      213: -9196934777675093368
+    second: RunePillar_01_BluePulse_4
+  - first:
+      213: -4374712881082978751
+    second: RunePillar_01_BluePulse_5
+  - first:
+      213: -1824773151210212974
+    second: RunePillar_01_BluePulse_6
+  - first:
+      213: 7853176155972766439
+    second: RunePillar_01_BluePulse_7
+  - first:
+      213: 8308401511451401917
+    second: RunePillar_01_BluePulse_8
+  - first:
+      213: 822837834871199715
+    second: RunePillar_01_BluePulse_9
+  - first:
+      213: -8493881546561653178
+    second: RunePillar_01_BluePulse_10
+  - first:
+      213: 3193233738489465092
+    second: RunePillar_01_BluePulse_11
+  - first:
+      213: -4679988493832423093
+    second: RunePillar_01_BluePulse_12
+  - first:
+      213: -4409020441805517698
+    second: RunePillar_01_BluePulse_13
+  - first:
+      213: -8671735346603409775
+    second: RunePillar_01_BluePulse_14
+  - first:
+      213: 459584955087251958
+    second: RunePillar_01_BluePulse_15
+  - first:
+      213: -2367434001552466002
+    second: RunePillar_01_BluePulse_16
+  - first:
+      213: -1678465500079529144
+    second: RunePillar_01_BluePulse_17
+  - first:
+      213: -8552778341682387996
+    second: RunePillar_01_BluePulse_18
+  - first:
+      213: 7563643769379691154
+    second: RunePillar_01_BluePulse_19
+  - first:
+      213: -8096832717010171100
+    second: RunePillar_01_BluePulse_20
+  - first:
+      213: 3317494689124746010
+    second: RunePillar_01_BluePulse_21
+  - first:
+      213: 8994723257040375376
+    second: RunePillar_01_BluePulse_22
+  - first:
+      213: -1207176541494481199
+    second: RunePillar_01_BluePulse_23
+  - first:
+      213: -7388730364058182909
+    second: RunePillar_01_BluePulse_24
+  - first:
+      213: -518814695204624398
+    second: RunePillar_01_BluePulse_25
+  - first:
+      213: 2714178011393672993
+    second: RunePillar_01_BluePulse_26
+  - first:
+      213: -2446100527139924435
+    second: RunePillar_01_BluePulse_27
+  - first:
+      213: -5621347638709825597
+    second: RunePillar_01_BluePulse_28
+  - first:
+      213: -872968249016563102
+    second: RunePillar_01_BluePulse_29
+  - first:
+      213: 2105704875075185760
+    second: RunePillar_01_BluePulse_30
+  - first:
+      213: 6672860461354489913
+    second: RunePillar_01_BluePulse_31
+  - first:
+      213: -6028984541329350173
+    second: RunePillar_01_BluePulse_32
+  - first:
+      213: 3965384791177707001
+    second: RunePillar_01_BluePulse_33
+  - first:
+      213: 4119777432711361103
+    second: RunePillar_01_BluePulse_34
+  - first:
+      213: 3715702024897678331
+    second: RunePillar_01_BluePulse_35
+  - first:
+      213: 1755079873507393485
+    second: RunePillar_01_Pulse_00
+  - first:
+      213: -9218985684449347346
+    second: RunePillar_01_Pulse_01
+  - first:
+      213: 867011086728096462
+    second: RunePillar_01_Pulse_02
+  - first:
+      213: 8600356701559867768
+    second: RunePillar_01_Pulse_03
+  - first:
+      213: -6157033561745674476
+    second: RunePillar_01_Pulse_04
+  - first:
+      213: -3588693310838590658
+    second: RunePillar_01_Pulse_05
+  - first:
+      213: 5495410912651341122
+    second: RunePillar_01_Pulse_06
+  - first:
+      213: 1519255740714773722
+    second: RunePillar_01_Pulse_07
+  - first:
+      213: 8742398986281033197
+    second: RunePillar_01_Pulse_08
+  - first:
+      213: 3628540767604124932
+    second: RunePillar_01_Pulse_09
+  - first:
+      213: 8925757466013030768
+    second: RunePillar_01_Pulse_10
+  - first:
+      213: -5355131970485934842
+    second: RunePillar_01_Pulse_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 319.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_00
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf78dc98db4b5810800000000000000
+      internalID: 1755079873507393485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_01
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 2
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee83cf04d559f0080800000000000000
+      internalID: -9218985684449347346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_02
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 2
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecae0c06dfd380c00800000000000000
+      internalID: 867011086728096462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_03
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 2
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879402a7ada9a5770800000000000000
+      internalID: 8600356701559867768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_04
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 286
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fadf1d892dd8aa0800000000000000
+      internalID: -6157033561745674476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_05
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 286
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3335af8276623ec0800000000000000
+      internalID: -3588693310838590658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_06
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 286
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d636feb1f934c40800000000000000
+      internalID: 5495410912651341122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_07
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 286
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adce64cfb0b751510800000000000000
+      internalID: 1519255740714773722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_08
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 570
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded140e0f8d335970800000000000000
+      internalID: 8742398986281033197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_09
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 570
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d21127a9a2b5230800000000000000
+      internalID: 3628540767604124932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_10
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 570
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0795ff8ef19aedb70800000000000000
+      internalID: 8925757466013030768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RunePillar_01_Pulse_11
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 570
+        width: 320
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60529d578dfbea5b0800000000000000
+      internalID: -5355131970485934842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RunePillar_01_BluePulse_0: -2358764045858440619
+      RunePillar_01_BluePulse_1: 5609494761303696869
+      RunePillar_01_BluePulse_10: -8493881546561653178
+      RunePillar_01_BluePulse_11: 3193233738489465092
+      RunePillar_01_BluePulse_12: -4679988493832423093
+      RunePillar_01_BluePulse_13: -4409020441805517698
+      RunePillar_01_BluePulse_14: -8671735346603409775
+      RunePillar_01_BluePulse_15: 459584955087251958
+      RunePillar_01_BluePulse_16: -2367434001552466002
+      RunePillar_01_BluePulse_17: -1678465500079529144
+      RunePillar_01_BluePulse_18: -8552778341682387996
+      RunePillar_01_BluePulse_19: 7563643769379691154
+      RunePillar_01_BluePulse_2: 228993875399205161
+      RunePillar_01_BluePulse_20: -8096832717010171100
+      RunePillar_01_BluePulse_21: 3317494689124746010
+      RunePillar_01_BluePulse_22: 8994723257040375376
+      RunePillar_01_BluePulse_23: -1207176541494481199
+      RunePillar_01_BluePulse_24: -7388730364058182909
+      RunePillar_01_BluePulse_25: -518814695204624398
+      RunePillar_01_BluePulse_26: 2714178011393672993
+      RunePillar_01_BluePulse_27: -2446100527139924435
+      RunePillar_01_BluePulse_28: -5621347638709825597
+      RunePillar_01_BluePulse_29: -872968249016563102
+      RunePillar_01_BluePulse_3: -1281200345003144802
+      RunePillar_01_BluePulse_30: 2105704875075185760
+      RunePillar_01_BluePulse_31: 6672860461354489913
+      RunePillar_01_BluePulse_32: -6028984541329350173
+      RunePillar_01_BluePulse_33: 3965384791177707001
+      RunePillar_01_BluePulse_34: 4119777432711361103
+      RunePillar_01_BluePulse_35: 3715702024897678331
+      RunePillar_01_BluePulse_4: -9196934777675093368
+      RunePillar_01_BluePulse_5: -4374712881082978751
+      RunePillar_01_BluePulse_6: -1824773151210212974
+      RunePillar_01_BluePulse_7: 7853176155972766439
+      RunePillar_01_BluePulse_8: 8308401511451401917
+      RunePillar_01_BluePulse_9: 822837834871199715
+      RunePillar_01_Pulse_00: 1755079873507393485
+      RunePillar_01_Pulse_01: -9218985684449347346
+      RunePillar_01_Pulse_02: 867011086728096462
+      RunePillar_01_Pulse_03: 8600356701559867768
+      RunePillar_01_Pulse_04: -6157033561745674476
+      RunePillar_01_Pulse_05: -3588693310838590658
+      RunePillar_01_Pulse_06: 5495410912651341122
+      RunePillar_01_Pulse_07: 1519255740714773722
+      RunePillar_01_Pulse_08: 8742398986281033197
+      RunePillar_01_Pulse_09: 3628540767604124932
+      RunePillar_01_Pulse_10: 8925757466013030768
+      RunePillar_01_Pulse_11: -5355131970485934842
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

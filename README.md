@@ -1,0 +1,34 @@
+# Forest Defenders
+
+A Windows-first 2D tower defense game built with Unity and C#. Place and upgrade Archer Towers, defend winding forest roads, and prepare for the Crystal Guardian.
+
+## Levels
+
+| Forest Gate | Enchanted Forest |
+| --- | --- |
+| ![Forest Gate gameplay map](Assets/Art/LevelSelect/ForestGatePreview.png) | ![Enchanted Forest gameplay map](Assets/Art/LevelSelect/Level02_EnchantedForestCurrentPreview.png) |
+| Learn tower placement and defend against five waves. | Unlock after beating Forest Gate. Face mixed waves and a two-phase boss. |
+
+## Gameplay
+
+- Select **Play** from the main menu, then choose a level. Beating Level 1 unlocks Level 2.
+- Click the Archer button and click clear grass to place a tower. Red previews indicate a blocked position. Right-click or press **Esc** to cancel placement.
+- Hold the left mouse button on a placed tower to inspect its stats and range, upgrade it where supported, or sell it.
+- Use the speed control to cycle between **1×**, **2×** and **5×**. The in-game menu supports pausing, restarting and returning to the main menu.
+
+## Technical highlights
+
+- **Placement:** Level 2 checks tower footprints against the rendered curved road, terrain blockers and nearby towers. The same validation drives the placement preview.
+- **Combat:** Towers track targets and fire pooled arrows. Enemies follow waypoints, and damage popups reuse pooled objects.
+- **Progression:** ScriptableObject level definitions and saved unlocks connect the main menu, level selection and gameplay scenes.
+- **Boss encounter:** The Crystal Guardian changes pace at half health. The level uses rune flashes, a music cue and a wave preview to signal what is coming.
+
+## Run in Unity
+
+1. Clone or download this repository.
+2. In Unity Hub, add the cloned folder and open it with the project's editor version, **Unity 6000.5.6f1**.
+3. Open `Assets/Scenes/MainMenu.unity` and press **Play**. To make a Windows build, open **File → Build Profiles** and select Windows. The enabled build scenes start with `MainMenu`.
+
+## Credits
+
+Menu music: [The Budding of Consciousness](https://opengameart.org/node/182247) by Yoiyami, released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Included third-party notices are kept with their assets.
