@@ -20,6 +20,7 @@ FOREST_DEFENDERS.v*/
 *.csproj
 *.sln
 *.slnx
+!/tools/lab11/ForestDefenders.Lint.csproj
 
 /tools/lab11/node_modules/
 /tools/lab11/obj/
