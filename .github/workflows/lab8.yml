@@ -1,0 +1,64 @@
+name: Lab 8 Docker evidence
+
+on:
+  push:
+    branches: [labs-8]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  container:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    defaults:
+      run:
+        shell: bash
+        working-directory: labs/lab8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image and run container
+        run: |
+          mkdir -p "$RUNNER_TEMP/lab8-evidence"
+          docker build --progress=plain -t forest-defenders-lab8:1.0 . 2>&1 | tee "$RUNNER_TEMP/lab8-evidence/first-build.log"
+          docker run -d --name lab8-smoke -p 127.0.0.1:3000:3000 forest-defenders-lab8:1.0
+          curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:3000/health | tee "$RUNNER_TEMP/lab8-evidence/health.json"
+          grep -q '"status":"ok"' "$RUNNER_TEMP/lab8-evidence/health.json"
+          curl -fsS http://127.0.0.1:3000/ | grep -q 'Status service online'
+          docker logs lab8-smoke 2>&1 | tee "$RUNNER_TEMP/lab8-evidence/container.log"
+          google-chrome --headless --disable-dev-shm-usage --window-size=1200,760 --screenshot="$RUNNER_TEMP/lab8-evidence/running-app.png" http://127.0.0.1:3000/
+          docker rm -f lab8-smoke
+      - name: Change app source and verify cached dependency layer
+        run: |
+          printf '\n// Source-only edit for the Lab 8 cache demonstration.\n' >> server.mjs
+          docker compose config --quiet
+          docker build --progress=plain -t forest-defenders-lab8:1.0 . 2>&1 | tee "$RUNNER_TEMP/lab8-evidence/second-build.log"
+          python3 - "$RUNNER_TEMP/lab8-evidence" <<'PY'
+          import html
+          import pathlib
+          import re
+          import sys
+
+          folder = pathlib.Path(sys.argv[1])
+          log = (folder / 'second-build.log').read_text()
+          assert re.search(r'(#\d+) .*RUN npm ci[^\n]*\n\1 CACHED', log), 'npm ci layer was not cached'
+          assert re.search(r'(#\d+) .*COPY server.mjs index.html[^\n]*\n\1 DONE', log), 'source layer was not rebuilt'
+          (folder / 'build-output.html').write_text(
+              '<meta charset="utf-8"><title>Lab 8 Docker build</title>'
+              '<body style="background:#17211c;color:#e3eee5;padding:24px">'
+              '<h2>Lab 8 · Docker rebuild after a source-only edit</h2>'
+              '<pre style="font:14px/1.3 monospace">' + html.escape(log.strip()) + '</pre>'
+          )
+          PY
+          google-chrome --headless --disable-dev-shm-usage --window-size=1440,1200 --screenshot="$RUNNER_TEMP/lab8-evidence/build-output.png" "file://$RUNNER_TEMP/lab8-evidence/build-output.html"
+      - name: Check Docker Compose
+        run: |
+          docker compose up -d --no-build
+          curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:3000/health | grep -q '"status":"ok"'
+          docker compose down
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lab8-evidence
+          path: ${{ runner.temp }}/lab8-evidence

@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    image: forest-defenders-lab8:1.0
+    ports:
+      - "127.0.0.1:3000:3000"
