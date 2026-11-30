@@ -23,7 +23,10 @@ jobs:
           mkdir -p "$RUNNER_TEMP/lab8-evidence"
           docker build --progress=plain -t forest-defenders-lab8:1.0 . 2>&1 | tee "$RUNNER_TEMP/lab8-evidence/first-build.log"
           docker run -d --name lab8-smoke -p 127.0.0.1:3000:3000 forest-defenders-lab8:1.0
-          curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:3000/health | tee "$RUNNER_TEMP/lab8-evidence/health.json"
+          if ! curl --retry 10 --retry-all-errors --retry-delay 1 --max-time 5 -fsS http://127.0.0.1:3000/health -o "$RUNNER_TEMP/lab8-evidence/health.json"; then
+            docker logs lab8-smoke
+            exit 1
+          fi
           grep -q '"status":"ok"' "$RUNNER_TEMP/lab8-evidence/health.json"
           curl -fsS http://127.0.0.1:3000/ | grep -q 'Status service online'
           docker logs lab8-smoke 2>&1 | tee "$RUNNER_TEMP/lab8-evidence/container.log"
@@ -55,7 +58,8 @@ jobs:
       - name: Check Docker Compose
         run: |
           docker compose up -d --no-build
-          curl --retry 10 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:3000/health | grep -q '"status":"ok"'
+          curl --retry 10 --retry-all-errors --retry-delay 1 --max-time 5 -fsS http://127.0.0.1:3000/health -o "$RUNNER_TEMP/lab8-evidence/compose-health.json"
+          grep -q '"status":"ok"' "$RUNNER_TEMP/lab8-evidence/compose-health.json"
           docker compose down
       - uses: actions/upload-artifact@v4
         if: always()
