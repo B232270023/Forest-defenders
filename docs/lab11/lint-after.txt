@@ -1,0 +1,1 @@
+Scanned 32 C# files. Findings: 0.

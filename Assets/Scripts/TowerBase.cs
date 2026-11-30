@@ -25,7 +25,6 @@ public abstract class TowerBase : MonoBehaviour
     private LineRenderer selectedRangeLine;
     private bool isSelectedRangeVisible;
 
-
     private static Collider2D[] overlapBuffer = new Collider2D[64];
 
     protected Enemy currentTarget;

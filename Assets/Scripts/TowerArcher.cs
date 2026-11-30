@@ -14,7 +14,6 @@ public class TowerArcher : TowerBase
     private const int MaxConcurrentShotVoices = 8;
     private static readonly float[] shotVoiceEndTimes = new float[MaxConcurrentShotVoices];
 
-
     private ArcherIdleAnimation animationDriver;
     private CombatObjectPool objectPool;
 

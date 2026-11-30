@@ -279,7 +279,6 @@ public class TowerPlacementManager : MonoBehaviour
         DestroyPreviewInstance();
     }
 
-
     private void CreatePreviewInstance()
     {
         DestroyPreviewInstance();
@@ -447,7 +446,7 @@ public class TowerPlacementManager : MonoBehaviour
         if (_previewInstance == null) return;
 
         Vector3 mouseWorldPos = GetPointerWorldPosition();
-        
+
         // Strictly snap to 1 grid cell center
         Vector3Int cellPos = WorldToPlacementCell(mouseWorldPos);
         Vector3 snappedWorldPos = GetPlacementCellCenterWorld(cellPos);
@@ -456,7 +455,7 @@ public class TowerPlacementManager : MonoBehaviour
         _previewInstance.transform.position = snappedWorldPos;
 
         bool isValid = IsValidPlacementAnchor(cellPos);
-        
+
         if (isValid)
         {
             _previewSpriteRenderer.color = validPreviewColor;
@@ -479,7 +478,6 @@ public class TowerPlacementManager : MonoBehaviour
 
         Vector3 mouseWorldPos = ScreenToWorldPosition(pointerScreenPosition);
         Vector3Int cellPos = WorldToPlacementCell(mouseWorldPos);
-
 
         if (_currentSelectedTower == null)
         {
@@ -528,7 +526,6 @@ public class TowerPlacementManager : MonoBehaviour
     public void SellTower(TowerBase tower)
     {
         if ((GameManager.Instance != null && GameManager.Instance.IsGameOver) || tower == null) return;
-
 
         if (grid != null)
         {

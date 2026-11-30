@@ -1,0 +1,435 @@
+{
+  "unityEditor": "6000.5.6f1",
+  "coverage": "Unity lockfile consistency, registry policy, and the explicitly checked AI Assistant advisory. See the separate manual Editor advisory review.",
+  "directCount": 54,
+  "lockedCount": 69,
+  "findings": [
+    {
+      "severity": "medium",
+      "package": "com.unity.render-pipelines.universal",
+      "issue": "Manifest and lockfile do not agree."
+    },
+    {
+      "severity": "critical",
+      "package": "com.unity.ai.assistant",
+      "issue": "Unity lists the experimental AI Assistant package in its Brotli advisory. Verify the package against a vendor-confirmed fixed version.",
+      "advisory": "https://unity.com/security/unity-brotli-decoder-vulnerability"
+    }
+  ],
+  "packages": [
+    {
+      "name": "com.unity.2d.animation",
+      "version": "15.1.0",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.2d.aseprite",
+      "version": "5.0.3",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.2d.common",
+      "version": "14.0.1",
+      "source": "registry",
+      "direct": false
+    },
+    {
+      "name": "com.unity.2d.psdimporter",
+      "version": "14.0.3",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.2d.sprite",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.2d.spriteshape",
+      "version": "15.0.3",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.2d.tilemap",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.2d.tilemap.extras",
+      "version": "8.0.3",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.2d.tooling",
+      "version": "3.0.1",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.ai.assistant",
+      "version": "2.17.0-pre.1",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.ai.inference",
+      "version": "2.6.1",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.burst",
+      "version": "1.8.29",
+      "source": "registry",
+      "direct": false
+    },
+    {
+      "name": "com.unity.collab-proxy",
+      "version": "2.13.3",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.collections",
+      "version": "6.5.0",
+      "source": "builtin",
+      "direct": false
+    },
+    {
+      "name": "com.unity.dt.app-ui",
+      "version": "2.1.7",
+      "source": "registry",
+      "direct": false
+    },
+    {
+      "name": "com.unity.ext.nunit",
+      "version": "2.1.0",
+      "source": "builtin",
+      "direct": false
+    },
+    {
+      "name": "com.unity.ide.rider",
+      "version": "3.0.38",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.ide.visualstudio",
+      "version": "2.0.26",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.inputsystem",
+      "version": "1.20.0",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.mathematics",
+      "version": "1.4.0",
+      "source": "builtin",
+      "direct": false
+    },
+    {
+      "name": "com.unity.multiplayer.center",
+      "version": "1.0.1",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.nuget.mono-cecil",
+      "version": "1.11.6",
+      "source": "registry",
+      "direct": false
+    },
+    {
+      "name": "com.unity.nuget.newtonsoft-json",
+      "version": "3.2.2",
+      "source": "registry",
+      "direct": false
+    },
+    {
+      "name": "com.unity.render-pipelines.core",
+      "version": "17.5.0",
+      "source": "builtin",
+      "direct": false
+    },
+    {
+      "name": "com.unity.render-pipelines.universal",
+      "version": "17.5.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.render-pipelines.universal-config",
+      "version": "17.5.0",
+      "source": "builtin",
+      "direct": false
+    },
+    {
+      "name": "com.unity.searcher",
+      "version": "4.9.4",
+      "source": "registry",
+      "direct": false
+    },
+    {
+      "name": "com.unity.shadergraph",
+      "version": "17.5.0",
+      "source": "builtin",
+      "direct": false
+    },
+    {
+      "name": "com.unity.test-framework",
+      "version": "1.7.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.test-framework.performance",
+      "version": "3.5.0",
+      "source": "registry",
+      "direct": false
+    },
+    {
+      "name": "com.unity.timeline",
+      "version": "1.8.12",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.ugui",
+      "version": "2.5.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.visualscripting",
+      "version": "1.9.11",
+      "source": "registry",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.accessibility",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.adaptiveperformance",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.ai",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.androidjni",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.animation",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.assetbundle",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.audio",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.cloth",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.director",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.hierarchycore",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": false
+    },
+    {
+      "name": "com.unity.modules.imageconversion",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.imgui",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.jsonserialize",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.particlesystem",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.physics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.physics2d",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.physicscore2d",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.screencapture",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.subsystems",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": false
+    },
+    {
+      "name": "com.unity.modules.terrain",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.terrainphysics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.tilemap",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.ui",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.uielements",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.umbra",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.unityanalytics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.unitywebrequest",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.unitywebrequestassetbundle",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.unitywebrequestaudio",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.unitywebrequesttexture",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.unitywebrequestwww",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.vectorgraphics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.vehicles",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.video",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.wind",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    },
+    {
+      "name": "com.unity.modules.xr",
+      "version": "1.0.0",
+      "source": "builtin",
+      "direct": true
+    }
+  ]
+}

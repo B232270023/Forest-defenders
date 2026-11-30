@@ -20,3 +20,8 @@ FOREST_DEFENDERS.v*/
 *.csproj
 *.sln
 *.slnx
+
+/tools/lab11/node_modules/
+/tools/lab11/obj/
+/tools/lab11/bin/
+/ci-reports/

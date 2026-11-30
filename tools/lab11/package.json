@@ -1,0 +1,14 @@
+{
+  "name": "forest-defenders-lab11-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "lint": "eslint .",
+    "inventory": "node unity-inventory.mjs"
+  },
+  "devDependencies": {
+    "eslint": "10.16.0"
+  }
+}

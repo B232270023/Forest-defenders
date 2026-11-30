@@ -1,0 +1,29 @@
+ArcherIdleAnimation.cs:57: FD003: End the file with a newline.
+ArrowProjectile.cs:184: FD003: End the file with a newline.
+CrystalGuardianBossHud.cs:242: FD003: End the file with a newline.
+DamageNumber.cs:152: FD003: End the file with a newline.
+DebugDisplay.cs:26: FD001: Remove trailing whitespace.
+DebugDisplay.cs:31: FD001: Remove trailing whitespace.
+DebugDisplay.cs:48: FD001: Remove trailing whitespace.
+DebugDisplay.cs:62: FD001: Remove trailing whitespace.
+DebugDisplay.cs:67: FD001: Remove trailing whitespace.
+Enemy.cs:251: FD003: End the file with a newline.
+EnemyAnimationDriver.cs:134: FD003: End the file with a newline.
+GameManager.cs:1009: FD003: End the file with a newline.
+HealthBar.cs:82: FD003: End the file with a newline.
+LevelSelection/LevelCardView.cs:122: FD003: End the file with a newline.
+LevelSelection/LevelDefinition.cs:27: FD003: End the file with a newline.
+LevelSelection/LevelSelectionController.cs:157: FD003: End the file with a newline.
+LevelSelection/LevelUnlockProgress.cs:49: FD003: End the file with a newline.
+TowerArcher.cs:17: FD002: Use one blank line between code sections.
+TowerBase.cs:28: FD002: Use one blank line between code sections.
+TowerBase.cs:318: FD003: End the file with a newline.
+TowerPlacementManager.cs:282: FD002: Use one blank line between code sections.
+TowerPlacementManager.cs:450: FD001: Remove trailing whitespace.
+TowerPlacementManager.cs:459: FD001: Remove trailing whitespace.
+TowerPlacementManager.cs:483: FD002: Use one blank line between code sections.
+TowerPlacementManager.cs:532: FD002: Use one blank line between code sections.
+Scanned 32 C# files. Findings: 25.
+FD001: 7
+FD002: 5
+FD003: 13

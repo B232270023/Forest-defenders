@@ -1,0 +1,45 @@
+name: Lab 11 static analysis
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  static-analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: tools/lab11/package-lock.json
+      - name: Create report directory
+        run: mkdir -p ci-reports
+      - name: Lint Unity C# source
+        shell: bash
+        run: |
+          set -o pipefail
+          dotnet run --project tools/lab11/ForestDefenders.Lint.csproj -- Assets/Scripts | tee ci-reports/lint.txt
+      - name: Install pinned lab tools
+        if: "!cancelled()"
+        run: npm ci --prefix tools/lab11 --ignore-scripts --no-audit --no-fund
+      - name: Lint audit scripts
+        if: "!cancelled()"
+        run: npm run lint --prefix tools/lab11
+      - name: Check Unity's locked dependencies
+        if: "!cancelled()"
+        run: node tools/lab11/unity-inventory.mjs > ci-reports/unity-inventory.json
+      - name: Audit npm dependencies
+        if: "!cancelled()"
+        run: npm audit --prefix tools/lab11 --audit-level=high --json > ci-reports/npm-audit.json
+      - name: Upload analysis reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab11-reports
+          path: ci-reports/

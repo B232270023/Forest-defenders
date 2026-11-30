@@ -23,12 +23,12 @@ public class DebugDisplay : MonoBehaviour
         if (type == LogType.Log || type == LogType.Warning)
         {
             string message = "[" + type.ToString() + "] " + condition;
-            
+
             if (debugMessages.Count >= maxMessages)
             {
                 debugMessages.RemoveAt(0);
             }
-            
+
             debugMessages.Add(message);
             messageTimers[message] = Time.time + messageDisplayTime;
         }
@@ -45,7 +45,7 @@ public class DebugDisplay : MonoBehaviour
                 toRemove.Add(kvp.Key);
             }
         }
-        
+
         foreach (var msg in toRemove)
         {
             debugMessages.Remove(msg);
@@ -59,12 +59,12 @@ public class DebugDisplay : MonoBehaviour
         GUIStyle style = new GUIStyle(GUI.skin.label);
         style.fontSize = 16;
         style.normal.textColor = Color.white;
-        
+
         foreach (var message in debugMessages)
         {
             GUILayout.Label(message, style);
         }
-        
+
         GUILayout.EndArea();
     }
 }
