@@ -36,6 +36,8 @@ jobs:
       - name: Install pinned lab tools
         if: "!cancelled()"
         run: npm ci --prefix tools/lab11 --ignore-scripts --no-audit --no-fund
+      - name: Test tower footprint spacing (Lab 12)
+        run: dotnet run --project tools/lab12/ForestDefenders.Tests.csproj
       - name: Lint audit scripts
         if: "!cancelled()"
         run: npm run lint --prefix tools/lab11

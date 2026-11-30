@@ -1,0 +1,15 @@
+Command: dotnet run --project tools/lab12/ForestDefenders.Tests.csproj
+Local SDK: .NET 8.0.318 (Unity 6000.5.6f1 bundled SDK)
+
+PASS Same cell
+PASS Non-overlapping footprints without enough gap
+PASS Level 1 allows the same spacing
+PASS Level 2 allows enough gap
+PASS Exact boundary
+PASS Float rounding near the boundary
+PASS Below the boundary tolerance
+PASS A larger existing tower needs more space
+PASS A larger candidate tower needs more space
+9/9 passed
+
+Lab 11 C# lint: Scanned 33 C# files. Findings: 0.
