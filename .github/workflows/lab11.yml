@@ -24,7 +24,15 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          dotnet run --project tools/lab11/ForestDefenders.Lint.csproj -- Assets/Scripts | tee ci-reports/lint.txt
+          dotnet --version
+          if ! dotnet run --project tools/lab11/ForestDefenders.Lint.csproj -- Assets/Scripts 2>&1 | tee ci-reports/lint.txt; then
+            first_error=$(grep -m 1 -E 'error [A-Z]+[0-9]+|FD00[1-3]' ci-reports/lint.txt || true)
+            if [ -n "$first_error" ]; then
+              escaped=${first_error//%/%25}
+              printf '::error title=C# lint::%s\n' "$escaped"
+            fi
+            exit 1
+          fi
       - name: Install pinned lab tools
         if: "!cancelled()"
         run: npm ci --prefix tools/lab11 --ignore-scripts --no-audit --no-fund
