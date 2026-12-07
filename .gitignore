@@ -20,3 +20,7 @@ FOREST_DEFENDERS.v*/
 *.csproj
 *.sln
 *.slnx
+
+# Standalone .NET tests.
+!/tests/**/*.csproj
+/tests/**/[Bb]in/

@@ -599,9 +599,8 @@ public class TowerPlacementManager : MonoBehaviour
             Vector3 center = CurvedRoadPlacement.GetCenter(cellPos);
             foreach (var placed in _placedFootprints)
             {
-                float minimumDistance = radius + placed.Value + towerClearance;
                 float distanceSquared = (CurvedRoadPlacement.GetCenter(placed.Key) - center).sqrMagnitude;
-                if (distanceSquared + 0.00001f < minimumDistance * minimumDistance) return false;
+                if (TowerPlacementSpacing.IsTooClose(distanceSquared, radius, placed.Value, towerClearance)) return false;
             }
             return true;
         }
