@@ -25,9 +25,26 @@ A Windows-first 2D tower defense game built with Unity and C#. Place and upgrade
 
 ## Run in Unity
 
-1. Clone or download this repository.
+1. Clone this repository to keep a working copy you can update with Git.
 2. In Unity Hub, add the cloned folder and open it with the project's editor version, **Unity 6000.5.6f1**.
 3. Open `Assets/Scenes/MainMenu.unity` and press **Play**. To make a Windows build, open **File → Build Profiles** and select Windows. The enabled build scenes start with `MainMenu`.
+
+## Continue development on another computer
+
+On a new computer, clone the repo and add the **Forest-defenders** folder to Unity Hub:
+
+```sh
+git clone https://github.com/B232270023/Forest-defenders.git
+```
+
+If you already have this checkout, save and commit your local changes, then get the latest project:
+
+```sh
+git switch main
+git pull --ff-only origin main
+```
+
+Unity imports packages and rebuilds its local cache on the first open. When moving your own changes to another computer, commit `Assets` (including `.meta` files), `Packages`, and `ProjectSettings` as needed, then push your commits. Unity-generated folders such as `Library` and local player builds stay out of Git.
 
 ## Credits
 
